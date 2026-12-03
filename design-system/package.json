@@ -1,0 +1,26 @@
+{
+  "name": "@inaproc/design-system",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "INAPROC Foundation tokens, component inventory and agent adapters compiled from the two master Figma libraries.",
+  "scripts": {
+    "build": "node build-manifest.mjs && node render-adapters.mjs",
+    "check": "node build-manifest.mjs --check && node render-adapters.mjs --check",
+    "install:adapters": "node install.mjs"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./manifest": "./generated/manifest.json",
+    "./meta": "./generated/meta.json",
+    "./skill": "./generated/skill.md",
+    "./skill-body": "./generated/skill-body.ts"
+  },
+  "files": [
+    "generated",
+    "src",
+    "adapters",
+    "content.md",
+    "raw"
+  ]
+}

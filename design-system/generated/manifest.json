@@ -1,0 +1,6788 @@
+{
+  "generatedAt": "2026-12-02",
+  "source": {
+    "components": {
+      "fileKey": "6n8NW5YqAgaE4rKDQrq4Kx",
+      "libraryKey": "lk-a4867f7738e7e893a882abcc9dd3df1635200f7d10dbefe7a3df0fb9533c831b941bce37081d1b15a5a510ed4087aa3145c7bb2f42cc780ca43079488e095e2f",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component"
+    },
+    "foundation": {
+      "fileKey": "kkQ5CjAPFeE3u2SSEc6m4g",
+      "libraryKey": "lk-e8f0325993c8f000be89486c0982c28219eaae8f95455e9b9c3f53e784e3a7ae1ac5b56698443914ebb6e27e77ae20a3de9518159faa5bd82b40483bb8c6c856",
+      "url": "https://www.figma.com/design/kkQ5CjAPFeE3u2SSEc6m4g/INAPROC---Master---Foundation"
+    }
+  },
+  "tokens": {
+    "color": [
+      {
+        "name": "Primary/25",
+        "key": "499dcb04bcaf28ef1b4aa906c61f6ad90eeb141b",
+        "type": "SOLID",
+        "hex": "#FFFFFF",
+        "alpha": 1,
+        "family": "Primary",
+        "description": null,
+        "semantic": false,
+        "css": "#FFFFFF"
+      },
+      {
+        "name": "Primary/50",
+        "key": "051c20ab9b0a2131acca1dfd69136643abdc341e",
+        "type": "SOLID",
+        "hex": "#FBEAEE",
+        "alpha": 1,
+        "family": "Primary",
+        "description": null,
+        "semantic": false,
+        "css": "#FBEAEE"
+      },
+      {
+        "name": "Primary/100",
+        "key": "6df00f29a0b6c81a1d5d96f7c4c2a03c0fba91b5",
+        "type": "SOLID",
+        "hex": "#F6D5DC",
+        "alpha": 1,
+        "family": "Primary",
+        "description": null,
+        "semantic": false,
+        "css": "#F6D5DC"
+      },
+      {
+        "name": "Primary/200",
+        "key": "e238828bb401a3120328d57ac1cd35dd97d69178",
+        "type": "SOLID",
+        "hex": "#EDAAB9",
+        "alpha": 1,
+        "family": "Primary",
+        "description": null,
+        "semantic": false,
+        "css": "#EDAAB9"
+      },
+      {
+        "name": "Primary/300",
+        "key": "7f4b58eb6e14a70df9d4b78b6b5d05e75278249b",
+        "type": "SOLID",
+        "hex": "#E48096",
+        "alpha": 1,
+        "family": "Primary",
+        "description": null,
+        "semantic": false,
+        "css": "#E48096"
+      },
+      {
+        "name": "Primary/400",
+        "key": "365aa417e16d532315a2bef6ea2f69fa7a6c1cd3",
+        "type": "SOLID",
+        "hex": "#DB5573",
+        "alpha": 1,
+        "family": "Primary",
+        "description": null,
+        "semantic": false,
+        "css": "#DB5573"
+      },
+      {
+        "name": "Primary/500",
+        "key": "edff0a9a63495649680f421905aa2a7a5d03fe9e",
+        "type": "SOLID",
+        "hex": "#D22B50",
+        "alpha": 1,
+        "family": "Primary",
+        "description": "Base",
+        "semantic": false,
+        "css": "#D22B50"
+      },
+      {
+        "name": "Primary/600",
+        "key": "f1ef528068243db1d3c63e14a8ed3d74ccea74c9",
+        "type": "SOLID",
+        "hex": "#A82240",
+        "alpha": 1,
+        "family": "Primary",
+        "description": null,
+        "semantic": false,
+        "css": "#A82240"
+      },
+      {
+        "name": "Primary/700",
+        "key": "0a07b9e99ecfb84039f29f87211d66f008ec93e7",
+        "type": "SOLID",
+        "hex": "#7E1A30",
+        "alpha": 1,
+        "family": "Primary",
+        "description": null,
+        "semantic": false,
+        "css": "#7E1A30"
+      },
+      {
+        "name": "Primary/800",
+        "key": "3b6afe4ff28ad1562c4c940e2653541c0cae2cb9",
+        "type": "SOLID",
+        "hex": "#541120",
+        "alpha": 1,
+        "family": "Primary",
+        "description": null,
+        "semantic": false,
+        "css": "#541120"
+      },
+      {
+        "name": "Primary/900",
+        "key": "9954f285ac56bfd49c0128ea055f9ba09cf780bd",
+        "type": "SOLID",
+        "hex": "#2A0910",
+        "alpha": 1,
+        "family": "Primary",
+        "description": null,
+        "semantic": false,
+        "css": "#2A0910"
+      },
+      {
+        "name": "Secondary/25",
+        "key": "76785f5a1a57c33f22e9e669e5c801985a78c2e3",
+        "type": "SOLID",
+        "hex": "#FFFFFF",
+        "alpha": 1,
+        "family": "Secondary",
+        "description": null,
+        "semantic": false,
+        "css": "#FFFFFF"
+      },
+      {
+        "name": "Secondary/50",
+        "key": "5951f58e9eff5d6bb2638c698a575d4763e39a5a",
+        "type": "SOLID",
+        "hex": "#EAEDF9",
+        "alpha": 1,
+        "family": "Secondary",
+        "description": null,
+        "semantic": false,
+        "css": "#EAEDF9"
+      },
+      {
+        "name": "Secondary/100",
+        "key": "79b437848b54f411d74312b2167d9ab7354d697f",
+        "type": "SOLID",
+        "hex": "#D5DCF4",
+        "alpha": 1,
+        "family": "Secondary",
+        "description": null,
+        "semantic": false,
+        "css": "#D5DCF4"
+      },
+      {
+        "name": "Secondary/200",
+        "key": "e97350f2004b5b06dec6ac9588f03b81fa1e985f",
+        "type": "SOLID",
+        "hex": "#AAB9E9",
+        "alpha": 1,
+        "family": "Secondary",
+        "description": null,
+        "semantic": false,
+        "css": "#AAB9E9"
+      },
+      {
+        "name": "Secondary/300",
+        "key": "693bbb241a60554f856328d6899fb058818895d8",
+        "type": "SOLID",
+        "hex": "#8096DE",
+        "alpha": 1,
+        "family": "Secondary",
+        "description": null,
+        "semantic": false,
+        "css": "#8096DE"
+      },
+      {
+        "name": "Secondary/400",
+        "key": "6a77d270e5a22f8dcade014f8df3c429d751cf57",
+        "type": "SOLID",
+        "hex": "#5573D3",
+        "alpha": 1,
+        "family": "Secondary",
+        "description": null,
+        "semantic": false,
+        "css": "#5573D3"
+      },
+      {
+        "name": "Secondary/500",
+        "key": "31aa5a46a8b716d421ec6bc14899b7080c85a8aa",
+        "type": "SOLID",
+        "hex": "#2B50C8",
+        "alpha": 1,
+        "family": "Secondary",
+        "description": "Base",
+        "semantic": false,
+        "css": "#2B50C8"
+      },
+      {
+        "name": "Secondary/600",
+        "key": "1c95a9d5c003ae11ece36a816fe0306b10a2f9f8",
+        "type": "SOLID",
+        "hex": "#2240A0",
+        "alpha": 1,
+        "family": "Secondary",
+        "description": null,
+        "semantic": false,
+        "css": "#2240A0"
+      },
+      {
+        "name": "Secondary/700",
+        "key": "df899624587d839e2d360f92efbd44be87408bac",
+        "type": "SOLID",
+        "hex": "#1A3078",
+        "alpha": 1,
+        "family": "Secondary",
+        "description": null,
+        "semantic": false,
+        "css": "#1A3078"
+      },
+      {
+        "name": "Secondary/800",
+        "key": "926ec39e8793f5157eea8ed8ca52342e76261147",
+        "type": "SOLID",
+        "hex": "#112050",
+        "alpha": 1,
+        "family": "Secondary",
+        "description": null,
+        "semantic": false,
+        "css": "#112050"
+      },
+      {
+        "name": "Secondary/900",
+        "key": "e98f3a7789ace484b849bc45ee3e64521678478c",
+        "type": "SOLID",
+        "hex": "#091028",
+        "alpha": 1,
+        "family": "Secondary",
+        "description": null,
+        "semantic": false,
+        "css": "#091028"
+      },
+      {
+        "name": "Tertiary/25",
+        "key": "ccf5b83568705c1ef0679e8d811868b81ac6b501",
+        "type": "SOLID",
+        "hex": "#F5F6F9",
+        "alpha": 1,
+        "family": "Tertiary",
+        "description": "BG Disabled / Card",
+        "semantic": false,
+        "css": "#F5F6F9"
+      },
+      {
+        "name": "Tertiary/50",
+        "key": "8cd462910b767169dfc5f3b88235e61b6f1ea194",
+        "type": "SOLID",
+        "hex": "#E2E4E8",
+        "alpha": 1,
+        "family": "Tertiary",
+        "description": "Border / Divider",
+        "semantic": false,
+        "css": "#E2E4E8"
+      },
+      {
+        "name": "Tertiary/100",
+        "key": "f608a8e99922d5ed4be7211d525d5e56309cdfd0",
+        "type": "SOLID",
+        "hex": "#CED2D8",
+        "alpha": 1,
+        "family": "Tertiary",
+        "description": null,
+        "semantic": false,
+        "css": "#CED2D8"
+      },
+      {
+        "name": "Tertiary/200",
+        "key": "a0b5ed782b65dedd070c627413ef2166f8c02b45",
+        "type": "SOLID",
+        "hex": "#A8ADB7",
+        "alpha": 1,
+        "family": "Tertiary",
+        "description": "Placeholder / Disabled",
+        "semantic": false,
+        "css": "#A8ADB7"
+      },
+      {
+        "name": "Tertiary/300",
+        "key": "5d7a54b84eb53ac8cceec1c733f3391995c83c20",
+        "type": "SOLID",
+        "hex": "#818996",
+        "alpha": 1,
+        "family": "Tertiary",
+        "description": "Text Grey / Subdued",
+        "semantic": false,
+        "css": "#818996"
+      },
+      {
+        "name": "Tertiary/400",
+        "key": "a4ed38482da3f9840750f21a60e306387ea0b6b2",
+        "type": "SOLID",
+        "hex": "#5B6475",
+        "alpha": 1,
+        "family": "Tertiary",
+        "description": null,
+        "semantic": false,
+        "css": "#5B6475"
+      },
+      {
+        "name": "Tertiary/500",
+        "key": "ca27529790a848649f077087c655182db9adc189",
+        "type": "SOLID",
+        "hex": "#344054",
+        "alpha": 1,
+        "family": "Tertiary",
+        "description": "Base",
+        "semantic": false,
+        "css": "#344054"
+      },
+      {
+        "name": "Tertiary/600",
+        "key": "6cc4ef3273f00fd633b66105d5fc3e5a29f34951",
+        "type": "SOLID",
+        "hex": "#2A3343",
+        "alpha": 1,
+        "family": "Tertiary",
+        "description": null,
+        "semantic": false,
+        "css": "#2A3343"
+      },
+      {
+        "name": "Tertiary/700",
+        "key": "9dc0721453d720fa7078a1997f7fc7ac3b2d9c8c",
+        "type": "SOLID",
+        "hex": "#1F2632",
+        "alpha": 1,
+        "family": "Tertiary",
+        "description": null,
+        "semantic": false,
+        "css": "#1F2632"
+      },
+      {
+        "name": "Tertiary/800",
+        "key": "9fcab6a1819022f98c94c76097f55ede79acedd5",
+        "type": "SOLID",
+        "hex": "#151A22",
+        "alpha": 1,
+        "family": "Tertiary",
+        "description": null,
+        "semantic": false,
+        "css": "#151A22"
+      },
+      {
+        "name": "Tertiary/900",
+        "key": "6db0006beac3d8d9088196c47d5af74f522055a5",
+        "type": "SOLID",
+        "hex": "#0A0D11",
+        "alpha": 1,
+        "family": "Tertiary",
+        "description": null,
+        "semantic": false,
+        "css": "#0A0D11"
+      },
+      {
+        "name": "Error/25",
+        "key": "571c818d77305e9246343477a2fe5b1c4aaa2737",
+        "type": "SOLID",
+        "hex": "#FFFAFA",
+        "alpha": 1,
+        "family": "Error",
+        "description": null,
+        "semantic": false,
+        "css": "#FFFAFA"
+      },
+      {
+        "name": "Error/50",
+        "key": "68d9eda85db0dd459dc88247aa625174fea5915a",
+        "type": "SOLID",
+        "hex": "#FEF3F2",
+        "alpha": 1,
+        "family": "Error",
+        "description": null,
+        "semantic": false,
+        "css": "#FEF3F2"
+      },
+      {
+        "name": "Error/100",
+        "key": "854bab9e385b1540142a097c4891025d8e3a3110",
+        "type": "SOLID",
+        "hex": "#FEE4E2",
+        "alpha": 1,
+        "family": "Error",
+        "description": null,
+        "semantic": false,
+        "css": "#FEE4E2"
+      },
+      {
+        "name": "Error/200",
+        "key": "be69b75b4474795503a48f88925402bafba974c3",
+        "type": "SOLID",
+        "hex": "#FECDCA",
+        "alpha": 1,
+        "family": "Error",
+        "description": null,
+        "semantic": false,
+        "css": "#FECDCA"
+      },
+      {
+        "name": "Error/300",
+        "key": "bf7260e7fefa9ce0351c572e5fd4c527e5362c1a",
+        "type": "SOLID",
+        "hex": "#FDA29B",
+        "alpha": 1,
+        "family": "Error",
+        "description": null,
+        "semantic": false,
+        "css": "#FDA29B"
+      },
+      {
+        "name": "Error/400",
+        "key": "ec53774fef0e3f77ac83508b22ed65e0c4082731",
+        "type": "SOLID",
+        "hex": "#F97066",
+        "alpha": 1,
+        "family": "Error",
+        "description": null,
+        "semantic": false,
+        "css": "#F97066"
+      },
+      {
+        "name": "Error/500",
+        "key": "26f7f65e1e612a8496012224776062e3bf691e73",
+        "type": "SOLID",
+        "hex": "#F04438",
+        "alpha": 1,
+        "family": "Error",
+        "description": "Base",
+        "semantic": false,
+        "css": "#F04438"
+      },
+      {
+        "name": "Error/600",
+        "key": "5294e0802a81a641bf94f93780854f906f18ad99",
+        "type": "SOLID",
+        "hex": "#D92D20",
+        "alpha": 1,
+        "family": "Error",
+        "description": null,
+        "semantic": false,
+        "css": "#D92D20"
+      },
+      {
+        "name": "Error/700",
+        "key": "baccda82560dd3ea1c7847068a350c420db84fd2",
+        "type": "SOLID",
+        "hex": "#B32318",
+        "alpha": 1,
+        "family": "Error",
+        "description": null,
+        "semantic": false,
+        "css": "#B32318"
+      },
+      {
+        "name": "Error/800",
+        "key": "3420905c5b2e72190f33ada661080ead705f9e31",
+        "type": "SOLID",
+        "hex": "#912018",
+        "alpha": 1,
+        "family": "Error",
+        "description": null,
+        "semantic": false,
+        "css": "#912018"
+      },
+      {
+        "name": "Error/900",
+        "key": "f6cc49517257d140aa34388f12bade2bd484ed4d",
+        "type": "SOLID",
+        "hex": "#7A271A",
+        "alpha": 1,
+        "family": "Error",
+        "description": null,
+        "semantic": false,
+        "css": "#7A271A"
+      },
+      {
+        "name": "Warning/25",
+        "key": "51430929010cd908ecc3d7d1edcdcc220c9ee843",
+        "type": "SOLID",
+        "hex": "#FFFCF5",
+        "alpha": 1,
+        "family": "Warning",
+        "description": null,
+        "semantic": false,
+        "css": "#FFFCF5"
+      },
+      {
+        "name": "Warning/50",
+        "key": "900f725128a58be307b33f450d56878c28fcc00a",
+        "type": "SOLID",
+        "hex": "#FFFAEB",
+        "alpha": 1,
+        "family": "Warning",
+        "description": null,
+        "semantic": false,
+        "css": "#FFFAEB"
+      },
+      {
+        "name": "Warning/100",
+        "key": "cb12241d80fb4e9007ebaf782f71c048da8d2146",
+        "type": "SOLID",
+        "hex": "#FEEFC7",
+        "alpha": 1,
+        "family": "Warning",
+        "description": null,
+        "semantic": false,
+        "css": "#FEEFC7"
+      },
+      {
+        "name": "Warning/200",
+        "key": "b04e82b1c1c48634867656d794246ce86a6fe9aa",
+        "type": "SOLID",
+        "hex": "#FEDF89",
+        "alpha": 1,
+        "family": "Warning",
+        "description": null,
+        "semantic": false,
+        "css": "#FEDF89"
+      },
+      {
+        "name": "Warning/300",
+        "key": "e4111b342c601b97069a50c761297f86452ece31",
+        "type": "SOLID",
+        "hex": "#FEC84B",
+        "alpha": 1,
+        "family": "Warning",
+        "description": null,
+        "semantic": false,
+        "css": "#FEC84B"
+      },
+      {
+        "name": "Warning/400",
+        "key": "9a1faace628272dabcfa43d319bbf8f8431ccf83",
+        "type": "SOLID",
+        "hex": "#FDB022",
+        "alpha": 1,
+        "family": "Warning",
+        "description": null,
+        "semantic": false,
+        "css": "#FDB022"
+      },
+      {
+        "name": "Warning/500",
+        "key": "b2e80f263fea3fc023821d147ab9c02c946ee93e",
+        "type": "SOLID",
+        "hex": "#F79009",
+        "alpha": 1,
+        "family": "Warning",
+        "description": "Base",
+        "semantic": false,
+        "css": "#F79009"
+      },
+      {
+        "name": "Warning/600",
+        "key": "cc4d8a3d481263166be3740d6faebaf58647030d",
+        "type": "SOLID",
+        "hex": "#DC6803",
+        "alpha": 1,
+        "family": "Warning",
+        "description": null,
+        "semantic": false,
+        "css": "#DC6803"
+      },
+      {
+        "name": "Warning/700",
+        "key": "6114cc5f6768f6c8243046733e03f6dde9a74269",
+        "type": "SOLID",
+        "hex": "#B54708",
+        "alpha": 1,
+        "family": "Warning",
+        "description": null,
+        "semantic": false,
+        "css": "#B54708"
+      },
+      {
+        "name": "Warning/800",
+        "key": "2c417ee61079730e5c3e42a9bb9019be6459cf1b",
+        "type": "SOLID",
+        "hex": "#93370D",
+        "alpha": 1,
+        "family": "Warning",
+        "description": null,
+        "semantic": false,
+        "css": "#93370D"
+      },
+      {
+        "name": "Warning/900",
+        "key": "d4ad0fb632739e329b64042b2801674bd07ac659",
+        "type": "SOLID",
+        "hex": "#792E0D",
+        "alpha": 1,
+        "family": "Warning",
+        "description": null,
+        "semantic": false,
+        "css": "#792E0D"
+      },
+      {
+        "name": "Success/25",
+        "key": "2a1fec51fe28458a3bd91a5d78ae67cb576c934b",
+        "type": "SOLID",
+        "hex": "#F6FEF9",
+        "alpha": 1,
+        "family": "Success",
+        "description": null,
+        "semantic": false,
+        "css": "#F6FEF9"
+      },
+      {
+        "name": "Success/50",
+        "key": "e6d6d7840f0f7447e2043b2c4fe4f6600fd88bca",
+        "type": "SOLID",
+        "hex": "#ECFDF3",
+        "alpha": 1,
+        "family": "Success",
+        "description": null,
+        "semantic": false,
+        "css": "#ECFDF3"
+      },
+      {
+        "name": "Success/100",
+        "key": "923cedccbc1d22323bf7d3a346976766636401c7",
+        "type": "SOLID",
+        "hex": "#D1FADF",
+        "alpha": 1,
+        "family": "Success",
+        "description": null,
+        "semantic": false,
+        "css": "#D1FADF"
+      },
+      {
+        "name": "Success/200",
+        "key": "62bff2fd357e13de2b4744c669b8a68754f7efa0",
+        "type": "SOLID",
+        "hex": "#A6F4C5",
+        "alpha": 1,
+        "family": "Success",
+        "description": null,
+        "semantic": false,
+        "css": "#A6F4C5"
+      },
+      {
+        "name": "Success/300",
+        "key": "f317ad8d5c698a803f06191d1ba0196c6e655c7c",
+        "type": "SOLID",
+        "hex": "#6CE9A6",
+        "alpha": 1,
+        "family": "Success",
+        "description": null,
+        "semantic": false,
+        "css": "#6CE9A6"
+      },
+      {
+        "name": "Success/400",
+        "key": "110cb5ccd879effaeaf035e36d444383148014f6",
+        "type": "SOLID",
+        "hex": "#32D583",
+        "alpha": 1,
+        "family": "Success",
+        "description": null,
+        "semantic": false,
+        "css": "#32D583"
+      },
+      {
+        "name": "Success/500",
+        "key": "4a42e626d358d237a2777239c147b34b085fbe1d",
+        "type": "SOLID",
+        "hex": "#12B76A",
+        "alpha": 1,
+        "family": "Success",
+        "description": "Base",
+        "semantic": false,
+        "css": "#12B76A"
+      },
+      {
+        "name": "Success/600",
+        "key": "e950577d42e81b4f4730ffd71d8ccfdc3a385ad4",
+        "type": "SOLID",
+        "hex": "#039855",
+        "alpha": 1,
+        "family": "Success",
+        "description": null,
+        "semantic": false,
+        "css": "#039855"
+      },
+      {
+        "name": "Success/700",
+        "key": "30f798b83adca9bd76ebb9507aced2fb482cb409",
+        "type": "SOLID",
+        "hex": "#027948",
+        "alpha": 1,
+        "family": "Success",
+        "description": null,
+        "semantic": false,
+        "css": "#027948"
+      },
+      {
+        "name": "Success/800",
+        "key": "89bc6274b2668afce9704b39650c75c0a8b254c8",
+        "type": "SOLID",
+        "hex": "#05603A",
+        "alpha": 1,
+        "family": "Success",
+        "description": null,
+        "semantic": false,
+        "css": "#05603A"
+      },
+      {
+        "name": "Success/900",
+        "key": "537319231bf7b70359f747319a509abdc3088e95",
+        "type": "SOLID",
+        "hex": "#054F31",
+        "alpha": 1,
+        "family": "Success",
+        "description": null,
+        "semantic": false,
+        "css": "#054F31"
+      },
+      {
+        "name": "Information/25",
+        "key": "9b62ddbf3b05711d51172311e3af35d29a31927c",
+        "type": "SOLID",
+        "hex": "#F5FAFF",
+        "alpha": 1,
+        "family": "Information",
+        "description": null,
+        "semantic": false,
+        "css": "#F5FAFF"
+      },
+      {
+        "name": "Information/50",
+        "key": "931993c1b4f237ea95523fbc5e4d61645fa31f21",
+        "type": "SOLID",
+        "hex": "#EFF8FF",
+        "alpha": 1,
+        "family": "Information",
+        "description": null,
+        "semantic": false,
+        "css": "#EFF8FF"
+      },
+      {
+        "name": "Information/100",
+        "key": "92175364681a02f257f15f60cf2c21f61bab48bd",
+        "type": "SOLID",
+        "hex": "#D1E9FF",
+        "alpha": 1,
+        "family": "Information",
+        "description": null,
+        "semantic": false,
+        "css": "#D1E9FF"
+      },
+      {
+        "name": "Information/200",
+        "key": "55f2708567c4d73efd3037f6a4f46d877b0dd40b",
+        "type": "SOLID",
+        "hex": "#B2DDFF",
+        "alpha": 1,
+        "family": "Information",
+        "description": null,
+        "semantic": false,
+        "css": "#B2DDFF"
+      },
+      {
+        "name": "Information/300",
+        "key": "8ee05ca2047196c32dda43114f38d8f5ae26201c",
+        "type": "SOLID",
+        "hex": "#84CAFF",
+        "alpha": 1,
+        "family": "Information",
+        "description": null,
+        "semantic": false,
+        "css": "#84CAFF"
+      },
+      {
+        "name": "Information/400",
+        "key": "3ceb4a3192a8e8fe678438fc58a867b29978c02e",
+        "type": "SOLID",
+        "hex": "#53B1FD",
+        "alpha": 1,
+        "family": "Information",
+        "description": null,
+        "semantic": false,
+        "css": "#53B1FD"
+      },
+      {
+        "name": "Information/500",
+        "key": "40230ca68f72453ab2951c4fcd998301a30f0391",
+        "type": "SOLID",
+        "hex": "#2E90FA",
+        "alpha": 1,
+        "family": "Information",
+        "description": "Base",
+        "semantic": false,
+        "css": "#2E90FA"
+      },
+      {
+        "name": "Information/600",
+        "key": "43d035d801eb47cf06c26383412c65b2a83305d6",
+        "type": "SOLID",
+        "hex": "#1570EF",
+        "alpha": 1,
+        "family": "Information",
+        "description": null,
+        "semantic": false,
+        "css": "#1570EF"
+      },
+      {
+        "name": "Information/700",
+        "key": "6a74f32d0164e70b2de61f3311abf8af04817e20",
+        "type": "SOLID",
+        "hex": "#175CD3",
+        "alpha": 1,
+        "family": "Information",
+        "description": null,
+        "semantic": false,
+        "css": "#175CD3"
+      },
+      {
+        "name": "Information/800",
+        "key": "9c96ec590eaba766d8937c2276d39f836cf5c978",
+        "type": "SOLID",
+        "hex": "#1849A9",
+        "alpha": 1,
+        "family": "Information",
+        "description": null,
+        "semantic": false,
+        "css": "#1849A9"
+      },
+      {
+        "name": "Information/900",
+        "key": "05030e106ce181db353a956df0592f3c522b8dcc",
+        "type": "SOLID",
+        "hex": "#194185",
+        "alpha": 1,
+        "family": "Information",
+        "description": null,
+        "semantic": false,
+        "css": "#194185"
+      },
+      {
+        "name": "Base/Primary",
+        "key": "2c08a3d9bbeaed9cb5f0cdf903ef7cf9a887b3e7",
+        "type": "SOLID",
+        "hex": "#344054",
+        "alpha": 1,
+        "family": "Base",
+        "description": null,
+        "semantic": true,
+        "css": "#344054"
+      },
+      {
+        "name": "Base/Grey",
+        "key": "fb832e42c943ecfd4fe49f2d7995e5676177fac3",
+        "type": "SOLID",
+        "hex": "#667085",
+        "alpha": 1,
+        "family": "Base",
+        "description": "Subdued",
+        "semantic": true,
+        "css": "#667085"
+      },
+      {
+        "name": "Base/Black",
+        "key": "f684ac4d912ddc3859c3680cbd14d446ca1e3f72",
+        "type": "SOLID",
+        "hex": "#000000",
+        "alpha": 1,
+        "family": "Base",
+        "description": "Text",
+        "semantic": true,
+        "css": "#000000"
+      },
+      {
+        "name": "Base/White",
+        "key": "e5daa7117d91bb7efdcb17b3ee5d24db84d38816",
+        "type": "SOLID",
+        "hex": "#FFFFFF",
+        "alpha": 1,
+        "family": "Base",
+        "description": null,
+        "semantic": true,
+        "css": "#FFFFFF"
+      },
+      {
+        "name": "Base/Popup BG",
+        "key": "a9cf0ab174d170281827fc9f9faa68be1575ce3f",
+        "type": "SOLID",
+        "hex": "#444B55",
+        "alpha": 0.4,
+        "family": "Base",
+        "description": null,
+        "semantic": true,
+        "css": "rgb(68 75 85 / 40%)"
+      },
+      {
+        "name": "Base/Placeholder & Disabled",
+        "key": "010b5f868266e42e919d838669d7e73e6981ef31",
+        "type": "SOLID",
+        "hex": "#ADB2C7",
+        "alpha": 1,
+        "family": "Base",
+        "description": null,
+        "semantic": true,
+        "css": "#ADB2C7"
+      },
+      {
+        "name": "Base/Border",
+        "key": "d6962991963132861f1491e85e464f8e873e8a27",
+        "type": "SOLID",
+        "hex": "#DEE3ED",
+        "alpha": 1,
+        "family": "Base",
+        "description": null,
+        "semantic": true,
+        "css": "#DEE3ED"
+      },
+      {
+        "name": "Base/Divider",
+        "key": "6d6664121efaea6746bed2e97b8ee273d97b6ce0",
+        "type": "SOLID",
+        "hex": "#EEF0F7",
+        "alpha": 1,
+        "family": "Base",
+        "description": null,
+        "semantic": true,
+        "css": "#EEF0F7"
+      },
+      {
+        "name": "Base/BG Disabled",
+        "key": "7cb18a6b7da266324b679fd9a11cd34ad61028f4",
+        "type": "SOLID",
+        "hex": "#F1F3F7",
+        "alpha": 1,
+        "family": "Base",
+        "description": null,
+        "semantic": true,
+        "css": "#F1F3F7"
+      },
+      {
+        "name": "Base/Card",
+        "key": "85c7db46206253e9a2dbe09fbfba0081eac97025",
+        "type": "SOLID",
+        "hex": "#F6F9FC",
+        "alpha": 1,
+        "family": "Base",
+        "description": null,
+        "semantic": true,
+        "css": "#F6F9FC"
+      },
+      {
+        "name": "Section/Lv 1",
+        "key": "0350ebebc7255ddf075d82c611980da4eddf62c2",
+        "type": "SOLID",
+        "hex": "#444444",
+        "alpha": 1,
+        "family": "Section",
+        "description": null,
+        "semantic": false,
+        "css": "#444444"
+      },
+      {
+        "name": "Section/Lv 2",
+        "key": "a93d379af44ea81ed84ef1093b07a7888c36fa58",
+        "type": "SOLID",
+        "hex": "#2D2D2D",
+        "alpha": 1,
+        "family": "Section",
+        "description": null,
+        "semantic": false,
+        "css": "#2D2D2D"
+      },
+      {
+        "name": "Section/Lv 3",
+        "key": "1bb2b7075e1f481a9ef0e5b36a880065678bef81",
+        "type": "SOLID",
+        "hex": "#1A1919",
+        "alpha": 1,
+        "family": "Section",
+        "description": null,
+        "semantic": false,
+        "css": "#1A1919"
+      },
+      {
+        "name": "Section/In Progress",
+        "key": "36936f4f5b10550bf10a423897002a49f9279aee",
+        "type": "SOLID",
+        "hex": "#1A3078",
+        "alpha": 1,
+        "family": "Section",
+        "description": null,
+        "semantic": false,
+        "css": "#1A3078"
+      },
+      {
+        "name": "Section/In Review",
+        "key": "341384d2f0aa536098a9336334fa83664070bd41",
+        "type": "SOLID",
+        "hex": "#4A0C8C",
+        "alpha": 1,
+        "family": "Section",
+        "description": "Section In Review PM",
+        "semantic": false,
+        "css": "#4A0C8C"
+      },
+      {
+        "name": "Section/Ready to Dev",
+        "key": "4268760deac3beab7a411dd191263d77ab885150",
+        "type": "SOLID",
+        "hex": "#045131",
+        "alpha": 1,
+        "family": "Section",
+        "description": null,
+        "semantic": false,
+        "css": "#045131"
+      },
+      {
+        "name": "Section/Edge Case",
+        "key": "695397f2a44dcc8efd4bf20cb906cfb59b2055c5",
+        "type": "SOLID",
+        "hex": "#F79009",
+        "alpha": 0.2,
+        "family": "Section",
+        "description": null,
+        "semantic": false,
+        "css": "rgb(247 144 9 / 20%)"
+      },
+      {
+        "name": "Section/Error Case",
+        "key": "16c269147dec56a420b45040cc4708739d3495e6",
+        "type": "SOLID",
+        "hex": "#F04438",
+        "alpha": 0.2,
+        "family": "Section",
+        "description": null,
+        "semantic": false,
+        "css": "rgb(240 68 56 / 20%)"
+      }
+    ],
+    "text": [
+      {
+        "name": "Heading/Heading 1",
+        "key": "dad4ca3eb01e4e85af88494292492e81fdd03351",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 60,
+        "lineHeight": 72,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Heading"
+      },
+      {
+        "name": "Heading/Heading 2",
+        "key": "068dd6b14e76ad7f779b4af73a3ba041db011e23",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 48,
+        "lineHeight": 56,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Heading"
+      },
+      {
+        "name": "Heading/Heading 3",
+        "key": "49b7721df660c053e7ab26c5f57e2b49ff1f755f",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 36,
+        "lineHeight": 44,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Heading"
+      },
+      {
+        "name": "Heading/Heading 4",
+        "key": "9f2ba7863e1dfc3041a859496cd8579d8c34484c",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 30,
+        "lineHeight": 40,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Heading"
+      },
+      {
+        "name": "Heading/Heading 5",
+        "key": "6324100672a25a3e8a422602b365f9121f31691d",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 24,
+        "lineHeight": 36,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Heading"
+      },
+      {
+        "name": "Heading/Heading 6",
+        "key": "d04dac47a5881dfcd77fc0a1b205891a80b1407f",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 20,
+        "lineHeight": 28,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Heading"
+      },
+      {
+        "name": "Body/Large/Regular",
+        "key": "94164903b74f0ed55bec0636f70c6923f06c1ac5",
+        "family": "Open Sans",
+        "style": "Regular",
+        "fontSize": 18,
+        "lineHeight": 28,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Body"
+      },
+      {
+        "name": "Body/Large/Semibold",
+        "key": "4c78080b52bdc2ba4a8c1bb555621bf108a4da22",
+        "family": "Open Sans",
+        "style": "SemiBold",
+        "fontSize": 18,
+        "lineHeight": 28,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Body"
+      },
+      {
+        "name": "Body/Large/Bold",
+        "key": "e50320b57800806d98a5dd77b0accefffd7309c1",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 18,
+        "lineHeight": 28,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Body"
+      },
+      {
+        "name": "Body/Large/Italic",
+        "key": "52c77ccb925d00301150ffc21185535a13f621ab",
+        "family": "Open Sans",
+        "style": "Italic",
+        "fontSize": 18,
+        "lineHeight": 28,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Body"
+      },
+      {
+        "name": "Body/Large/Underline",
+        "key": "bb9f3036ab4d35b73c4aa551bc30004e670142d7",
+        "family": "Open Sans",
+        "style": "Regular",
+        "fontSize": 18,
+        "lineHeight": 28,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "desktop",
+        "group": "Body"
+      },
+      {
+        "name": "Body/Large/Underline Semibold",
+        "key": "59c9c7a1be59d50aa1b2de74115ccf55d21d6e84",
+        "family": "Open Sans",
+        "style": "SemiBold",
+        "fontSize": 18,
+        "lineHeight": 28,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "desktop",
+        "group": "Body"
+      },
+      {
+        "name": "Body/Large/Underline Bold",
+        "key": "f7e603c347822e295209f72a4cdf765ad296429f",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 18,
+        "lineHeight": 28,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "desktop",
+        "group": "Body"
+      },
+      {
+        "name": "Body/Small/Regular",
+        "key": "5058687182984eb2e4bf32fb8cd62811eb679f80",
+        "family": "Open Sans",
+        "style": "Regular",
+        "fontSize": 16,
+        "lineHeight": 24,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Body"
+      },
+      {
+        "name": "Body/Small/Semibold",
+        "key": "2138493c803d278d2fe0de2e9f1db1a4a39a2124",
+        "family": "Open Sans",
+        "style": "SemiBold",
+        "fontSize": 16,
+        "lineHeight": 24,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Body"
+      },
+      {
+        "name": "Body/Small/Bold",
+        "key": "4c6600f0ac8f6de3a442205ef64d015cac37c3c7",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 16,
+        "lineHeight": 24,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Body"
+      },
+      {
+        "name": "Body/Small/Italic",
+        "key": "652ae7bb01b0220128e9c5a36e877531222c405d",
+        "family": "Open Sans",
+        "style": "Italic",
+        "fontSize": 16,
+        "lineHeight": 24,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Body"
+      },
+      {
+        "name": "Body/Small/Underline",
+        "key": "ddcf10a81ccf7a1fd1ae9935b12917794d7376f5",
+        "family": "Open Sans",
+        "style": "Regular",
+        "fontSize": 16,
+        "lineHeight": 24,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "desktop",
+        "group": "Body"
+      },
+      {
+        "name": "Body/Small/Underline Semibold",
+        "key": "40938f1db0152d8e418b007179b9b20b2ddd3050",
+        "family": "Open Sans",
+        "style": "SemiBold",
+        "fontSize": 16,
+        "lineHeight": 24,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "desktop",
+        "group": "Body"
+      },
+      {
+        "name": "Body/Small/Underline Bold",
+        "key": "cafb0272fab134bddf76de95edd2e36e4705f43f",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 16,
+        "lineHeight": 24,
+        "letterSpacing": -0.08,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "desktop",
+        "group": "Body"
+      },
+      {
+        "name": "Caption/Large/Regular",
+        "key": "277e3e6dc55198ce6ba6aad66d619717cfb4afd1",
+        "family": "Open Sans",
+        "style": "Regular",
+        "fontSize": 14,
+        "lineHeight": 20,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Caption"
+      },
+      {
+        "name": "Caption/Large/Semibold",
+        "key": "a4ee63c85ac26d637f0212edafe9db41b735c584",
+        "family": "Open Sans",
+        "style": "SemiBold",
+        "fontSize": 14,
+        "lineHeight": 20,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Caption"
+      },
+      {
+        "name": "Caption/Large/Bold",
+        "key": "68f0c425269542c89ff993d7e185f21789ef8ec4",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 14,
+        "lineHeight": 20,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Caption"
+      },
+      {
+        "name": "Caption/Large/Italic",
+        "key": "9a63c6ebe4218ab1f1795ef011a2566229db99bf",
+        "family": "Open Sans",
+        "style": "Italic",
+        "fontSize": 14,
+        "lineHeight": 20,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Caption"
+      },
+      {
+        "name": "Caption/Large/Underline",
+        "key": "31fd3155d89d08689db4cf221b5826e802f9f1e3",
+        "family": "Open Sans",
+        "style": "Regular",
+        "fontSize": 14,
+        "lineHeight": 20,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "desktop",
+        "group": "Caption"
+      },
+      {
+        "name": "Caption/Large/Underline Semibold",
+        "key": "625cd6f61bd395e7b98baf57d3fb4b5fc557aa97",
+        "family": "Open Sans",
+        "style": "SemiBold",
+        "fontSize": 14,
+        "lineHeight": 20,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "desktop",
+        "group": "Caption"
+      },
+      {
+        "name": "Caption/Large/Underline Bold",
+        "key": "75bcbaa9d6dae8034317f39d8480a57002783b8b",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 14,
+        "lineHeight": 20,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "desktop",
+        "group": "Caption"
+      },
+      {
+        "name": "Caption/Small/Regular",
+        "key": "ebada2404940d8519f92cf5d252883ebf4d94ff8",
+        "family": "Open Sans",
+        "style": "Regular",
+        "fontSize": 12,
+        "lineHeight": 18,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Caption"
+      },
+      {
+        "name": "Caption/Small/Semibold",
+        "key": "7b65e2c8a83e9c206db71a8d9d26982dda65be37",
+        "family": "Open Sans",
+        "style": "SemiBold",
+        "fontSize": 12,
+        "lineHeight": 18,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Caption"
+      },
+      {
+        "name": "Caption/Small/Bold",
+        "key": "564cb381a667a20cf98e88ed6c33a2ec9bc715ca",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 12,
+        "lineHeight": 18,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Caption"
+      },
+      {
+        "name": "Caption/Small/Italic",
+        "key": "036531468615cf79a9947befb6c45884a041ec23",
+        "family": "Open Sans",
+        "style": "Italic",
+        "fontSize": 12,
+        "lineHeight": 18,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "desktop",
+        "group": "Caption"
+      },
+      {
+        "name": "Caption/Small/Underline",
+        "key": "03928d9b2a45bc945f55797bb6b44247f1b553d3",
+        "family": "Open Sans",
+        "style": "Regular",
+        "fontSize": 12,
+        "lineHeight": 18,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "desktop",
+        "group": "Caption"
+      },
+      {
+        "name": "Caption/Small/Underline Semibold",
+        "key": "aa1bde2c57e1fa99fb504a210662a51a35924714",
+        "family": "Open Sans",
+        "style": "SemiBold",
+        "fontSize": 12,
+        "lineHeight": 18,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "desktop",
+        "group": "Caption"
+      },
+      {
+        "name": "Caption/Small/Underline Bold",
+        "key": "23dee8c069862bcc6ed48b5abfc06eec82acae55",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 12,
+        "lineHeight": 18,
+        "letterSpacing": -0.08,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "desktop",
+        "group": "Caption"
+      },
+      {
+        "name": "Mobile/Heading/Heading 1",
+        "key": "a152f004137ec5519f0578d1020e3b1f6b46422f",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 34,
+        "lineHeight": 48,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Heading"
+      },
+      {
+        "name": "Mobile/Heading/Heading 2",
+        "key": "a2f8469a7d36adf8825be97d2157f43056be26ab",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 28,
+        "lineHeight": 42,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Heading"
+      },
+      {
+        "name": "Mobile/Heading/Heading 3",
+        "key": "40b1b1905ad5c16e9e378fc460bfff72fc59a336",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 24,
+        "lineHeight": 36,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Heading"
+      },
+      {
+        "name": "Mobile/Heading/Heading 4",
+        "key": "579b7c03944df5fa7b4cc2fda318efb0220ac7f4",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 22,
+        "lineHeight": 32,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Heading"
+      },
+      {
+        "name": "Mobile/Heading/Heading 5",
+        "key": "5eb450235626e7da0fb3f43eed48384e487c68d3",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 20,
+        "lineHeight": 28,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Heading"
+      },
+      {
+        "name": "Mobile/Heading/Heading",
+        "key": "cc2674714cabfff7ef58f7a2bca085ae7d59f0c5",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 18,
+        "lineHeight": 28,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Heading"
+      },
+      {
+        "name": "Mobile/Body/Large/Regular",
+        "key": "098766e949e90ffe40aa3ddffde76a081436c27c",
+        "family": "Open Sans",
+        "style": "Regular",
+        "fontSize": 16,
+        "lineHeight": 24,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Body"
+      },
+      {
+        "name": "Mobile/Body/Large/Semibold",
+        "key": "9fe93810644f74e55212ce0993a40b66e0e68736",
+        "family": "Open Sans",
+        "style": "SemiBold",
+        "fontSize": 16,
+        "lineHeight": 24,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Body"
+      },
+      {
+        "name": "Mobile/Body/Large/Bold",
+        "key": "9c0a8299faa8730cb8ea37ab965bfb8cf1fed79f",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 16,
+        "lineHeight": 24,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Body"
+      },
+      {
+        "name": "Mobile/Body/Large/Italic",
+        "key": "f380b99c3cc64c96eb3a5b33b60eb5bdd385d4cc",
+        "family": "Open Sans",
+        "style": "Italic",
+        "fontSize": 16,
+        "lineHeight": 24,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Body"
+      },
+      {
+        "name": "Mobile/Body/Large/Underline",
+        "key": "2f3ed2a4c66088cf0126fa997630fd74a34a4d15",
+        "family": "Open Sans",
+        "style": "Regular",
+        "fontSize": 16,
+        "lineHeight": 24,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "mobile",
+        "group": "Body"
+      },
+      {
+        "name": "Mobile/Body/Large/Underline Semibold",
+        "key": "84399b4a2e0a74d9c0e547399c6503bd792b1aa3",
+        "family": "Open Sans",
+        "style": "SemiBold",
+        "fontSize": 16,
+        "lineHeight": 24,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "mobile",
+        "group": "Body"
+      },
+      {
+        "name": "Mobile/Body/Large/Underline Bold",
+        "key": "8544a80fa3a6281029b9f98e37bad9394286dc04",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 16,
+        "lineHeight": 24,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "mobile",
+        "group": "Body"
+      },
+      {
+        "name": "Mobile/Body/Small/Regular",
+        "key": "96e749712e9abe7625620b4374e0b4775cc686fc",
+        "family": "Open Sans",
+        "style": "Regular",
+        "fontSize": 14,
+        "lineHeight": 20,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Body"
+      },
+      {
+        "name": "Mobile/Body/Small/Semibold",
+        "key": "b2b9ad5206c54a507b25fff3813249e4421a67a3",
+        "family": "Open Sans",
+        "style": "SemiBold",
+        "fontSize": 14,
+        "lineHeight": 20,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Body"
+      },
+      {
+        "name": "Mobile/Body/Small/Bold",
+        "key": "47c19aa8f3faebae8eaf8fabb3f860c0a3e203d9",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 14,
+        "lineHeight": 20,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Body"
+      },
+      {
+        "name": "Mobile/Body/Small/Italic",
+        "key": "6db13470fb02e55eba5d247324481d6a7b0c0c79",
+        "family": "Open Sans",
+        "style": "Italic",
+        "fontSize": 14,
+        "lineHeight": 20,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Body"
+      },
+      {
+        "name": "Mobile/Body/Small/Underline",
+        "key": "1dcb6ce1ecf798abd0ec2e123b7794211f950e77",
+        "family": "Open Sans",
+        "style": "Regular",
+        "fontSize": 14,
+        "lineHeight": 20,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "mobile",
+        "group": "Body"
+      },
+      {
+        "name": "Mobile/Body/Small/Underline Semibold",
+        "key": "e0c2978af41163d40fe768ced91e79599dbb4e16",
+        "family": "Open Sans",
+        "style": "SemiBold",
+        "fontSize": 14,
+        "lineHeight": 20,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "mobile",
+        "group": "Body"
+      },
+      {
+        "name": "Mobile/Body/Small/Underline Bold",
+        "key": "f7ab2b06052481e27e262a43de08ffbd839eac19",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 14,
+        "lineHeight": 20,
+        "letterSpacing": -0.08,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "mobile",
+        "group": "Body"
+      },
+      {
+        "name": "Mobile/Caption/Large/Regular",
+        "key": "a847cbc446b4e91b246cf31e0e7bd7dcd716cefb",
+        "family": "Open Sans",
+        "style": "Regular",
+        "fontSize": 12,
+        "lineHeight": 18,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Caption"
+      },
+      {
+        "name": "Mobile/Caption/Large/Semibold",
+        "key": "7b89c41ad4dc315a2a25388e46d95a252dcccf48",
+        "family": "Open Sans",
+        "style": "SemiBold",
+        "fontSize": 12,
+        "lineHeight": 18,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Caption"
+      },
+      {
+        "name": "Mobile/Caption/Large/Bold",
+        "key": "a8eb28485e76ea88a39f301beb38dcc0c8fcc88f",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 12,
+        "lineHeight": 18,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Caption"
+      },
+      {
+        "name": "Mobile/Caption/Large/Italic",
+        "key": "a075ce358ff394f2a4f41168a85c00724120f8e6",
+        "family": "Open Sans",
+        "style": "Italic",
+        "fontSize": 12,
+        "lineHeight": 18,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Caption"
+      },
+      {
+        "name": "Mobile/Caption/Large/Underline",
+        "key": "818730ef15ca366ad82e88eeecddba3bdf97eae8",
+        "family": "Open Sans",
+        "style": "Regular",
+        "fontSize": 12,
+        "lineHeight": 18,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "mobile",
+        "group": "Caption"
+      },
+      {
+        "name": "Mobile/Caption/Large/Underline Semibold",
+        "key": "cfe470df6d4fa27bd101f8b9e3ed5cae4fe51516",
+        "family": "Open Sans",
+        "style": "SemiBold",
+        "fontSize": 12,
+        "lineHeight": 18,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "mobile",
+        "group": "Caption"
+      },
+      {
+        "name": "Mobile/Caption/Large/Underline Bold",
+        "key": "5aa09b48bab7c16219e466b355e12c5c75d81169",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 12,
+        "lineHeight": 18,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "mobile",
+        "group": "Caption"
+      },
+      {
+        "name": "Mobile/Caption/Small/Regular",
+        "key": "bd3515dca0ee6b2f3fc7c0ac0428bd228aecf9a3",
+        "family": "Open Sans",
+        "style": "Regular",
+        "fontSize": 10,
+        "lineHeight": 18,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Caption"
+      },
+      {
+        "name": "Mobile/Caption/Small/Semibold",
+        "key": "52ac1800035c94cf77ad306351c8430ea6070e41",
+        "family": "Open Sans",
+        "style": "SemiBold",
+        "fontSize": 10,
+        "lineHeight": 18,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Caption"
+      },
+      {
+        "name": "Mobile/Caption/Small/Bold",
+        "key": "38304dc16946129b4601d140c2360068b81f9215",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 10,
+        "lineHeight": 18,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Caption"
+      },
+      {
+        "name": "Mobile/Caption/Small/Italic",
+        "key": "1e57f284277d17b38c49e7d90460adb3080aed9c",
+        "family": "Open Sans",
+        "style": "Italic",
+        "fontSize": 10,
+        "lineHeight": 18,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": null,
+        "scope": "mobile",
+        "group": "Caption"
+      },
+      {
+        "name": "Mobile/Caption/Small/Underline",
+        "key": "a5dfd6748997320a42414d16a35e69a02413c1f8",
+        "family": "Open Sans",
+        "style": "Regular",
+        "fontSize": 10,
+        "lineHeight": 18,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "mobile",
+        "group": "Caption"
+      },
+      {
+        "name": "Mobile/Caption/Small/Underline Semibold",
+        "key": "5231b6fd152f8af99a52139c1ffb29e721fcb426",
+        "family": "Open Sans",
+        "style": "SemiBold",
+        "fontSize": 10,
+        "lineHeight": 18,
+        "letterSpacing": 0,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "mobile",
+        "group": "Caption"
+      },
+      {
+        "name": "Mobile/Caption/Small/Underline Bold",
+        "key": "2ca61ae61b0efa3edb3daf4cf95bbc8b6ab9db8c",
+        "family": "Open Sans",
+        "style": "Bold",
+        "fontSize": 10,
+        "lineHeight": 18,
+        "letterSpacing": -0.08,
+        "textCase": null,
+        "textDecoration": "UNDERLINE",
+        "scope": "mobile",
+        "group": "Caption"
+      }
+    ],
+    "elevation": [
+      {
+        "name": "Elevation-0",
+        "key": "67ef0c25240e8142b90e36528a6844575f189c99",
+        "effects": [
+          {
+            "type": "DROP_SHADOW",
+            "x": 0,
+            "y": 0,
+            "blur": 0,
+            "spread": 2,
+            "color": "#EBF0FF",
+            "alpha": 1
+          }
+        ],
+        "css": "0px 0px 0px 2px #EBF0FF"
+      },
+      {
+        "name": "Elevation-1",
+        "key": "8197e88feb5f7695789fe3a6ec3d36a0fbf97abd",
+        "effects": [
+          {
+            "type": "DROP_SHADOW",
+            "x": 0,
+            "y": 1,
+            "blur": 0,
+            "spread": 0,
+            "color": "#000000",
+            "alpha": 0.05
+          }
+        ],
+        "css": "0px 1px 0px 0px rgba(0, 0, 0, 0.05)"
+      },
+      {
+        "name": "Elevation-2",
+        "key": "11dd5f9e737eebdb97855471fc458ad09fa9bc6f",
+        "effects": [
+          {
+            "type": "DROP_SHADOW",
+            "x": 0,
+            "y": 1,
+            "blur": 1,
+            "spread": 0,
+            "color": "#000000",
+            "alpha": 0.05
+          },
+          {
+            "type": "DROP_SHADOW",
+            "x": 0,
+            "y": 0,
+            "blur": 1,
+            "spread": 0,
+            "color": "#000000",
+            "alpha": 0.25
+          }
+        ],
+        "css": "0px 1px 1px 0px rgba(0, 0, 0, 0.05), 0px 0px 1px 0px rgba(0, 0, 0, 0.25)"
+      },
+      {
+        "name": "Elevation-3",
+        "key": "af275f9c24713ceb223e3a8fc6302a1df4c2625c",
+        "effects": [
+          {
+            "type": "DROP_SHADOW",
+            "x": 0,
+            "y": 2,
+            "blur": 10,
+            "spread": 0,
+            "color": "#000000",
+            "alpha": 0.1
+          },
+          {
+            "type": "DROP_SHADOW",
+            "x": 0,
+            "y": 0,
+            "blur": 2,
+            "spread": 0,
+            "color": "#000000",
+            "alpha": 0.2
+          }
+        ],
+        "css": "0px 2px 10px 0px rgba(0, 0, 0, 0.1), 0px 0px 2px 0px rgba(0, 0, 0, 0.2)"
+      },
+      {
+        "name": "Elevation-4",
+        "key": "531c538f72b7fc27488fdc4e82503623d6b3b7c2",
+        "effects": [
+          {
+            "type": "DROP_SHADOW",
+            "x": 0,
+            "y": 4,
+            "blur": 20,
+            "spread": 0,
+            "color": "#000000",
+            "alpha": 0.15
+          },
+          {
+            "type": "DROP_SHADOW",
+            "x": 0,
+            "y": 0,
+            "blur": 3,
+            "spread": 0,
+            "color": "#000000",
+            "alpha": 0.1
+          }
+        ],
+        "css": "0px 4px 20px 0px rgba(0, 0, 0, 0.15), 0px 0px 3px 0px rgba(0, 0, 0, 0.1)"
+      },
+      {
+        "name": "Elevation-5",
+        "key": "92f6809c331aafd8901fac9b6f370fd177c7fdb0",
+        "effects": [
+          {
+            "type": "DROP_SHADOW",
+            "x": 0,
+            "y": 8,
+            "blur": 40,
+            "spread": 0,
+            "color": "#000000",
+            "alpha": 0.2
+          },
+          {
+            "type": "DROP_SHADOW",
+            "x": 0,
+            "y": 0,
+            "blur": 4,
+            "spread": 0,
+            "color": "#000000",
+            "alpha": 0.1
+          }
+        ],
+        "css": "0px 8px 40px 0px rgba(0, 0, 0, 0.2), 0px 0px 4px 0px rgba(0, 0, 0, 0.1)"
+      }
+    ],
+    "grid": [
+      {
+        "name": "Desktop/Desktop - 1024 x 1024",
+        "key": "d899d3e6f32c771b1bf2ff77a1a6c4d5c81a744d",
+        "platform": "Desktop",
+        "width": 1024,
+        "layouts": [
+          {
+            "pattern": "COLUMNS",
+            "sections": null,
+            "gutter": 30,
+            "offset": null,
+            "sectionSize": 50
+          }
+        ]
+      },
+      {
+        "name": "Desktop/Desktop HD - 1440 x 1024",
+        "key": "d9407ff68f71c2ff919cae6f8cdabea1f5bfdc3b",
+        "platform": "Desktop",
+        "width": 1440,
+        "layouts": [
+          {
+            "pattern": "COLUMNS",
+            "sections": null,
+            "gutter": 30,
+            "offset": 135,
+            "sectionSize": null
+          }
+        ]
+      },
+      {
+        "name": "Desktop/Desktop Full - 1440 x 1024",
+        "key": "bb8ea832d28e6862903e258c1051d6813bb39332",
+        "platform": "Desktop",
+        "width": 1440,
+        "layouts": [
+          {
+            "pattern": "COLUMNS",
+            "sections": null,
+            "gutter": 30,
+            "offset": null,
+            "sectionSize": 65
+          }
+        ]
+      },
+      {
+        "name": "Desktop/Desktop Dashboard - 1440 x 1024",
+        "key": "489bffe8e4ac218723ee4574ce1b7c4ca0eed77f",
+        "platform": "Desktop",
+        "width": 1440,
+        "layouts": [
+          {
+            "pattern": "COLUMNS",
+            "sections": null,
+            "gutter": 30,
+            "offset": 280,
+            "sectionSize": 65
+          }
+        ]
+      },
+      {
+        "name": "iPad/Landscape/12 Column - 1024x768",
+        "key": "be8ced7985ea5dc439e8b17df1dc1ee72131a7a6",
+        "platform": "iPad",
+        "width": 1024,
+        "layouts": [
+          {
+            "pattern": "COLUMNS",
+            "sections": null,
+            "gutter": 12,
+            "offset": 15,
+            "sectionSize": null
+          }
+        ]
+      },
+      {
+        "name": "iPad/Landscape/6 Column - 1024x768",
+        "key": "bb56b77ddcca1fca64afd51fd01f65305867fb33",
+        "platform": "iPad",
+        "width": 1024,
+        "layouts": [
+          {
+            "pattern": "COLUMNS",
+            "sections": null,
+            "gutter": 12,
+            "offset": 15,
+            "sectionSize": null
+          }
+        ]
+      },
+      {
+        "name": "iPad/Potrait/12 Column - 768x1024",
+        "key": "ff83c0c29635e5975f295675a384b89baac5c5a6",
+        "platform": "iPad",
+        "width": 768,
+        "layouts": [
+          {
+            "pattern": "COLUMNS",
+            "sections": null,
+            "gutter": 12,
+            "offset": 15,
+            "sectionSize": null
+          }
+        ]
+      },
+      {
+        "name": "iPad/Potrait/6 Potrait - 768x1024",
+        "key": "d756418b4173bad0f9a1b75f934239743e9dd4d4",
+        "platform": "iPad",
+        "width": 768,
+        "layouts": [
+          {
+            "pattern": "COLUMNS",
+            "sections": null,
+            "gutter": 12,
+            "offset": null,
+            "sectionSize": 113
+          }
+        ]
+      },
+      {
+        "name": "Mobile/Android/2 Column - 360 x 640",
+        "key": "4e0aec37b8a96a78191231d0b582921a19ce6aaa",
+        "platform": "Mobile",
+        "width": 360,
+        "layouts": [
+          {
+            "pattern": "COLUMNS",
+            "sections": null,
+            "gutter": 8,
+            "offset": null,
+            "sectionSize": 160
+          }
+        ]
+      },
+      {
+        "name": "Mobile/Android/3 Column - 360 x 640",
+        "key": "81b8811e2eff7c9957db49e2198cd38e439b8261",
+        "platform": "Mobile",
+        "width": 360,
+        "layouts": [
+          {
+            "pattern": "COLUMNS",
+            "sections": null,
+            "gutter": 8,
+            "offset": null,
+            "sectionSize": 104
+          }
+        ]
+      },
+      {
+        "name": "Mobile/Android/4 Column - 360 x 640",
+        "key": "e81365a0f8d10f6b5e88c8375652cba0e7477bfe",
+        "platform": "Mobile",
+        "width": 360,
+        "layouts": [
+          {
+            "pattern": "COLUMNS",
+            "sections": null,
+            "gutter": 8,
+            "offset": null,
+            "sectionSize": 76
+          }
+        ]
+      },
+      {
+        "name": "Mobile/Android/6 Column - 360 x 640",
+        "key": "35ffee61e233e70804aeb89125fa9e98b6db813c",
+        "platform": "Mobile",
+        "width": 360,
+        "layouts": [
+          {
+            "pattern": "COLUMNS",
+            "sections": null,
+            "gutter": 8,
+            "offset": null,
+            "sectionSize": 48
+          }
+        ]
+      },
+      {
+        "name": "Mobile/IOS/2 Column - 320 x 568",
+        "key": "aaa79cb7f65702aef000b37e9299c9363d0a0758",
+        "platform": "Mobile",
+        "width": 320,
+        "layouts": [
+          {
+            "pattern": "COLUMNS",
+            "sections": null,
+            "gutter": 10,
+            "offset": null,
+            "sectionSize": 140
+          }
+        ]
+      },
+      {
+        "name": "Mobile/IOS/3 Column - 320 x 568",
+        "key": "9dbae309a74180853927eef264fa341550ae6e74",
+        "platform": "Mobile",
+        "width": 320,
+        "layouts": [
+          {
+            "pattern": "COLUMNS",
+            "sections": null,
+            "gutter": 10,
+            "offset": null,
+            "sectionSize": 90
+          }
+        ]
+      },
+      {
+        "name": "Mobile/IOS/4 Column - 320 x 568",
+        "key": "135c3b21cccc1b1cd8eb4cfb63fd586532c67103",
+        "platform": "Mobile",
+        "width": 320,
+        "layouts": [
+          {
+            "pattern": "COLUMNS",
+            "sections": null,
+            "gutter": 10,
+            "offset": null,
+            "sectionSize": 65
+          }
+        ]
+      },
+      {
+        "name": "Mobile/IOS/6 Column - 320 x 568",
+        "key": "0208600bf7605016f3ca1b5861966b830d2d41ac",
+        "platform": "Mobile",
+        "width": 320,
+        "layouts": [
+          {
+            "pattern": "COLUMNS",
+            "sections": null,
+            "gutter": 10,
+            "offset": null,
+            "sectionSize": 40
+          }
+        ]
+      },
+      {
+        "name": "Tablet Android/Landscape/12 Column - 600 X 960",
+        "key": "8febe8dfee9b94b96cfcac9a84722a2b26f1e844",
+        "platform": "Tablet Android",
+        "width": 600,
+        "layouts": [
+          {
+            "pattern": "COLUMNS",
+            "sections": null,
+            "gutter": 8,
+            "offset": null,
+            "sectionSize": 70
+          }
+        ]
+      },
+      {
+        "name": "Tablet Android/Landscape/6 Column - 600 X 960",
+        "key": "e3a15cba14300fde553b170c2a08f5bc9d4fd6b4",
+        "platform": "Tablet Android",
+        "width": 600,
+        "layouts": [
+          {
+            "pattern": "COLUMNS",
+            "sections": null,
+            "gutter": 8,
+            "offset": null,
+            "sectionSize": 148
+          }
+        ]
+      },
+      {
+        "name": "Tablet Android/Portrait/12 Column - 960 x 600",
+        "key": "e17ddf3d04c67b5eeb987806ed57a5992c36c760",
+        "platform": "Tablet Android",
+        "width": 960,
+        "layouts": [
+          {
+            "pattern": "COLUMNS",
+            "sections": null,
+            "gutter": 8,
+            "offset": null,
+            "sectionSize": 40
+          }
+        ]
+      },
+      {
+        "name": "Tablet Android/Portrait/6 Column - 960 x 600",
+        "key": "07505404d7155fe070d1b81fd292b46022667e39",
+        "platform": "Tablet Android",
+        "width": 960,
+        "layouts": [
+          {
+            "pattern": "COLUMNS",
+            "sections": null,
+            "gutter": 8,
+            "offset": null,
+            "sectionSize": 88
+          }
+        ]
+      }
+    ],
+    "spacing": [
+      {
+        "step": 0,
+        "rem": "1px",
+        "px": 1
+      },
+      {
+        "step": 1,
+        "rem": "0.25rem",
+        "px": 4
+      },
+      {
+        "step": 2,
+        "rem": "0.5rem",
+        "px": 8
+      },
+      {
+        "step": 3,
+        "rem": "0.75rem",
+        "px": 12
+      },
+      {
+        "step": 4,
+        "rem": "1rem",
+        "px": 16
+      },
+      {
+        "step": 5,
+        "rem": "1.25rem",
+        "px": 20
+      },
+      {
+        "step": 6,
+        "rem": "1.5rem",
+        "px": 24
+      },
+      {
+        "step": 7,
+        "rem": "1.75rem",
+        "px": 28
+      },
+      {
+        "step": 8,
+        "rem": "2rem",
+        "px": 32
+      },
+      {
+        "step": 9,
+        "rem": "2.25rem",
+        "px": 36
+      },
+      {
+        "step": 10,
+        "rem": "2.5rem",
+        "px": 40
+      },
+      {
+        "step": 11,
+        "rem": "3rem",
+        "px": 48
+      },
+      {
+        "step": 12,
+        "rem": "3.5rem",
+        "px": 56
+      },
+      {
+        "step": 13,
+        "rem": "4rem",
+        "px": 64
+      },
+      {
+        "step": 14,
+        "rem": "5rem",
+        "px": 80
+      },
+      {
+        "step": 15,
+        "rem": "6rem",
+        "px": 96
+      },
+      {
+        "step": 16,
+        "rem": "7rem",
+        "px": 112
+      },
+      {
+        "step": 17,
+        "rem": "8rem",
+        "px": 128
+      },
+      {
+        "step": 18,
+        "rem": "9rem",
+        "px": 144
+      },
+      {
+        "step": 19,
+        "rem": "10rem",
+        "px": 160
+      },
+      {
+        "step": 20,
+        "rem": "11rem",
+        "px": 176
+      },
+      {
+        "step": 21,
+        "rem": "12rem",
+        "px": 192
+      },
+      {
+        "step": 22,
+        "rem": "13rem",
+        "px": 208
+      },
+      {
+        "step": 23,
+        "rem": "14rem",
+        "px": 224
+      },
+      {
+        "step": 24,
+        "rem": "15rem",
+        "px": 240
+      },
+      {
+        "step": 25,
+        "rem": "16rem",
+        "px": 256
+      },
+      {
+        "step": 26,
+        "rem": "18rem",
+        "px": 288
+      },
+      {
+        "step": 27,
+        "rem": "20rem",
+        "px": 320
+      },
+      {
+        "step": 28,
+        "rem": "24rem",
+        "px": 384
+      }
+    ],
+    "radius": [
+      {
+        "name": "Radius - 0",
+        "rem": "0rem",
+        "px": 0
+      },
+      {
+        "name": "Radius - 2",
+        "rem": "0.125rem",
+        "px": 2
+      },
+      {
+        "name": "Radius - 3",
+        "rem": "0.25rem",
+        "px": 4
+      },
+      {
+        "name": "Radius - 4",
+        "rem": "0.375rem",
+        "px": 6
+      },
+      {
+        "name": "Radius - 5",
+        "rem": "0.5rem",
+        "px": 8
+      },
+      {
+        "name": "Radius - 6",
+        "rem": "0.75rem",
+        "px": 12
+      },
+      {
+        "name": "Radius - 7",
+        "rem": "1rem",
+        "px": 16
+      },
+      {
+        "name": "Radius - 8",
+        "rem": "1.5rem",
+        "px": 24
+      },
+      {
+        "name": "Radius - 9",
+        "rem": "9999px",
+        "px": 9999
+      }
+    ]
+  },
+  "indexes": {
+    "colorNamesByHex": {
+      "#FFFFFF": [
+        "Primary/25",
+        "Secondary/25",
+        "Base/White"
+      ],
+      "#FBEAEE": [
+        "Primary/50"
+      ],
+      "#F6D5DC": [
+        "Primary/100"
+      ],
+      "#EDAAB9": [
+        "Primary/200"
+      ],
+      "#E48096": [
+        "Primary/300"
+      ],
+      "#DB5573": [
+        "Primary/400"
+      ],
+      "#D22B50": [
+        "Primary/500"
+      ],
+      "#A82240": [
+        "Primary/600"
+      ],
+      "#7E1A30": [
+        "Primary/700"
+      ],
+      "#541120": [
+        "Primary/800"
+      ],
+      "#2A0910": [
+        "Primary/900"
+      ],
+      "#EAEDF9": [
+        "Secondary/50"
+      ],
+      "#D5DCF4": [
+        "Secondary/100"
+      ],
+      "#AAB9E9": [
+        "Secondary/200"
+      ],
+      "#8096DE": [
+        "Secondary/300"
+      ],
+      "#5573D3": [
+        "Secondary/400"
+      ],
+      "#2B50C8": [
+        "Secondary/500"
+      ],
+      "#2240A0": [
+        "Secondary/600"
+      ],
+      "#1A3078": [
+        "Secondary/700",
+        "Section/In Progress"
+      ],
+      "#112050": [
+        "Secondary/800"
+      ],
+      "#091028": [
+        "Secondary/900"
+      ],
+      "#F5F6F9": [
+        "Tertiary/25"
+      ],
+      "#E2E4E8": [
+        "Tertiary/50"
+      ],
+      "#CED2D8": [
+        "Tertiary/100"
+      ],
+      "#A8ADB7": [
+        "Tertiary/200"
+      ],
+      "#818996": [
+        "Tertiary/300"
+      ],
+      "#5B6475": [
+        "Tertiary/400"
+      ],
+      "#344054": [
+        "Tertiary/500",
+        "Base/Primary"
+      ],
+      "#2A3343": [
+        "Tertiary/600"
+      ],
+      "#1F2632": [
+        "Tertiary/700"
+      ],
+      "#151A22": [
+        "Tertiary/800"
+      ],
+      "#0A0D11": [
+        "Tertiary/900"
+      ],
+      "#FFFAFA": [
+        "Error/25"
+      ],
+      "#FEF3F2": [
+        "Error/50"
+      ],
+      "#FEE4E2": [
+        "Error/100"
+      ],
+      "#FECDCA": [
+        "Error/200"
+      ],
+      "#FDA29B": [
+        "Error/300"
+      ],
+      "#F97066": [
+        "Error/400"
+      ],
+      "#F04438": [
+        "Error/500",
+        "Section/Error Case"
+      ],
+      "#D92D20": [
+        "Error/600"
+      ],
+      "#B32318": [
+        "Error/700"
+      ],
+      "#912018": [
+        "Error/800"
+      ],
+      "#7A271A": [
+        "Error/900"
+      ],
+      "#FFFCF5": [
+        "Warning/25"
+      ],
+      "#FFFAEB": [
+        "Warning/50"
+      ],
+      "#FEEFC7": [
+        "Warning/100"
+      ],
+      "#FEDF89": [
+        "Warning/200"
+      ],
+      "#FEC84B": [
+        "Warning/300"
+      ],
+      "#FDB022": [
+        "Warning/400"
+      ],
+      "#F79009": [
+        "Warning/500",
+        "Section/Edge Case"
+      ],
+      "#DC6803": [
+        "Warning/600"
+      ],
+      "#B54708": [
+        "Warning/700"
+      ],
+      "#93370D": [
+        "Warning/800"
+      ],
+      "#792E0D": [
+        "Warning/900"
+      ],
+      "#F6FEF9": [
+        "Success/25"
+      ],
+      "#ECFDF3": [
+        "Success/50"
+      ],
+      "#D1FADF": [
+        "Success/100"
+      ],
+      "#A6F4C5": [
+        "Success/200"
+      ],
+      "#6CE9A6": [
+        "Success/300"
+      ],
+      "#32D583": [
+        "Success/400"
+      ],
+      "#12B76A": [
+        "Success/500"
+      ],
+      "#039855": [
+        "Success/600"
+      ],
+      "#027948": [
+        "Success/700"
+      ],
+      "#05603A": [
+        "Success/800"
+      ],
+      "#054F31": [
+        "Success/900"
+      ],
+      "#F5FAFF": [
+        "Information/25"
+      ],
+      "#EFF8FF": [
+        "Information/50"
+      ],
+      "#D1E9FF": [
+        "Information/100"
+      ],
+      "#B2DDFF": [
+        "Information/200"
+      ],
+      "#84CAFF": [
+        "Information/300"
+      ],
+      "#53B1FD": [
+        "Information/400"
+      ],
+      "#2E90FA": [
+        "Information/500"
+      ],
+      "#1570EF": [
+        "Information/600"
+      ],
+      "#175CD3": [
+        "Information/700"
+      ],
+      "#1849A9": [
+        "Information/800"
+      ],
+      "#194185": [
+        "Information/900"
+      ],
+      "#667085": [
+        "Base/Grey"
+      ],
+      "#000000": [
+        "Base/Black"
+      ],
+      "#444B55": [
+        "Base/Popup BG"
+      ],
+      "#ADB2C7": [
+        "Base/Placeholder & Disabled"
+      ],
+      "#DEE3ED": [
+        "Base/Border"
+      ],
+      "#EEF0F7": [
+        "Base/Divider"
+      ],
+      "#F1F3F7": [
+        "Base/BG Disabled"
+      ],
+      "#F6F9FC": [
+        "Base/Card"
+      ],
+      "#444444": [
+        "Section/Lv 1"
+      ],
+      "#2D2D2D": [
+        "Section/Lv 2"
+      ],
+      "#1A1919": [
+        "Section/Lv 3"
+      ],
+      "#4A0C8C": [
+        "Section/In Review"
+      ],
+      "#045131": [
+        "Section/Ready to Dev"
+      ]
+    }
+  },
+  "components": [
+    {
+      "name": "Accordion",
+      "kind": "set",
+      "page": "✅ Accordion (Updated)",
+      "nodeId": "1050:84441",
+      "key": "ce5841494ff435583b3a33e0ae4a3e3b1a54744a",
+      "variantCount": 8,
+      "defaultVariant": "Icon=False, Expand=Off, Line=Off",
+      "properties": [
+        {
+          "property": "Icon",
+          "options": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "property": "Expand",
+          "options": [
+            "On",
+            "Off"
+          ]
+        },
+        {
+          "property": "Line",
+          "options": [
+            "On",
+            "Off"
+          ]
+        }
+      ],
+      "category": "disclosure",
+      "keywords": [
+        "accordion",
+        "expand",
+        "collapse",
+        "faq",
+        "detail"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1050-84441"
+    },
+    {
+      "name": "Alert",
+      "kind": "set",
+      "page": "✅ Alert",
+      "nodeId": "5776:10574",
+      "key": "3cb50b9cbca5e3dfa0e732eab9f6cf61e43480ad",
+      "variantCount": 2,
+      "defaultVariant": "Variant=Title + Text",
+      "properties": [
+        {
+          "property": "Variant",
+          "options": [
+            "Title + Text",
+            "Text"
+          ]
+        }
+      ],
+      "category": "feedback",
+      "keywords": [
+        "alert",
+        "banner",
+        "inline message",
+        "notice",
+        "peringatan"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=5776-10574"
+    },
+    {
+      "name": "Anchor Text",
+      "kind": "set",
+      "page": "✅ Anchor Text (Updated)",
+      "nodeId": "1039:75117",
+      "key": "9914da5f05a3ce5972ba5d911ab741d4a29ea996",
+      "variantCount": 150,
+      "defaultVariant": "State=Default, Size=Large, Variant=Primary, Icon Left=Off, Icon Right=Off, Label=On",
+      "properties": [
+        {
+          "property": "State",
+          "options": [
+            "Default",
+            "Hover",
+            "Pressed",
+            "Focussed",
+            "Disable"
+          ]
+        },
+        {
+          "property": "Size",
+          "options": [
+            "Large",
+            "Medium",
+            "Small"
+          ]
+        },
+        {
+          "property": "Variant",
+          "options": [
+            "Primary",
+            "Secondary"
+          ]
+        },
+        {
+          "property": "Icon Left",
+          "options": [
+            "On",
+            "Off"
+          ]
+        },
+        {
+          "property": "Icon Right",
+          "options": [
+            "Off",
+            "On"
+          ]
+        },
+        {
+          "property": "Label",
+          "options": [
+            "Off",
+            "On"
+          ]
+        }
+      ],
+      "category": "action",
+      "keywords": [
+        "link",
+        "anchor",
+        "inline link",
+        "tautan"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1039-75117"
+    },
+    {
+      "name": "Avatar",
+      "kind": "set",
+      "page": "✅ Avatar (Updated)",
+      "nodeId": "61:28755",
+      "key": "c7bcea5a1775296a60c6ed2b211d099d1243b457",
+      "variantCount": 18,
+      "defaultVariant": "Type=Image, Size=Small, Badge=On",
+      "properties": [
+        {
+          "property": "Type",
+          "options": [
+            "Image",
+            "Initials",
+            "Icon"
+          ]
+        },
+        {
+          "property": "Size",
+          "options": [
+            "Large",
+            "Medium",
+            "Small"
+          ]
+        },
+        {
+          "property": "Badge",
+          "options": [
+            "Off",
+            "On"
+          ]
+        }
+      ],
+      "category": "data-display",
+      "keywords": [
+        "avatar",
+        "profile photo",
+        "user photo",
+        "initials"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=61-28755"
+    },
+    {
+      "name": "Avatar Group",
+      "kind": "set",
+      "page": "✅ Avatar (Updated)",
+      "nodeId": "61:28792",
+      "key": "57ddb99759ca2c6c3f0190949fd2655201a3eedf",
+      "variantCount": 3,
+      "defaultVariant": "Type=Image",
+      "properties": [
+        {
+          "property": "Type",
+          "options": [
+            "Image",
+            "Initials",
+            "Icon"
+          ]
+        }
+      ],
+      "category": "data-display",
+      "keywords": [
+        "avatar group",
+        "participants",
+        "collaborators"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=61-28792"
+    },
+    {
+      "name": "Badge",
+      "kind": "set",
+      "page": "✅ Badge (Updated)",
+      "nodeId": "1050:80047",
+      "key": "a042b3e936d5b4655ed335e0a0a779e2b42490c5",
+      "variantCount": 90,
+      "defaultVariant": "Size=Small, Style=Primary, Icon Left=Off, Icon Right=Off, Label=Off, Image=Off",
+      "properties": [
+        {
+          "property": "Size",
+          "options": [
+            "Small",
+            "Medium",
+            "Large"
+          ]
+        },
+        {
+          "property": "Style",
+          "options": [
+            "Primary",
+            "Secondary",
+            "Information",
+            "Warning",
+            "Error",
+            "Success"
+          ]
+        },
+        {
+          "property": "Icon Left",
+          "options": [
+            "Off",
+            "On"
+          ]
+        },
+        {
+          "property": "Icon Right",
+          "options": [
+            "Off",
+            "On"
+          ]
+        },
+        {
+          "property": "Label",
+          "options": [
+            "Off",
+            "On"
+          ]
+        },
+        {
+          "property": "Image",
+          "options": [
+            "Off"
+          ]
+        }
+      ],
+      "category": "data-display",
+      "keywords": [
+        "badge",
+        "tag",
+        "status label",
+        "count"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1050-80047"
+    },
+    {
+      "name": "Body Desktop",
+      "kind": "set",
+      "page": "Cookie Banner",
+      "nodeId": "14191:38936",
+      "key": "faf54d75d757c457dd22e2524fe94c34785d0b21",
+      "variantCount": 2,
+      "defaultVariant": "Language=ID",
+      "properties": [
+        {
+          "property": "Language",
+          "options": [
+            "ENG",
+            "ID"
+          ]
+        }
+      ],
+      "category": "content",
+      "keywords": [
+        "body",
+        "desktop"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=14191-38936"
+    },
+    {
+      "name": "Breadcrumbs",
+      "kind": "component",
+      "page": "Breadcrumb",
+      "nodeId": "58:29077",
+      "key": "01c168d47415038959ec4bca77fc9447336dfa46",
+      "variantCount": 1,
+      "defaultVariant": null,
+      "properties": [],
+      "category": "navigation",
+      "keywords": [
+        "breadcrumb",
+        "breadcrumbs",
+        "hierarchy"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=58-29077"
+    },
+    {
+      "name": "Breadcrumbs New",
+      "kind": "set",
+      "page": "Breadcrumb",
+      "nodeId": "2147:229056",
+      "key": "225ea0fc14a72f7cea43e1414362f4b86a0a73ea",
+      "variantCount": 4,
+      "defaultVariant": "Property 1=1",
+      "properties": [
+        {
+          "property": "Property 1",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "N"
+          ]
+        }
+      ],
+      "category": "navigation",
+      "keywords": [
+        "breadcrumb",
+        "breadcrumbs",
+        "hierarchy"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=2147-229056"
+    },
+    {
+      "name": "Button",
+      "kind": "set",
+      "page": "✅ Buttons (Updated)",
+      "nodeId": "976:63130",
+      "key": "17fd7ca02b27c8762905fe116663b83bc4430050",
+      "variantCount": 972,
+      "defaultVariant": "State=Default, Size=Large, Variant=Solid, Icon Left=Off, Icon Right=On, Label=On, Fixed Size=Off",
+      "properties": [
+        {
+          "property": "State",
+          "options": [
+            "Default",
+            "Hover",
+            "Pressed",
+            "Focussed",
+            "Disable",
+            "Loading"
+          ]
+        },
+        {
+          "property": "Size",
+          "options": [
+            "Small",
+            "Medium",
+            "Large"
+          ]
+        },
+        {
+          "property": "Variant",
+          "options": [
+            "Solid",
+            "Outline 1",
+            "Outline 2",
+            "Transparent",
+            "Soft Button",
+            "Transparent Accent"
+          ]
+        },
+        {
+          "property": "Icon Left",
+          "options": [
+            "On",
+            "Off"
+          ]
+        },
+        {
+          "property": "Icon Right",
+          "options": [
+            "Off",
+            "On"
+          ]
+        },
+        {
+          "property": "Label",
+          "options": [
+            "Off",
+            "On"
+          ]
+        },
+        {
+          "property": "Fixed Size",
+          "options": [
+            "On",
+            "Off"
+          ]
+        }
+      ],
+      "category": "action",
+      "keywords": [
+        "button",
+        "cta",
+        "action",
+        "submit",
+        "tombol",
+        "simpan",
+        "kirim",
+        "batal"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=976-63130"
+    },
+    {
+      "name": "Captcha",
+      "kind": "set",
+      "page": "✅Captcha *new",
+      "nodeId": "1235:163173",
+      "key": "208a7067fb9918513e9844feba5877465e092708",
+      "variantCount": 5,
+      "defaultVariant": "State=Default",
+      "properties": [
+        {
+          "property": "State",
+          "options": [
+            "Default",
+            "Loading",
+            "Success",
+            "Expired",
+            "Error"
+          ]
+        }
+      ],
+      "category": "security",
+      "keywords": [
+        "captcha",
+        "challenge",
+        "bot check"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1235-163173"
+    },
+    {
+      "name": "Captcha/cloudflare",
+      "kind": "set",
+      "page": "Captcha *new",
+      "nodeId": "14325:4389",
+      "key": "766e646644736e7018f29ecb132176eb7416235e",
+      "variantCount": 16,
+      "defaultVariant": "Theme=Light, State=Verify you are human, Size=Normal",
+      "properties": [
+        {
+          "property": "Theme",
+          "options": [
+            "Light",
+            "Dark"
+          ]
+        },
+        {
+          "property": "State",
+          "options": [
+            "Verify you are human",
+            "Verifying...",
+            "Success!",
+            "Failure!"
+          ]
+        },
+        {
+          "property": "Size",
+          "options": [
+            "Normal",
+            "Compact"
+          ]
+        }
+      ],
+      "category": "security",
+      "keywords": [
+        "captcha",
+        "cloudflare",
+        "turnstile"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=14325-4389"
+    },
+    {
+      "name": "Captcha/google",
+      "kind": "set",
+      "page": "Captcha *new",
+      "nodeId": "14325:4582",
+      "key": "9129dac65d98e78d52a4faa3bd149bcff9246c07",
+      "variantCount": 6,
+      "defaultVariant": "Variant=default",
+      "properties": [
+        {
+          "property": "Variant",
+          "options": [
+            "check",
+            "default",
+            "expired",
+            "loading",
+            "popup",
+            "verify"
+          ]
+        }
+      ],
+      "category": "security",
+      "keywords": [
+        "captcha",
+        "recaptcha",
+        "google captcha"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=14325-4582"
+    },
+    {
+      "name": "Card",
+      "kind": "component",
+      "page": "✅Card (Updated)",
+      "nodeId": "1068:109704",
+      "key": "3a4f67cb0d3c00a4a2825bc9ca59df22c7230a06",
+      "variantCount": 1,
+      "defaultVariant": null,
+      "properties": [],
+      "category": "container",
+      "keywords": [
+        "card",
+        "product card",
+        "tile",
+        "kartu",
+        "produk",
+        "daftar produk",
+        "item"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1068-109704"
+    },
+    {
+      "name": "Card Dashboard",
+      "kind": "component",
+      "page": "✅Card (Updated)",
+      "nodeId": "1721:168284",
+      "key": "a749610ecafce791fb49890178875aac738388a2",
+      "variantCount": 1,
+      "defaultVariant": null,
+      "properties": [],
+      "category": "container",
+      "keywords": [
+        "card",
+        "dashboard card",
+        "stat card",
+        "metric"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1721-168284"
+    },
+    {
+      "name": "Carousel",
+      "kind": "component",
+      "page": "✅ Carousel",
+      "nodeId": "1061:101287",
+      "key": "1d02b23ba3648625a583fa36f64d6ff1b566e214",
+      "variantCount": 1,
+      "defaultVariant": null,
+      "properties": [],
+      "category": "content",
+      "keywords": [
+        "carousel",
+        "slider gallery",
+        "banner rotator"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1061-101287"
+    },
+    {
+      "name": "Checkbox",
+      "kind": "set",
+      "page": "✅ Checkbox (Updated)",
+      "nodeId": "8553:17672",
+      "key": "762b35f34d958c15b2baa277a79e85a4d3fe9064",
+      "variantCount": 24,
+      "defaultVariant": "Size=Default, Check=On, Disabled=Off, Mixed=Off, Description=Off",
+      "properties": [
+        {
+          "property": "Size",
+          "options": [
+            "Default",
+            "Small"
+          ]
+        },
+        {
+          "property": "Check",
+          "options": [
+            "On",
+            "Off"
+          ]
+        },
+        {
+          "property": "Disabled",
+          "options": [
+            "On",
+            "Off"
+          ]
+        },
+        {
+          "property": "Mixed",
+          "options": [
+            "On",
+            "Off"
+          ]
+        },
+        {
+          "property": "Description",
+          "options": [
+            "On",
+            "Off"
+          ]
+        }
+      ],
+      "category": "selection",
+      "keywords": [
+        "checkbox",
+        "check",
+        "centang",
+        "multi select"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=8553-17672"
+    },
+    {
+      "name": "Chips",
+      "kind": "set",
+      "page": "✅ Chips",
+      "nodeId": "1352:199624",
+      "key": "46b15eab3236e3ce158e9a93e14a04adfe99245b",
+      "variantCount": 42,
+      "defaultVariant": "Style=Outline, Color=Primary, State=Default",
+      "properties": [
+        {
+          "property": "Style",
+          "options": [
+            "Outline",
+            "Soft"
+          ]
+        },
+        {
+          "property": "Color",
+          "options": [
+            "Primary",
+            "Secondary",
+            "Tertiary",
+            "Error",
+            "Warning",
+            "Success",
+            "Default"
+          ]
+        },
+        {
+          "property": "State",
+          "options": [
+            "Pressed",
+            "Hover",
+            "Default"
+          ]
+        }
+      ],
+      "category": "selection",
+      "keywords": [
+        "chip",
+        "filter chip",
+        "tag input",
+        "chips"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1352-199624"
+    },
+    {
+      "name": "chips/kurir",
+      "kind": "set",
+      "page": "✅ Chips",
+      "nodeId": "1352:201294",
+      "key": "4fb2f8c66c08f147ca3f171ee8dbd914ef8cc813",
+      "variantCount": 4,
+      "defaultVariant": "Type=Reguler",
+      "properties": [
+        {
+          "property": "Type",
+          "options": [
+            "Instan",
+            "Reguler",
+            "Sameday",
+            "Kurir Penyedia"
+          ]
+        }
+      ],
+      "category": "selection",
+      "keywords": [
+        "chips",
+        "kurir"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1352-201294"
+    },
+    {
+      "name": "chips/langsung tempo",
+      "kind": "set",
+      "page": "✅ Chips",
+      "nodeId": "424:66253",
+      "key": "51b8b56f7e4d104eb77aa0adc08d3d2814835659",
+      "variantCount": 2,
+      "defaultVariant": "Variant=Pembayaran Langsung",
+      "properties": [
+        {
+          "property": "Variant",
+          "options": [
+            "Pembayaran Tempo",
+            "Pembayaran Langsung"
+          ]
+        }
+      ],
+      "category": "selection",
+      "keywords": [
+        "chips",
+        "langsung",
+        "tempo"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=424-66253"
+    },
+    {
+      "name": "chips/official-vendor",
+      "kind": "set",
+      "page": "✅ Chips",
+      "nodeId": "1352:201344",
+      "key": "8a4d1feeb6a7f7bc1e487fae6e6fee8124068ea3",
+      "variantCount": 3,
+      "defaultVariant": "Text=on",
+      "properties": [
+        {
+          "property": "Text",
+          "options": [
+            "on",
+            "off",
+            "small"
+          ]
+        }
+      ],
+      "category": "selection",
+      "keywords": [
+        "chips",
+        "official",
+        "vendor"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1352-201344"
+    },
+    {
+      "name": "chips/status",
+      "kind": "set",
+      "page": "✅ Chips",
+      "nodeId": "1352:201316",
+      "key": "54cbfd8dd4e30fac72817d3aa360675ca90ef241",
+      "variantCount": 12,
+      "defaultVariant": "Variant=PDN",
+      "properties": [
+        {
+          "property": "Variant",
+          "options": [
+            "PDN",
+            "Inovasi",
+            "Rrama-lingkungan",
+            "Verified-product",
+            "Grosir",
+            "Zonasi",
+            "Import",
+            "PPN"
+          ]
+        }
+      ],
+      "category": "selection",
+      "keywords": [
+        "chips",
+        "status"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1352-201316"
+    },
+    {
+      "name": "chips/stok",
+      "kind": "set",
+      "page": "✅ Chips",
+      "nodeId": "1352:201306",
+      "key": "09407176c59ff5b5ff52cee1a2e07014e65817c0",
+      "variantCount": 4,
+      "defaultVariant": "Variant=Habis",
+      "properties": [
+        {
+          "property": "Variant",
+          "options": [
+            "Habis",
+            "Pre Order",
+            "proses negosiasi",
+            "archived"
+          ]
+        }
+      ],
+      "category": "selection",
+      "keywords": [
+        "chips",
+        "stok"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1352-201306"
+    },
+    {
+      "name": "chips/tkdnbmp",
+      "kind": "set",
+      "page": "✅ Chips",
+      "nodeId": "1352:201337",
+      "key": "a5961fe0155e54b36d65086bc86c1f50749de2e7",
+      "variantCount": 1,
+      "defaultVariant": "Variant=TKDN",
+      "properties": [
+        {
+          "property": "Variant",
+          "options": [
+            "TKDN"
+          ]
+        }
+      ],
+      "category": "selection",
+      "keywords": [
+        "chips",
+        "tkdnbmp"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1352-201337"
+    },
+    {
+      "name": "chips/ulasan",
+      "kind": "set",
+      "page": "✅ Chips",
+      "nodeId": "1352:201301",
+      "key": "8ea3f4d692e626f8cb7442c39307b5becaedfc08",
+      "variantCount": 1,
+      "defaultVariant": "Type=Belum Diulas",
+      "properties": [
+        {
+          "property": "Type",
+          "options": [
+            "Belum Diulas"
+          ]
+        }
+      ],
+      "category": "selection",
+      "keywords": [
+        "chips",
+        "ulasan"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1352-201301"
+    },
+    {
+      "name": "chips/UMKK",
+      "kind": "set",
+      "page": "✅ Chips",
+      "nodeId": "3016:501875",
+      "key": "45a3f6817fd62685dbe4da286c900777fb3664bf",
+      "variantCount": 2,
+      "defaultVariant": "Size=Page",
+      "properties": [
+        {
+          "property": "Size",
+          "options": [
+            "Product Card",
+            "Page"
+          ]
+        }
+      ],
+      "category": "selection",
+      "keywords": [
+        "chips",
+        "umkk"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=3016-501875"
+    },
+    {
+      "name": "chips/UMKK/Chips/Lokasi-Zonasi",
+      "kind": "component",
+      "page": "✅ Chips",
+      "nodeId": "3606:524275",
+      "key": "9176bac70bc105ffe88befe44bc1fdc37476bd0d",
+      "variantCount": 1,
+      "defaultVariant": null,
+      "properties": [],
+      "category": "selection",
+      "keywords": [
+        "chips",
+        "umkk",
+        "chips",
+        "lokasi",
+        "zonasi"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=3606-524275"
+    },
+    {
+      "name": "chips/verified-vendor",
+      "kind": "set",
+      "page": "✅ Chips",
+      "nodeId": "1352:201357",
+      "key": "e9e68193c01a1cd72fe484f5ee47668a880cd5df",
+      "variantCount": 3,
+      "defaultVariant": "Text=on",
+      "properties": [
+        {
+          "property": "Text",
+          "options": [
+            "on",
+            "off",
+            "small"
+          ]
+        }
+      ],
+      "category": "selection",
+      "keywords": [
+        "chips",
+        "verified",
+        "vendor"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1352-201357"
+    },
+    {
+      "name": "column",
+      "kind": "set",
+      "page": "✅ Table (Update)",
+      "nodeId": "1054:95297",
+      "key": "7a3d17674db6d115c1281fc82238a21d99fd0f01",
+      "variantCount": 6,
+      "defaultVariant": "Type=Text",
+      "properties": [
+        {
+          "property": "Type",
+          "options": [
+            "Number",
+            "Text",
+            "Custom",
+            "Type4",
+            "Type5",
+            "Type6"
+          ]
+        }
+      ],
+      "category": "data-display",
+      "keywords": [
+        "table column",
+        "column header",
+        "cell",
+        "tabel",
+        "table"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1054-95297"
+    },
+    {
+      "name": "Compose",
+      "kind": "set",
+      "page": "Email Template",
+      "nodeId": "1235:166783",
+      "key": "13cc46e99c4f1182f127528749304ceffabf7e7b",
+      "variantCount": 2,
+      "defaultVariant": "Variant=Compose",
+      "properties": [
+        {
+          "property": "Variant",
+          "options": [
+            "Compose",
+            "Text Format"
+          ]
+        }
+      ],
+      "category": "content",
+      "keywords": [
+        "email compose",
+        "compose",
+        "email"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1235-166783"
+    },
+    {
+      "name": "Cookies Portal INAPROC",
+      "kind": "set",
+      "page": "Cookie Banner",
+      "nodeId": "14191:38870",
+      "key": "c678d5a409a315ceffd06a0ca907862a4cd493c1",
+      "variantCount": 2,
+      "defaultVariant": "Platform=Desktop",
+      "properties": [
+        {
+          "property": "Platform",
+          "options": [
+            "Mobile",
+            "Desktop"
+          ]
+        }
+      ],
+      "category": "overlay",
+      "keywords": [
+        "cookie banner",
+        "consent",
+        "privacy banner"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=14191-38870"
+    },
+    {
+      "name": "Date Picker",
+      "kind": "set",
+      "page": "✅ Date Picker",
+      "nodeId": "1053:76833",
+      "key": "1d2955d325799831dda64b40e133ebb8fc884e4e",
+      "variantCount": 7,
+      "defaultVariant": "State=Default",
+      "properties": [
+        {
+          "property": "State",
+          "options": [
+            "Default",
+            "Focused",
+            "Hover",
+            "Fill",
+            "Error",
+            "Disabled",
+            "Selected"
+          ]
+        }
+      ],
+      "category": "input",
+      "keywords": [
+        "date picker",
+        "calendar",
+        "tanggal",
+        "date input"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1053-76833"
+    },
+    {
+      "name": "Divider",
+      "kind": "set",
+      "page": "✅ Divider (Update)",
+      "nodeId": "1054:82676",
+      "key": "ed5dd59d3fcef1bd2d49d8168ac13bf387463e4d",
+      "variantCount": 13,
+      "defaultVariant": "Type=Line, Style=Single line",
+      "properties": [
+        {
+          "property": "Type",
+          "options": [
+            "Heading",
+            "Text",
+            "Line",
+            "Custom"
+          ]
+        },
+        {
+          "property": "Style",
+          "options": [
+            "Single line",
+            "Dual line",
+            "Background fill",
+            "Thick Line",
+            "Vertical Single line",
+            "Vertical Thick Line"
+          ]
+        }
+      ],
+      "category": "layout",
+      "keywords": [
+        "divider",
+        "separator",
+        "line",
+        "garis"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1054-82676"
+    },
+    {
+      "name": "Drop Down New",
+      "kind": "component",
+      "page": "✅ Dropdown (Not Implemented?)",
+      "nodeId": "2145:222814",
+      "key": "0aa45d38b6f0e2e1b125a90cdde2f1c242b14bb9",
+      "variantCount": 1,
+      "defaultVariant": null,
+      "properties": [],
+      "category": "navigation",
+      "keywords": [
+        "dropdown",
+        "menu",
+        "popover"
+      ],
+      "status": "unverified",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=2145-222814"
+    },
+    {
+      "name": "Dropdown",
+      "kind": "set",
+      "page": "✅ Dropdown (Not Implemented?)",
+      "nodeId": "1061:102431",
+      "key": "937ca2aec261c65345e185d895a6d5f40729d388",
+      "variantCount": 6,
+      "defaultVariant": "Type=Dropdown + Icon + Description",
+      "properties": [
+        {
+          "property": "Type",
+          "options": [
+            "Normal Dropdown",
+            "Dropdown + Icon",
+            "Dropdown Avatar",
+            "Dropdown + Checkbox",
+            "Multiple Coloumn Dropdown + Checkbox",
+            "Dropdown + Icon + Description"
+          ]
+        }
+      ],
+      "category": "navigation",
+      "keywords": [
+        "dropdown",
+        "menu",
+        "popover",
+        "select menu"
+      ],
+      "status": "unverified",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1061-102431"
+    },
+    {
+      "name": "dropdown-items",
+      "kind": "set",
+      "page": "✅ Dropdown (Not Implemented?)",
+      "nodeId": "88:25374",
+      "key": "9b443430fae39d66c07a89249ebcccdffd3f5e47",
+      "variantCount": 21,
+      "defaultVariant": "hover=off, active=off, variant=no Icon, size=29",
+      "properties": [
+        {
+          "property": "hover",
+          "options": [
+            "off",
+            "on"
+          ]
+        },
+        {
+          "property": "active",
+          "options": [
+            "off",
+            "on"
+          ]
+        },
+        {
+          "property": "variant",
+          "options": [
+            "no Icon",
+            "chevdown-left",
+            "chevup right",
+            "chevdown right",
+            "badge",
+            "chevright"
+          ]
+        },
+        {
+          "property": "size",
+          "options": [
+            "29",
+            "40"
+          ]
+        }
+      ],
+      "category": "navigation",
+      "keywords": [
+        "dropdown item",
+        "menu item"
+      ],
+      "status": "unverified",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=88-25374"
+    },
+    {
+      "name": "Email",
+      "kind": "set",
+      "page": "Email Template",
+      "nodeId": "1275:160124",
+      "key": "56071fa6a29651d0f2a800ac850469c7c7c0a4ad",
+      "variantCount": 7,
+      "defaultVariant": "Variant=Default",
+      "properties": [
+        {
+          "property": "Variant",
+          "options": [
+            "Default",
+            "Text Format",
+            "Full",
+            "Image Body",
+            "Ubah Kata Sandi",
+            "Kata Sandi Sukses",
+            "sms kode verifikasi"
+          ]
+        }
+      ],
+      "category": "content",
+      "keywords": [
+        "email",
+        "email template",
+        "notification email"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1275-160124"
+    },
+    {
+      "name": "Footer/akun-ppn",
+      "kind": "set",
+      "page": "Footer *new",
+      "nodeId": "14322:207777",
+      "key": "ca2158a18d2f5cca2e27cfe2c0817b0a93c26220",
+      "variantCount": 2,
+      "defaultVariant": "Variant=bg-white",
+      "properties": [
+        {
+          "property": "Variant",
+          "options": [
+            "bg-white",
+            "bg-disabled"
+          ]
+        }
+      ],
+      "category": "navigation",
+      "keywords": [
+        "footer",
+        "footnote",
+        "legal"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=14322-207777"
+    },
+    {
+      "name": "Footer/Email Akun PPN",
+      "kind": "component",
+      "page": "Footer *new",
+      "nodeId": "14322:207437",
+      "key": "58dbb28d8a547857887072c59015577f0fbb4acc",
+      "variantCount": 1,
+      "defaultVariant": null,
+      "properties": [],
+      "category": "other",
+      "keywords": [
+        "footer",
+        "email",
+        "akun",
+        "ppn"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=14322-207437"
+    },
+    {
+      "name": "Header",
+      "kind": "set",
+      "page": "✅Navigation Bar (Updated)",
+      "nodeId": "9946:25562",
+      "key": "31671373d860b374034eff8c0e93fc1b9596f119",
+      "variantCount": 4,
+      "defaultVariant": "Property 1=eKatalog",
+      "properties": [
+        {
+          "property": "Property 1",
+          "options": [
+            "SiRUP",
+            "eKatalog",
+            "SPSE NonLogin",
+            "SPSE Login"
+          ]
+        }
+      ],
+      "category": "navigation",
+      "keywords": [
+        "header"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=9946-25562"
+    },
+    {
+      "name": "image",
+      "kind": "set",
+      "page": "✅Card (Updated)",
+      "nodeId": "184:30401",
+      "key": "22b72ab3a8bc35575bf8615fa96b4e7cb195b7e1",
+      "variantCount": 12,
+      "defaultVariant": "variant=Bangku",
+      "properties": [
+        {
+          "property": "variant",
+          "options": [
+            "blank",
+            "Cetak",
+            "Logistic",
+            "Retail",
+            "Service AC",
+            "Konstruksi",
+            "Service Laptop",
+            "Bangku",
+            "kertas",
+            "Laptop"
+          ]
+        }
+      ],
+      "category": "media",
+      "keywords": [
+        "image"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=184-30401"
+    },
+    {
+      "name": "Image",
+      "kind": "set",
+      "page": "✅ Image (Updated)",
+      "nodeId": "1050:84083",
+      "key": "671c7cf04b041f45ffc8c9b1a03a2fdd364e26c5",
+      "variantCount": 7,
+      "defaultVariant": "Ratio=1:1",
+      "properties": [
+        {
+          "property": "Ratio",
+          "options": [
+            "10:13",
+            "16:9",
+            "1:1",
+            "4:3",
+            "7:3",
+            "8:5",
+            "Custom Size"
+          ]
+        }
+      ],
+      "category": "media",
+      "keywords": [
+        "image",
+        "photo",
+        "gambar",
+        "thumbnail",
+        "aspect ratio"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1050-84083"
+    },
+    {
+      "name": "Image/Barang",
+      "kind": "set",
+      "page": "✅ Image (Updated)",
+      "nodeId": "1454:168934",
+      "key": "84d16bb2f7741747a7bc2b7c858095538a1ab783",
+      "variantCount": 9,
+      "defaultVariant": "Property 1=Kursi",
+      "properties": [
+        {
+          "property": "Property 1",
+          "options": [
+            "Pulpen",
+            "Kertas",
+            "Laptop",
+            "TV",
+            "Broken IMG",
+            "Meja",
+            "AC",
+            "Kursi",
+            "Semen"
+          ]
+        }
+      ],
+      "category": "media",
+      "keywords": [
+        "image",
+        "barang"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1454-168934"
+    },
+    {
+      "name": "Image/Digital",
+      "kind": "set",
+      "page": "✅ Image (Updated)",
+      "nodeId": "8757:207",
+      "key": "f98613162aa59d8ddda1edd59d3a96de6b848c24",
+      "variantCount": 6,
+      "defaultVariant": "Variant=Antivirus",
+      "properties": [
+        {
+          "property": "Variant",
+          "options": [
+            "VPN",
+            "Antivirus",
+            "Windows",
+            "Adobe",
+            "Gdrive",
+            "broken img"
+          ]
+        }
+      ],
+      "category": "media",
+      "keywords": [
+        "image",
+        "digital"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=8757-207"
+    },
+    {
+      "name": "Image/Jasa",
+      "kind": "set",
+      "page": "✅ Image (Updated)",
+      "nodeId": "1454:168967",
+      "key": "b618275d51f247fe3c3a829c3c2cc5e277b5def8",
+      "variantCount": 13,
+      "defaultVariant": "Property 1=1",
+      "properties": [
+        {
+          "property": "Property 1",
+          "options": [
+            "9",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "10"
+          ]
+        }
+      ],
+      "category": "media",
+      "keywords": [
+        "image",
+        "jasa"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1454-168967"
+    },
+    {
+      "name": "Image/KoleksiDaerah",
+      "kind": "set",
+      "page": "✅ Image (Updated)",
+      "nodeId": "1454:168945",
+      "key": "a7b9d0329bfd5630ea015e09d2253ac509febb55",
+      "variantCount": 5,
+      "defaultVariant": "Property 1=1",
+      "properties": [
+        {
+          "property": "Property 1",
+          "options": [
+            "5",
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      ],
+      "category": "media",
+      "keywords": [
+        "image",
+        "koleksidaerah"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1454-168945"
+    },
+    {
+      "name": "Image/Menu",
+      "kind": "set",
+      "page": "✅ Image (Updated)",
+      "nodeId": "1454:168925",
+      "key": "dd342ab778221c79812cbdc489ab00588b2fc731",
+      "variantCount": 4,
+      "defaultVariant": "Property 1=1",
+      "properties": [
+        {
+          "property": "Property 1",
+          "options": [
+            "4",
+            "1",
+            "2",
+            "3"
+          ]
+        }
+      ],
+      "category": "media",
+      "keywords": [
+        "image",
+        "menu"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1454-168925"
+    },
+    {
+      "name": "Image/Obat",
+      "kind": "set",
+      "page": "✅ Image (Updated)",
+      "nodeId": "1454:168956",
+      "key": "9a85cf48e03b0691a3429717a630e0251f20a173",
+      "variantCount": 5,
+      "defaultVariant": "Property 1=1",
+      "properties": [
+        {
+          "property": "Property 1",
+          "options": [
+            "5",
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      ],
+      "category": "media",
+      "keywords": [
+        "image",
+        "obat"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1454-168956"
+    },
+    {
+      "name": "Image/Penyedia",
+      "kind": "set",
+      "page": "✅ Image (Updated)",
+      "nodeId": "2038:203156",
+      "key": "c128bf510aba6f2512a614f3d31cc44fb3d63291",
+      "variantCount": 2,
+      "defaultVariant": "variant=toko jaya sekali",
+      "properties": [
+        {
+          "property": "variant",
+          "options": [
+            "toko jaya sekali",
+            "toko jaya dua kali"
+          ]
+        }
+      ],
+      "category": "media",
+      "keywords": [
+        "image",
+        "penyedia"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=2038-203156"
+    },
+    {
+      "name": "input-code",
+      "kind": "set",
+      "page": "✅ Input PIN",
+      "nodeId": "321:74003",
+      "key": "50f7a0b84a9aa124459ae2d7081b09b35bd64ac7",
+      "variantCount": 10,
+      "defaultVariant": "Variant=number, State=False",
+      "properties": [
+        {
+          "property": "Variant",
+          "options": [
+            "cursor",
+            "dot default",
+            "dot disabled",
+            "number",
+            "empty"
+          ]
+        },
+        {
+          "property": "State",
+          "options": [
+            "True",
+            "False"
+          ]
+        }
+      ],
+      "category": "input",
+      "keywords": [
+        "pin",
+        "otp",
+        "verification code",
+        "kode"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=321-74003"
+    },
+    {
+      "name": "Jenis Barang",
+      "kind": "set",
+      "page": "✅ Chips",
+      "nodeId": "1352:201281",
+      "key": "841fb07fd7b6bbf7dc3aaeeeb1f603a6c154931f",
+      "variantCount": 4,
+      "defaultVariant": "Variant=Jasa",
+      "properties": [
+        {
+          "property": "Variant",
+          "options": [
+            "Jasa",
+            "Produk Digital",
+            "Konstruksi",
+            "Barang"
+          ]
+        }
+      ],
+      "category": "other",
+      "keywords": [
+        "jenis",
+        "barang"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1352-201281"
+    },
+    {
+      "name": "Left Content",
+      "kind": "set",
+      "page": "Sticky Button *new",
+      "nodeId": "11181:2132",
+      "key": "3c4c55e9b658faa25b54b3eae3bc1e6e1124fdaf",
+      "variantCount": 2,
+      "defaultVariant": "Property 1=Column",
+      "properties": [
+        {
+          "property": "Property 1",
+          "options": [
+            "Column",
+            "Text Information"
+          ]
+        }
+      ],
+      "category": "other",
+      "keywords": [
+        "left",
+        "content"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=11181-2132"
+    },
+    {
+      "name": "LgnCheckbox",
+      "kind": "set",
+      "page": "✅ Checkbox (Updated)",
+      "nodeId": "8960:92016",
+      "key": "0d3fb83808477bc18471f7a82e69dd2a9c7a76bc",
+      "variantCount": 18,
+      "defaultVariant": "Size=lg, Checked=True, State=Default, Disable=False",
+      "properties": [
+        {
+          "property": "Size",
+          "options": [
+            "lg",
+            "md",
+            "sm"
+          ]
+        },
+        {
+          "property": "Checked",
+          "options": [
+            "False",
+            "True"
+          ]
+        },
+        {
+          "property": "State",
+          "options": [
+            "Default",
+            "Hover"
+          ]
+        },
+        {
+          "property": "Disable",
+          "options": [
+            "False",
+            "True"
+          ]
+        }
+      ],
+      "category": "selection",
+      "keywords": [
+        "checkbox",
+        "check",
+        "centang"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=8960-92016"
+    },
+    {
+      "name": "List",
+      "kind": "component",
+      "page": "Sticky Button *new",
+      "nodeId": "11184:919",
+      "key": "3d8ae74d8e17fef20b6d1a9fdb1ca0d5bbc9799f",
+      "variantCount": 1,
+      "defaultVariant": null,
+      "properties": [],
+      "category": "data-display",
+      "keywords": [
+        "list",
+        "list item",
+        "rows"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=11184-919"
+    },
+    {
+      "name": "List Aplikasi Portal INAPROC",
+      "kind": "component",
+      "page": "✅Navigation Bar (Updated)",
+      "nodeId": "13387:14185",
+      "key": "93bab1fb9e4087655282adb9e00ed3252228f892",
+      "variantCount": 1,
+      "defaultVariant": null,
+      "properties": [],
+      "category": "other",
+      "keywords": [
+        "list",
+        "aplikasi",
+        "portal",
+        "inaproc"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=13387-14185"
+    },
+    {
+      "name": "Main Title",
+      "kind": "component",
+      "page": "Title Page *new",
+      "nodeId": "11148:5373",
+      "key": "d39b1973a583b0d6c781cab7c3e97bd020eb6f1a",
+      "variantCount": 1,
+      "defaultVariant": null,
+      "properties": [],
+      "category": "content",
+      "keywords": [
+        "hero title",
+        "main title",
+        "page heading"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=11148-5373"
+    },
+    {
+      "name": "Mega Menu",
+      "kind": "component",
+      "page": "✅Mega Menu (Testing)",
+      "nodeId": "2143:217555",
+      "key": "0539adb255c4fedea5c134d6c676bef9f0a4da5a",
+      "variantCount": 1,
+      "defaultVariant": null,
+      "properties": [],
+      "category": "navigation",
+      "keywords": [
+        "mega menu",
+        "megamenu",
+        "navigation panel"
+      ],
+      "status": "unverified",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=2143-217555"
+    },
+    {
+      "name": "Mini Navbar",
+      "kind": "set",
+      "page": "✅Navigation Bar (Updated)",
+      "nodeId": "9939:146496",
+      "key": "a973cd20a4f65e7efac33a726e32ec07398a5ee6",
+      "variantCount": 5,
+      "defaultVariant": "Property 1=eKatalog",
+      "properties": [
+        {
+          "property": "Property 1",
+          "options": [
+            "SiRUP",
+            "eKatalog Login",
+            "eKatalog",
+            "SPSE",
+            "Seller"
+          ]
+        }
+      ],
+      "category": "other",
+      "keywords": [
+        "mini",
+        "navbar"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=9939-146496"
+    },
+    {
+      "name": "Modal",
+      "kind": "set",
+      "page": "✅ Modal (Updated)",
+      "nodeId": "1329:161910",
+      "key": "cd6c9249a396717f857b34b358ebf6ebeca21101",
+      "variantCount": 5,
+      "defaultVariant": "Property 1=Default",
+      "properties": [
+        {
+          "property": "Property 1",
+          "options": [
+            "Default with Text",
+            "ilustrasi",
+            "loading",
+            "Default with textfield",
+            "Default"
+          ]
+        }
+      ],
+      "category": "overlay",
+      "keywords": [
+        "modal",
+        "dialog",
+        "popup",
+        "pop up",
+        "konfirmasi"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1329-161910"
+    },
+    {
+      "name": "Modal-Content",
+      "kind": "set",
+      "page": "✅ Modal (Updated)",
+      "nodeId": "1050:86620",
+      "key": "142e044e08cd4ee8122e124520c92d8c129a76d6",
+      "variantCount": 5,
+      "defaultVariant": "Type=Custom",
+      "properties": [
+        {
+          "property": "Type",
+          "options": [
+            "Custom",
+            "text",
+            "Ilusatrasi",
+            "loading",
+            "single text field"
+          ]
+        }
+      ],
+      "category": "overlay",
+      "keywords": [
+        "modal content",
+        "dialog body"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1050-86620"
+    },
+    {
+      "name": "Navbar",
+      "kind": "set",
+      "page": "✅Navigation Bar (Updated)",
+      "nodeId": "1068:115871",
+      "key": "28269091d7d47bfe0895fe3f75610639f28649de",
+      "variantCount": 2,
+      "defaultVariant": "Style=Primary",
+      "properties": [
+        {
+          "property": "Style",
+          "options": [
+            "Primary",
+            "Secondary"
+          ]
+        }
+      ],
+      "category": "navigation",
+      "keywords": [
+        "navbar",
+        "navigation bar",
+        "header",
+        "top navigation"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1068-115871"
+    },
+    {
+      "name": "Navbar - SPSE KUPPBJ",
+      "kind": "component",
+      "page": "✅Navigation Bar (Updated)",
+      "nodeId": "6513:24475",
+      "key": "b505dd2ef025c130938a10b4bf5f9958f712391c",
+      "variantCount": 1,
+      "defaultVariant": null,
+      "properties": [],
+      "category": "navigation",
+      "keywords": [
+        "navbar",
+        "spse",
+        "kuppbj"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=6513-24475"
+    },
+    {
+      "name": "Navbar - SPSE Penyedia",
+      "kind": "set",
+      "page": "✅Navigation Bar (Updated)",
+      "nodeId": "7587:21077",
+      "key": "64acd66f40299676f44ede278d2ff7e0b3180ea3",
+      "variantCount": 2,
+      "defaultVariant": "Varian=Default",
+      "properties": [
+        {
+          "property": "Varian",
+          "options": [
+            "Default",
+            "Logo"
+          ]
+        }
+      ],
+      "category": "navigation",
+      "keywords": [
+        "navbar",
+        "spse",
+        "penyedia"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=7587-21077"
+    },
+    {
+      "name": "Navbar - SPSE Pokja",
+      "kind": "component",
+      "page": "✅Navigation Bar (Updated)",
+      "nodeId": "6513:22213",
+      "key": "17e5184c1266e2131322d7aa004b941c5929a638",
+      "variantCount": 1,
+      "defaultVariant": null,
+      "properties": [],
+      "category": "navigation",
+      "keywords": [
+        "navbar",
+        "spse",
+        "pokja"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=6513-22213"
+    },
+    {
+      "name": "Navbar - SPSE PP",
+      "kind": "component",
+      "page": "✅Navigation Bar (Updated)",
+      "nodeId": "6513:23344",
+      "key": "fcc592cddab94b1263e2b116dd39345d2e354a45",
+      "variantCount": 1,
+      "defaultVariant": null,
+      "properties": [],
+      "category": "navigation",
+      "keywords": [
+        "navbar",
+        "spse"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=6513-23344"
+    },
+    {
+      "name": "Navbar - SPSE PPK",
+      "kind": "component",
+      "page": "✅Navigation Bar (Updated)",
+      "nodeId": "6322:99897",
+      "key": "5ade306f05d5ce3ea444b6fea937a03b094ed491",
+      "variantCount": 1,
+      "defaultVariant": null,
+      "properties": [],
+      "category": "navigation",
+      "keywords": [
+        "navbar",
+        "spse",
+        "ppk"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=6322-99897"
+    },
+    {
+      "name": "Navbar Buyer",
+      "kind": "set",
+      "page": "✅Navigation Bar (Updated)",
+      "nodeId": "1410:171211",
+      "key": "90ada19c79bcde4a47082f70b56023b63cd71fbc",
+      "variantCount": 5,
+      "defaultVariant": "Type=not logged in",
+      "properties": [
+        {
+          "property": "Type",
+          "options": [
+            "not logged in",
+            "verifikasi",
+            "blank",
+            "dokumen",
+            "Default"
+          ]
+        }
+      ],
+      "category": "navigation",
+      "keywords": [
+        "navbar buyer",
+        "buyer navigation"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1410-171211"
+    },
+    {
+      "name": "Navbar Internal",
+      "kind": "set",
+      "page": "✅Navigation Bar (Updated)",
+      "nodeId": "7375:23831",
+      "key": "284a78d48fabb37275f83b4fa450b77071cfbfe1",
+      "variantCount": 2,
+      "defaultVariant": "Type=Navbar Internal",
+      "properties": [
+        {
+          "property": "Type",
+          "options": [
+            "Navbar Internal",
+            "Navbar Internal w Pusat Bantuan"
+          ]
+        }
+      ],
+      "category": "navigation",
+      "keywords": [
+        "navbar",
+        "internal"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=7375-23831"
+    },
+    {
+      "name": "Navbar Portal Inaproc",
+      "kind": "set",
+      "page": "✅Navigation Bar (Updated)",
+      "nodeId": "13379:4080",
+      "key": "df616bcc632e8bd4cd4b00ef89b7abf107f4af4b",
+      "variantCount": 2,
+      "defaultVariant": "Type=Desktop",
+      "properties": [
+        {
+          "property": "Type",
+          "options": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "category": "navigation",
+      "keywords": [
+        "navbar",
+        "portal",
+        "inaproc"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=13379-4080"
+    },
+    {
+      "name": "Navbar Pusat Bantuan",
+      "kind": "set",
+      "page": "✅Navigation Bar (Updated)",
+      "nodeId": "12425:30498",
+      "key": "f96a45760dcfc7a22538918becba4ff4993c474e",
+      "variantCount": 1,
+      "defaultVariant": "Type=default",
+      "properties": [
+        {
+          "property": "Type",
+          "options": [
+            "default"
+          ]
+        }
+      ],
+      "category": "navigation",
+      "keywords": [
+        "navbar",
+        "pusat",
+        "bantuan"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=12425-30498"
+    },
+    {
+      "name": "Navbar Pusat Kendali",
+      "kind": "set",
+      "page": "✅Navigation Bar (Updated)",
+      "nodeId": "11229:23111",
+      "key": "1fc9a6fa86f386ed470f86409b42b8ce2d5d0907",
+      "variantCount": 2,
+      "defaultVariant": "Type=blank",
+      "properties": [
+        {
+          "property": "Type",
+          "options": [
+            "blank",
+            "Type2"
+          ]
+        }
+      ],
+      "category": "navigation",
+      "keywords": [
+        "navbar",
+        "pusat",
+        "kendali"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=11229-23111"
+    },
+    {
+      "name": "Navbar Seller",
+      "kind": "set",
+      "page": "✅Navigation Bar (Updated)",
+      "nodeId": "1404:174351",
+      "key": "40205bb30398b2e10ddd59949d5228f0b949a95a",
+      "variantCount": 3,
+      "defaultVariant": "Property 1=Default",
+      "properties": [
+        {
+          "property": "Property 1",
+          "options": [
+            "Default",
+            "Blank",
+            "dokumen"
+          ]
+        }
+      ],
+      "category": "navigation",
+      "keywords": [
+        "navbar seller",
+        "seller navigation"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1404-174351"
+    },
+    {
+      "name": "Navbar SIKAP",
+      "kind": "component",
+      "page": "✅Navigation Bar (Updated)",
+      "nodeId": "7345:33941",
+      "key": "56cc361fcb672d6c32c6e1312f402fda1a96747c",
+      "variantCount": 1,
+      "defaultVariant": null,
+      "properties": [],
+      "category": "navigation",
+      "keywords": [
+        "navbar",
+        "sikap"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=7345-33941"
+    },
+    {
+      "name": "Pagination",
+      "kind": "set",
+      "page": "✅ Pagination",
+      "nodeId": "2147:247687",
+      "key": "bb9e0e3fdd4f22bff002758ed2af4d65d0074c73",
+      "variantCount": 4,
+      "defaultVariant": "Property 1=1 Page",
+      "properties": [
+        {
+          "property": "Property 1",
+          "options": [
+            "1 Page",
+            "5 Page",
+            "10 Page",
+            "Many Page"
+          ]
+        }
+      ],
+      "category": "navigation",
+      "keywords": [
+        "pagination",
+        "paging",
+        "page numbers",
+        "halaman"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=2147-247687"
+    },
+    {
+      "name": "Picker Content",
+      "kind": "set",
+      "page": "Time Picker *new",
+      "nodeId": "6235:47705",
+      "key": "f92924c7b78c14741bd80b22af8921becd4f1c65",
+      "variantCount": 36,
+      "defaultVariant": "Type=Active, Middle=No, State=Default, Responsive=No",
+      "properties": [
+        {
+          "property": "Type",
+          "options": [
+            "Active",
+            "Inactive",
+            "Today"
+          ]
+        },
+        {
+          "property": "Middle",
+          "options": [
+            "No",
+            "Middle Center",
+            "Middle Left",
+            "Middle Right"
+          ]
+        },
+        {
+          "property": "State",
+          "options": [
+            "Default",
+            "Hover",
+            "Disabled"
+          ]
+        },
+        {
+          "property": "Responsive",
+          "options": [
+            "No",
+            "Yes"
+          ]
+        }
+      ],
+      "category": "input",
+      "keywords": [
+        "picker",
+        "content"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=6235-47705"
+    },
+    {
+      "name": "PIN-Outlined",
+      "kind": "set",
+      "page": "✅ Input PIN",
+      "nodeId": "1329:288361",
+      "key": "cdc8ddf7c8c77a00de73d1f9c2d93c0490225c67",
+      "variantCount": 36,
+      "defaultVariant": "Type=OTP, Amount=4, State=Empty, Anchor Text=No",
+      "properties": [
+        {
+          "property": "Type",
+          "options": [
+            "Password",
+            "OTP"
+          ]
+        },
+        {
+          "property": "Amount",
+          "options": [
+            "4",
+            "6"
+          ]
+        },
+        {
+          "property": "State",
+          "options": [
+            "Empty",
+            "Focused",
+            "Active",
+            "Filled",
+            "Succes",
+            "Error"
+          ]
+        },
+        {
+          "property": "Anchor Text",
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "category": "input",
+      "keywords": [
+        "pin",
+        "otp",
+        "verification code"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1329-288361"
+    },
+    {
+      "name": "PIN-Underlined",
+      "kind": "set",
+      "page": "✅ Input PIN",
+      "nodeId": "1329:288530",
+      "key": "2e6c0234e51ea5b6d986c089be2c8617aed016ee",
+      "variantCount": 36,
+      "defaultVariant": "Type=OTP, Amount=4, State=Empty, Anchor Text=No",
+      "properties": [
+        {
+          "property": "Type",
+          "options": [
+            "Password",
+            "OTP"
+          ]
+        },
+        {
+          "property": "Amount",
+          "options": [
+            "4",
+            "6"
+          ]
+        },
+        {
+          "property": "State",
+          "options": [
+            "Empty",
+            "Focused",
+            "Active",
+            "Filled",
+            "Succes",
+            "Error"
+          ]
+        },
+        {
+          "property": "Anchor Text",
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "category": "input",
+      "keywords": [
+        "pin",
+        "otp",
+        "verification code"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1329-288530"
+    },
+    {
+      "name": "popup-bg-overlay",
+      "kind": "component",
+      "page": "✅ Modal (Updated)",
+      "nodeId": "123:39826",
+      "key": "77afe6da5a55291cc96ad497fb20be47b29de96e",
+      "variantCount": 1,
+      "defaultVariant": null,
+      "properties": [],
+      "category": "other",
+      "keywords": [
+        "popup",
+        "overlay"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=123-39826"
+    },
+    {
+      "name": "Progress bar",
+      "kind": "set",
+      "page": "✅ Progress Bar (Update)",
+      "nodeId": "1054:82801",
+      "key": "ddcf659de1ee9372cb6784b20e32a991c98eb5f4",
+      "variantCount": 55,
+      "defaultVariant": "Progress=0%, Label=False",
+      "properties": [
+        {
+          "property": "Progress",
+          "options": [
+            "0%",
+            "10%",
+            "20%",
+            "30%",
+            "40%",
+            "50%",
+            "60%",
+            "70%",
+            "80%",
+            "90%"
+          ]
+        },
+        {
+          "property": "Label",
+          "options": [
+            "False",
+            "Right",
+            "Bottom",
+            "Top floating",
+            "Bottom floating"
+          ]
+        }
+      ],
+      "category": "feedback",
+      "keywords": [
+        "progress",
+        "progress bar",
+        "loading progress"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1054-82801"
+    },
+    {
+      "name": "Radio Button",
+      "kind": "set",
+      "page": "✅ Radio Button (Updated)",
+      "nodeId": "7737:546",
+      "key": "3e584a88291228e5e0e1d69307c1be3896f4e520",
+      "variantCount": 3,
+      "defaultVariant": "Type=Default (Vertical)",
+      "properties": [
+        {
+          "property": "Type",
+          "options": [
+            "Outline (Horizontal)",
+            "Default (Vertical)",
+            "No Outline (Horizontal)"
+          ]
+        }
+      ],
+      "category": "selection",
+      "keywords": [
+        "radio",
+        "radio button",
+        "single choice"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=7737-546"
+    },
+    {
+      "name": "Range Picker",
+      "kind": "set",
+      "page": "✅ Date Picker",
+      "nodeId": "1053:76850",
+      "key": "ed4b19c5f97831e483d116894144ce19cfdc167f",
+      "variantCount": 7,
+      "defaultVariant": "State=Default",
+      "properties": [
+        {
+          "property": "State",
+          "options": [
+            "Default",
+            "Focused",
+            "Hover",
+            "Fill",
+            "Error",
+            "Disabled",
+            "Selected"
+          ]
+        }
+      ],
+      "category": "input",
+      "keywords": [
+        "date range",
+        "range picker",
+        "periode"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1053-76850"
+    },
+    {
+      "name": "row",
+      "kind": "set",
+      "page": "✅ Table (Update)",
+      "nodeId": "1054:95334",
+      "key": "4b99661725dde0e908f9a074933f333641773cc0",
+      "variantCount": 4,
+      "defaultVariant": "Type=Odd",
+      "properties": [
+        {
+          "property": "Type",
+          "options": [
+            "Header",
+            "Odd",
+            "Even",
+            "Active"
+          ]
+        }
+      ],
+      "category": "data-display",
+      "keywords": [
+        "table row",
+        "row header",
+        "tabel",
+        "table"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1054-95334"
+    },
+    {
+      "name": "Select Field",
+      "kind": "set",
+      "page": "✅ Select Field (Updated)",
+      "nodeId": "1068:107037",
+      "key": "e4e773d157cffc6284b3e29cd1ea0e4acf23ff32",
+      "variantCount": 48,
+      "defaultVariant": "State=Default, Left Icon=On, Label=Off, Caption=Off",
+      "properties": [
+        {
+          "property": "State",
+          "options": [
+            "Default",
+            "Fill",
+            "Error",
+            "Success",
+            "Disable",
+            "Focussed"
+          ]
+        },
+        {
+          "property": "Left Icon",
+          "options": [
+            "On",
+            "Off"
+          ]
+        },
+        {
+          "property": "Label",
+          "options": [
+            "On",
+            "Off"
+          ]
+        },
+        {
+          "property": "Caption",
+          "options": [
+            "On",
+            "Off"
+          ]
+        }
+      ],
+      "category": "input",
+      "keywords": [
+        "select",
+        "select field",
+        "combobox",
+        "dropdown input"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1068-107037"
+    },
+    {
+      "name": "Seller - Admin",
+      "kind": "set",
+      "page": "✅ Sidebar",
+      "nodeId": "1891:171151",
+      "key": "f800d0c450114f968f5cde9a443cc437f61784b9",
+      "variantCount": 25,
+      "defaultVariant": "Menu=Dashboard",
+      "properties": [
+        {
+          "property": "Menu",
+          "options": [
+            "Dashboard",
+            "Kompetisi Publik",
+            "Kompetisi Saya",
+            "Negosiasi",
+            "Pesanan",
+            "Ulasan",
+            "Pengajuan Pemilik Master Produk",
+            "Penunjukan Reseller"
+          ]
+        }
+      ],
+      "category": "navigation",
+      "keywords": [
+        "sidebar",
+        "side navigation",
+        "admin menu"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1891-171151"
+    },
+    {
+      "name": "Sidebar-Buyer",
+      "kind": "set",
+      "page": "✅ Sidebar",
+      "nodeId": "1891:181774",
+      "key": "df4f1cfacf69361de7c201418b8530ba59f5c8cb",
+      "variantCount": 7,
+      "defaultVariant": "Property 1=Daftar Pesanan",
+      "properties": [
+        {
+          "property": "Property 1",
+          "options": [
+            "Daftar Pesanan",
+            "Chat",
+            "Negoisasi",
+            "Persetujuan PPK",
+            "Tambah Kompetisi",
+            "Kompetisi Saya",
+            "Draf Kompetisi"
+          ]
+        }
+      ],
+      "category": "navigation",
+      "keywords": [
+        "sidebar",
+        "side navigation",
+        "buyer menu"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1891-181774"
+    },
+    {
+      "name": "Slider",
+      "kind": "set",
+      "page": "✅ Slider (Updated)",
+      "nodeId": "1050:98842",
+      "key": "6afa63e602d7ae26474646390ede6c73b5c4174a",
+      "variantCount": 30,
+      "defaultVariant": "Label=False, Right control=100%, Left control=0%",
+      "properties": [
+        {
+          "property": "Label",
+          "options": [
+            "False",
+            "Bottom",
+            "Top floating"
+          ]
+        },
+        {
+          "property": "Right control",
+          "options": [
+            "25%",
+            "50%",
+            "75%",
+            "100%"
+          ]
+        },
+        {
+          "property": "Left control",
+          "options": [
+            "0%",
+            "25%",
+            "50%",
+            "75%"
+          ]
+        }
+      ],
+      "category": "input",
+      "keywords": [
+        "slider",
+        "range input",
+        "range slider"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1050-98842"
+    },
+    {
+      "name": "Snackbar",
+      "kind": "set",
+      "page": "✅ Snackbar (Updated)",
+      "nodeId": "1050:81705",
+      "key": "9c18ec9b54cfcac8b46529543b6cf2ad0df56c59",
+      "variantCount": 63,
+      "defaultVariant": "Title=On, Description=Off, Left Content=Icon, Right Content=Icon, Variant=Default",
+      "properties": [
+        {
+          "property": "Title",
+          "options": [
+            "On",
+            "Off"
+          ]
+        },
+        {
+          "property": "Description",
+          "options": [
+            "Off",
+            "On"
+          ]
+        },
+        {
+          "property": "Left Content",
+          "options": [
+            "Avatar",
+            "Text Only",
+            "Icon"
+          ]
+        },
+        {
+          "property": "Right Content",
+          "options": [
+            "Icon",
+            "Button",
+            "None"
+          ]
+        },
+        {
+          "property": "Variant",
+          "options": [
+            "Default",
+            "Success",
+            "Error"
+          ]
+        }
+      ],
+      "category": "feedback",
+      "keywords": [
+        "snackbar",
+        "toast",
+        "notification toast",
+        "notifikasi",
+        "pemberitahuan"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1050-81705"
+    },
+    {
+      "name": "Sorting Table",
+      "kind": "set",
+      "page": "✅ Table (Update)",
+      "nodeId": "8885:1980",
+      "key": "f5fd7c2d2ff376ebe2b7711deed301b348f4265e",
+      "variantCount": 3,
+      "defaultVariant": "State=Default",
+      "properties": [
+        {
+          "property": "State",
+          "options": [
+            "Sorting Ascending",
+            "Default",
+            "Sorting Descending"
+          ]
+        }
+      ],
+      "category": "data-display",
+      "keywords": [
+        "sort",
+        "sorting table",
+        "table sort"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=8885-1980"
+    },
+    {
+      "name": "Spacing",
+      "kind": "set",
+      "page": "✅ Divider (Update)",
+      "nodeId": "72:31548",
+      "key": "6a5865e47e3a9f243fe5b4fbbfaa0efb22d8cc86",
+      "variantCount": 6,
+      "defaultVariant": "Size=8",
+      "properties": [
+        {
+          "property": "Size",
+          "options": [
+            "8",
+            "16",
+            "24",
+            "32",
+            "40",
+            "48"
+          ]
+        }
+      ],
+      "category": "layout",
+      "keywords": [
+        "spacer",
+        "spacing",
+        "gap",
+        "jarak"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=72-31548"
+    },
+    {
+      "name": "Spinner",
+      "kind": "set",
+      "page": "✅ Spinner (Update)",
+      "nodeId": "1054:83451",
+      "key": "1c5ed4c9d0e10d99f5bcdf6baab88e5126000066",
+      "variantCount": 18,
+      "defaultVariant": "Size=Medium, Variant=Red, Thickness=Thin",
+      "properties": [
+        {
+          "property": "Size",
+          "options": [
+            "Small",
+            "Medium",
+            "Large"
+          ]
+        },
+        {
+          "property": "Variant",
+          "options": [
+            "Red",
+            "Blue",
+            "Grey"
+          ]
+        },
+        {
+          "property": "Thickness",
+          "options": [
+            "Thick",
+            "Thin"
+          ]
+        }
+      ],
+      "category": "feedback",
+      "keywords": [
+        "spinner",
+        "loading indicator",
+        "loader"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1054-83451"
+    },
+    {
+      "name": "Stepper",
+      "kind": "set",
+      "page": "✅ Stepper (Not Implemented)",
+      "nodeId": "2005:199273",
+      "key": "9421901d4884c9fc7d46164ad1105e777e855ab4",
+      "variantCount": 3,
+      "defaultVariant": "Direction=Horizontal, Title Position=Bottom",
+      "properties": [
+        {
+          "property": "Direction",
+          "options": [
+            "Horizontal",
+            "Vertical"
+          ]
+        },
+        {
+          "property": "Title Position",
+          "options": [
+            "Bottom",
+            "Right"
+          ]
+        }
+      ],
+      "category": "navigation",
+      "keywords": [
+        "stepper",
+        "wizard",
+        "multi step",
+        "progress steps"
+      ],
+      "status": "unverified",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=2005-199273"
+    },
+    {
+      "name": "Stepper Vertical",
+      "kind": "set",
+      "page": "✅ Stepper (Not Implemented)",
+      "nodeId": "1601:177338",
+      "key": "bb4f26c99cc143d5ae8887be0076334aea62975c",
+      "variantCount": 2,
+      "defaultVariant": "Property 1=.timeline",
+      "properties": [
+        {
+          "property": "Property 1",
+          "options": [
+            ".timeline",
+            ".timeline-lacak"
+          ]
+        }
+      ],
+      "category": "other",
+      "keywords": [
+        "stepper",
+        "vertical"
+      ],
+      "status": "unverified",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1601-177338"
+    },
+    {
+      "name": "Sticky Bottom",
+      "kind": "component",
+      "page": "Sticky Button *new",
+      "nodeId": "11158:2587",
+      "key": "8319d437a73c2e196f8773e5094593e6f1a6b27d",
+      "variantCount": 1,
+      "defaultVariant": null,
+      "properties": [],
+      "category": "action",
+      "keywords": [
+        "sticky action",
+        "fixed bottom bar",
+        "floating bar"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=11158-2587"
+    },
+    {
+      "name": "Sticky button evaluasi",
+      "kind": "set",
+      "page": "Title Page *new",
+      "nodeId": "11158:2458",
+      "key": "28efb204bdb85f6d3bd96915d8c61688442a7b3a",
+      "variantCount": 5,
+      "defaultVariant": "Sticky button evaluasi=Landing Kompetisi",
+      "properties": [
+        {
+          "property": "Sticky button evaluasi",
+          "options": [
+            "Landing Kompetisi",
+            "Daftar Pemenang",
+            "Detil Spesifik Pemenang",
+            "Selesai Evaluasi",
+            "Seller Konfirmasi"
+          ]
+        }
+      ],
+      "category": "other",
+      "keywords": [
+        "sticky",
+        "button",
+        "evaluasi"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=11158-2458"
+    },
+    {
+      "name": "Switch Toggle",
+      "kind": "set",
+      "page": "✅ Switch (Updated)",
+      "nodeId": "1050:83850",
+      "key": "19ba3df127658088d60aaced3b10fa25f7c3f1c4",
+      "variantCount": 16,
+      "defaultVariant": "Size=Default, Check=Off, Disabled=Off, Description=On",
+      "properties": [
+        {
+          "property": "Size",
+          "options": [
+            "Default",
+            "Small"
+          ]
+        },
+        {
+          "property": "Check",
+          "options": [
+            "On",
+            "Off"
+          ]
+        },
+        {
+          "property": "Disabled",
+          "options": [
+            "On",
+            "Off"
+          ]
+        },
+        {
+          "property": "Description",
+          "options": [
+            "On",
+            "off"
+          ]
+        }
+      ],
+      "category": "selection",
+      "keywords": [
+        "switch",
+        "toggle",
+        "on off"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1050-83850"
+    },
+    {
+      "name": "Tab Bar",
+      "kind": "set",
+      "page": "✅ Tab Bar (Updated)",
+      "nodeId": "1062:107259",
+      "key": "587e96f304c946cd63fc604afffd87018752cd75",
+      "variantCount": 8,
+      "defaultVariant": "Align=Horizontal, Size=Medium, Responsive=False",
+      "properties": [
+        {
+          "property": "Align",
+          "options": [
+            "Vertical",
+            "Horizontal"
+          ]
+        },
+        {
+          "property": "Size",
+          "options": [
+            "Medium",
+            "Small"
+          ]
+        },
+        {
+          "property": "Responsive",
+          "options": [
+            "False",
+            "True"
+          ]
+        }
+      ],
+      "category": "navigation",
+      "keywords": [
+        "tab",
+        "tabs",
+        "tab bar",
+        "segmented control"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1062-107259"
+    },
+    {
+      "name": "Text Area Inline",
+      "kind": "set",
+      "page": "✅ Text Area (Updated)",
+      "nodeId": "1050:93960",
+      "key": "a5c48a9b463678d51f89576aab3ae72a1d9e5c32",
+      "variantCount": 24,
+      "defaultVariant": "State=Default, Label=Off, Caption=Off",
+      "properties": [
+        {
+          "property": "State",
+          "options": [
+            "Default",
+            "Focussed",
+            "Fill",
+            "Error",
+            "Success",
+            "Disable"
+          ]
+        },
+        {
+          "property": "Label",
+          "options": [
+            "On",
+            "Off"
+          ]
+        },
+        {
+          "property": "Caption",
+          "options": [
+            "On",
+            "Off"
+          ]
+        }
+      ],
+      "category": "input",
+      "keywords": [
+        "textarea",
+        "inline text area"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1050-93960"
+    },
+    {
+      "name": "Text Area Outline",
+      "kind": "set",
+      "page": "✅ Text Area (Updated)",
+      "nodeId": "1050:93887",
+      "key": "e827b85f1f6248fe2b798648f586527548b69166",
+      "variantCount": 24,
+      "defaultVariant": "State=Default, Label=Off, Caption=Off",
+      "properties": [
+        {
+          "property": "State",
+          "options": [
+            "Default",
+            "Focussed",
+            "Fill",
+            "Error",
+            "Success",
+            "Disable"
+          ]
+        },
+        {
+          "property": "Label",
+          "options": [
+            "On",
+            "Off"
+          ]
+        },
+        {
+          "property": "Caption",
+          "options": [
+            "On",
+            "Off"
+          ]
+        }
+      ],
+      "category": "input",
+      "keywords": [
+        "textarea",
+        "text area",
+        "multiline",
+        "catatan"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1050-93887"
+    },
+    {
+      "name": "Text Area Rich Text",
+      "kind": "set",
+      "page": "✅ Text Area (Updated)",
+      "nodeId": "11873:7608",
+      "key": "372cfb7cf209ebef9e3a79101fb077887dac464e",
+      "variantCount": 24,
+      "defaultVariant": "State=Default, Label=Off, Caption=Off",
+      "properties": [
+        {
+          "property": "State",
+          "options": [
+            "Default",
+            "Focussed",
+            "Fill",
+            "Error",
+            "Success",
+            "Disable"
+          ]
+        },
+        {
+          "property": "Label",
+          "options": [
+            "On",
+            "Off"
+          ]
+        },
+        {
+          "property": "Caption",
+          "options": [
+            "On",
+            "Off"
+          ]
+        }
+      ],
+      "category": "input",
+      "keywords": [
+        "textarea",
+        "rich text",
+        "editor"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=11873-7608"
+    },
+    {
+      "name": "Text Field",
+      "kind": "set",
+      "page": "✅ Text Field (Updated)",
+      "nodeId": "1015:72872",
+      "key": "94d051feef24e5cb0d9dbb2570f68e534ca31045",
+      "variantCount": 8,
+      "defaultVariant": "Prefix=No, Suffix=No, Variant=Field Outline",
+      "properties": [
+        {
+          "property": "Prefix",
+          "options": [
+            "No",
+            "Yes"
+          ]
+        },
+        {
+          "property": "Suffix",
+          "options": [
+            "No",
+            "Yes"
+          ]
+        },
+        {
+          "property": "Variant",
+          "options": [
+            "Field Outline",
+            "Field Inline"
+          ]
+        }
+      ],
+      "category": "input",
+      "keywords": [
+        "text field",
+        "input",
+        "search field",
+        "form field",
+        "input text"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1015-72872"
+    },
+    {
+      "name": "Text Mobile",
+      "kind": "set",
+      "page": "Cookie Banner",
+      "nodeId": "14191:38886",
+      "key": "92845263334eadea0c4e9f86bc2965cba4f5b5b0",
+      "variantCount": 2,
+      "defaultVariant": "Language=ID",
+      "properties": [
+        {
+          "property": "Language",
+          "options": [
+            "ENG",
+            "ID"
+          ]
+        }
+      ],
+      "category": "other",
+      "keywords": [
+        "text",
+        "mobile"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=14191-38886"
+    },
+    {
+      "name": "Time Picker",
+      "kind": "set",
+      "page": "Time Picker *new",
+      "nodeId": "6235:47940",
+      "key": "31200b8f4bf5c748eed951f2c80687356b6e2c0e",
+      "variantCount": 42,
+      "defaultVariant": "State=Default, Style=Inline, Disable=False, Size=md",
+      "properties": [
+        {
+          "property": "State",
+          "options": [
+            "Default",
+            "Hover",
+            "Focussed",
+            "Filled",
+            "Error",
+            "Success"
+          ]
+        },
+        {
+          "property": "Style",
+          "options": [
+            "Inline",
+            "Outline"
+          ]
+        },
+        {
+          "property": "Disable",
+          "options": [
+            "False",
+            "True"
+          ]
+        },
+        {
+          "property": "Size",
+          "options": [
+            "lg",
+            "md",
+            "sm"
+          ]
+        }
+      ],
+      "category": "input",
+      "keywords": [
+        "time picker",
+        "time input",
+        "jam"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=6235-47940"
+    },
+    {
+      "name": "timeline",
+      "kind": "set",
+      "page": "✅ Stepper (Not Implemented)",
+      "nodeId": "1601:176367",
+      "key": "f35541dea3a073d5c4265941e84ce50dd8bcb294",
+      "variantCount": 3,
+      "defaultVariant": "Chip=Yes",
+      "properties": [
+        {
+          "property": "Chip",
+          "options": [
+            "Yes",
+            "No",
+            "Chip3"
+          ]
+        }
+      ],
+      "category": "data-display",
+      "keywords": [
+        "timeline",
+        "stepper dot",
+        "progress dot"
+      ],
+      "status": "unverified",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1601-176367"
+    },
+    {
+      "name": "Title",
+      "kind": "component",
+      "page": "Title Page *new",
+      "nodeId": "11148:5320",
+      "key": "b98f9ddcdd5d8bc782491d95b0b6cb9963fcff4a",
+      "variantCount": 1,
+      "defaultVariant": null,
+      "properties": [],
+      "category": "content",
+      "keywords": [
+        "title",
+        "page title",
+        "heading"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=11148-5320"
+    },
+    {
+      "name": "Title Desktop",
+      "kind": "set",
+      "page": "Cookie Banner",
+      "nodeId": "14199:12392",
+      "key": "81cff255cb3bea5048952e92e7a38342838dd90e",
+      "variantCount": 2,
+      "defaultVariant": "Languange=ID",
+      "properties": [
+        {
+          "property": "Languange",
+          "options": [
+            "ID",
+            "ENG"
+          ]
+        }
+      ],
+      "category": "content",
+      "keywords": [
+        "title",
+        "desktop"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=14199-12392"
+    },
+    {
+      "name": "Title Mobile",
+      "kind": "set",
+      "page": "Cookie Banner",
+      "nodeId": "14199:12386",
+      "key": "934c02944481f2bb36aabe66ef9d28e70c7a2fad",
+      "variantCount": 2,
+      "defaultVariant": "Languange=ID",
+      "properties": [
+        {
+          "property": "Languange",
+          "options": [
+            "ID",
+            "ENG"
+          ]
+        }
+      ],
+      "category": "content",
+      "keywords": [
+        "title",
+        "mobile"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=14199-12386"
+    },
+    {
+      "name": "Tooltip default",
+      "kind": "set",
+      "page": "✅ Tool Tip (Updated)",
+      "nodeId": "1050:82980",
+      "key": "ae99c96dd273e3313172e4d12736f35d0d4d26d1",
+      "variantCount": 14,
+      "defaultVariant": "Arrow=Top center, Description=Off",
+      "properties": [
+        {
+          "property": "Arrow",
+          "options": [
+            "None",
+            "Bottom left",
+            "Bottom right",
+            "Left",
+            "Right",
+            "Bottom center",
+            "Top center"
+          ]
+        },
+        {
+          "property": "Description",
+          "options": [
+            "On",
+            "Off"
+          ]
+        }
+      ],
+      "category": "overlay",
+      "keywords": [
+        "tooltip",
+        "hint",
+        "tool tip"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1050-82980"
+    },
+    {
+      "name": "Tooltip icon",
+      "kind": "set",
+      "page": "✅ Tool Tip (Updated)",
+      "nodeId": "1050:83033",
+      "key": "483189439dd659ed7946c0b5de8dd31e8e857046",
+      "variantCount": 14,
+      "defaultVariant": "Open=False, Tooltip=Top no arrow",
+      "properties": [
+        {
+          "property": "Open",
+          "options": [
+            "False",
+            "True"
+          ]
+        },
+        {
+          "property": "Tooltip",
+          "options": [
+            "Top no arrow",
+            "Top arrow",
+            "Left",
+            "Top left",
+            "Bottom",
+            "Right",
+            "Top right"
+          ]
+        }
+      ],
+      "category": "overlay",
+      "keywords": [
+        "tooltip",
+        "info icon",
+        "hint"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=1050-83033"
+    },
+    {
+      "name": "Tooltip stepper",
+      "kind": "set",
+      "page": "✅ Tool Tip (Updated)",
+      "nodeId": "518:36513",
+      "key": "15ae576f2cff9dbcaa5eba076b04ae434d0a42fb",
+      "variantCount": 40,
+      "defaultVariant": "Arrow=Top Center, Direction=Top, State=1",
+      "properties": [
+        {
+          "property": "Arrow",
+          "options": [
+            "Top Left",
+            "Top Center",
+            "Top Right",
+            "Bottom Far Right",
+            "Bottom Left",
+            "Bottom Center",
+            "Bottom Far Left",
+            "Top Far Left",
+            "Top Far Right",
+            "Bottom Right"
+          ]
+        },
+        {
+          "property": "Direction",
+          "options": [
+            "Top",
+            "Bottom"
+          ]
+        },
+        {
+          "property": "State",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      ],
+      "category": "overlay",
+      "keywords": [
+        "tooltip",
+        "onboarding",
+        "walkthrough"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=518-36513"
+    },
+    {
+      "name": "Upload",
+      "kind": "set",
+      "page": "Uploader",
+      "nodeId": "2211:241116",
+      "key": "b79e4af8ac5c38e6d93f12d191b89b97bbae603c",
+      "variantCount": 51,
+      "defaultVariant": "State=Default, File queue=Empty, Label=Yes, Caption=No",
+      "properties": [
+        {
+          "property": "State",
+          "options": [
+            "Default",
+            "Hover",
+            "Disabled",
+            "Error",
+            "Complete"
+          ]
+        },
+        {
+          "property": "File queue",
+          "options": [
+            "Empty",
+            "Only 1",
+            "> 1"
+          ]
+        },
+        {
+          "property": "Label",
+          "options": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "property": "Caption",
+          "options": [
+            "No",
+            "Yes"
+          ]
+        }
+      ],
+      "category": "input",
+      "keywords": [
+        "upload",
+        "file upload",
+        "uploader",
+        "unggah",
+        "drag drop",
+        "berkas",
+        "dokumen"
+      ],
+      "status": "canonical",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component?node-id=2211-241116"
+    }
+  ],
+  "doNotUse": [
+    {
+      "name": ".Base",
+      "page": "✅ Accordion (Updated)",
+      "key": "e39c88e975f6f0a27c33babdd64fce6d35196004",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".base",
+      "page": "✅ Alert",
+      "key": "aa7b010f5f9013bb7f76713abd675d8beba09d3f",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": "anchor text-old",
+      "page": "✅ Anchor Text (Updated)",
+      "key": "7ddd3354e308a7f4fdf69b8aa037b830157a1a16",
+      "reason": "superseded copy"
+    },
+    {
+      "name": ".Base",
+      "page": "✅ Anchor Text (Updated)",
+      "key": "2f47b91ed22b30ea992e8e79d99c6add0988d1ab",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Badge",
+      "page": "✅ Avatar (Updated)",
+      "key": "0de056a5b5860df0e7b22201d0208e0def134a7e",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base",
+      "page": "✅ Avatar (Updated)",
+      "key": "dc6dd1ff03c5337a8d105aeb003c45d671bbb2cf",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": "Badge-old",
+      "page": "✅ Badge (Updated)",
+      "key": "633478ef7647e23a1ea85892b4406af9e6420b97",
+      "reason": "superseded copy"
+    },
+    {
+      "name": ".Base",
+      "page": "✅ Badge (Updated)",
+      "key": "11f1540348c323a5941265e0db503b57ad500aca",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base",
+      "page": "✅ Badge (Updated)",
+      "key": "52b4ef0a1adc30c13b9795381e404c4328941455",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base",
+      "page": "✅ Buttons (Updated)",
+      "key": "d914f827476a5afcd124e14b140ca172bc8683f4",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base",
+      "page": "✅ Buttons (Updated)",
+      "key": "c1c0702b9102f6f7974a3cd07bd4d9887746b080",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base",
+      "page": "✅ Buttons (Updated)",
+      "key": "cf4a84b5abf3464c3397b572effa8dfba9c9a4d4",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base",
+      "page": "✅ Buttons (Updated)",
+      "key": "397a9430a0240e780a44fb35e9ea3785a2a8e4dd",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base",
+      "page": "✅ Buttons (Updated)",
+      "key": "f49c5c8c48f2656890a1addd9dcec801d6cf79b3",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base",
+      "page": "✅ Buttons (Updated)",
+      "key": "452b83d5c542abf1012c845ebe0363e496fee5f5",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Heading",
+      "page": "✅Card (Updated)",
+      "key": "bf2cbd1b4c419c86096bab73c51f8bb67bf04253",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Body",
+      "page": "✅Card (Updated)",
+      "key": "41a19c4a5030bee6f4396acd5d78857d685aedb4",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Footer",
+      "page": "✅Card (Updated)",
+      "key": "efc102ebbf4d281d022331e03bcd0860e8c6a6fc",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base",
+      "page": "✅ Carousel",
+      "key": "e150400ea27193f525e49b4c18f3767f8cf71262",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base",
+      "page": "✅ Chart",
+      "key": "5ba6471ec0cf089929c97272c0818646d56315ea",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": "Checkbox-old",
+      "page": "✅ Checkbox (Updated)",
+      "key": "41992b935742924d4bffd75f204d2362ec8e3ed9",
+      "reason": "superseded copy"
+    },
+    {
+      "name": ".Base",
+      "page": "✅ Checkbox (Updated)",
+      "key": "58d4f7dc14aac18ec7b85cbf4a4d38b9497694a3",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base",
+      "page": "✅ Checkbox (Updated)",
+      "key": "f9289d62932befb897d64ed68b3eb0e01c0cba86",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base",
+      "page": "✅ Chips",
+      "key": "cddd306e3db4ae436c9aa4191983200679af1da8",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base",
+      "page": "✅ Date Picker",
+      "key": "3e0498762b085fa27e83e1720735c95c75de8010",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Caption",
+      "page": "✅ Date Picker",
+      "key": "7a429e272cd8f1f9c3228644d999920918a0d7cb",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Label",
+      "page": "✅ Date Picker",
+      "key": "8b67019ab71d0dd2159ad93bf84deed281ad32e3",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base List",
+      "page": "✅ Dropdown (Not Implemented?)",
+      "key": "1097f04d90fa7a89ff7752d89a90c29afef970b6",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Scroll bar",
+      "page": "✅ Dropdown (Not Implemented?)",
+      "key": "7dd6d875312e47f55970e7ba58f67cf46c71b391",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base List",
+      "page": "✅ Dropdown (Not Implemented?)",
+      "key": "019eb9adfca20405f886650635107b97766d87f4",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base / Value",
+      "page": "✅ Input PIN",
+      "key": "2c3a34fcbb3b4d7df0babccc01ae22f3ef1084ed",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base / Helper",
+      "page": "✅ Input PIN",
+      "key": "c9b2360c376392221926aa640756e41bf06e2cab",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base / Text Link",
+      "page": "✅ Input PIN",
+      "key": "bf15b525a0b14566c35f2f7c7bfd9ea7f075c4e4",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Style & State / Outlined",
+      "page": "✅ Input PIN",
+      "key": "d76d57b2a61db22d251dd8d7a27599636a44b237",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Style & State / Underlined",
+      "page": "✅ Input PIN",
+      "key": "96423df18ebc27ec6113035567f762677dc4f1bf",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Scroll bar",
+      "page": "✅Mega Menu (Testing)",
+      "key": "6a831a9ac3f9fcbfe23e2dace9a81ed7d37cce4c",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base List",
+      "page": "✅Mega Menu (Testing)",
+      "key": "bddc0579cdae65f2bf4b3efd800d6ee7632236cd",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base Body",
+      "page": "✅Mega Menu (Testing)",
+      "key": "3b5c2881fc639803a404f62cb084600ddf0f0119",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base",
+      "page": "✅ Modal (Updated)",
+      "key": "ccfe1a30cdf6862023668a016127785d807e300e",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Scroll bar",
+      "page": "✅ Modal (Updated)",
+      "key": "36f3f986ffd31b649d9d463029e8271c784d3fff",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base",
+      "page": "✅ Modal (Updated)",
+      "key": "3f2972b3cb8c855dbd4db14dbdfe44376c6c276d",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": "desktop navigation-old",
+      "page": "✅Navigation Bar (Updated)",
+      "key": "aba23647e5e9f0620307e60a4aae62b5fa008515",
+      "reason": "superseded copy"
+    },
+    {
+      "name": ".Navlink",
+      "page": "✅Navigation Bar (Updated)",
+      "key": "cd3d244e193bc37a54659a99ff2f94382650de80",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Left Content",
+      "page": "✅Navigation Bar (Updated)",
+      "key": "37246fd572b31410e9f4c5edf792e25e7b6074d8",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Midle Content ",
+      "page": "✅Navigation Bar (Updated)",
+      "key": "4db57b5ce43e3c99ea368458b78a400d04b20a93",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Right Content ",
+      "page": "✅Navigation Bar (Updated)",
+      "key": "e9022a445e1b8b1a24aa2e1c22971d81b93ba25e",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Right Content ",
+      "page": "✅Navigation Bar (Updated)",
+      "key": "f0b3dd5213d63b30f04deb68f9e7eaada75543b4",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Right Content buyer",
+      "page": "✅Navigation Bar (Updated)",
+      "key": "7dd735a589e56960acbae905f9d2b0e5fcb15e08",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Right Content SPSE",
+      "page": "✅Navigation Bar (Updated)",
+      "key": "f33f595e6228c505a60c9bdc1252005c69858f01",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": "pagination-old",
+      "page": "✅ Pagination",
+      "key": "54829a41c79aa90663db4cb972e0a2440003ee2d",
+      "reason": "superseded copy"
+    },
+    {
+      "name": ".Base",
+      "page": "✅ Pagination",
+      "key": "c357eabbf6326338dcedbdb775db66fcaaf9833d",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base",
+      "page": "✅ Pagination",
+      "key": "00d0392c2e28c356648f59735d166905e2e85637",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": "Progress bar-old",
+      "page": "✅ Progress Bar (Update)",
+      "key": "e9eedb6fd89f196b80421303346eeade3cf19ffe",
+      "reason": "superseded copy"
+    },
+    {
+      "name": ".Base",
+      "page": "✅ Radio Button (Updated)",
+      "key": "b2664884bce17f482eefbe693ca3110f707169ba",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base-Vertical",
+      "page": "✅ Radio Button (Updated)",
+      "key": "46745f1f072dcdb95a2e258ce1f5468d97e9b44c",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base-Horizontal-Outline",
+      "page": "✅ Radio Button (Updated)",
+      "key": "bf92c2b8d987062800fc42175d2de8a5685b913b",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base-Horizontal",
+      "page": "✅ Radio Button (Updated)",
+      "key": "a6b303041e636f6d837ab8ea0f9157d9cd5b573e",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base List",
+      "page": "✅ Select Field (Updated)",
+      "key": "d7fcc3ba73c5940c11ffa81cc9cadda020858aae",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Scroll bar",
+      "page": "✅ Select Field (Updated)",
+      "key": "1045c3d9b729541c1d76fe1c478d6eb9fc075502",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Menu",
+      "page": "✅ Select Field (Updated)",
+      "key": "77761120052d4cd36f51cc9c497403925c2d3125",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": ".Base List 2",
+      "page": "✅ Select Field (Updated)",
+      "key": "2b9fd81746e7117a44b1f37074d88d909531e9ec",
+      "reason": "internal anatomy set"
+    },
+    {
+      "name": "table/clumn header-old",
+      "page": "✅ Table (Update)",
+      "key": "5ee3fefdce2d08eacc6c76dabc7e72f0908944e7",
+      "reason": "superseded copy"
+    },
+    {
+      "name": "Tooltip icon old",
+      "page": "✅ Tool Tip (Updated)",
+      "key": "613ffc427f2716f770ea095b21d6288a332f3cde",
+      "reason": "superseded copy"
+    },
+    {
+      "name": "Right Content",
+      "page": "Title Page *new",
+      "key": "38e609be6d7bf9afbc48a4151e65462f6cbeed8b",
+      "reason": "excluded by source"
+    }
+  ],
+  "gaps": [
+    "✅ Chart has only an internal .Base set. There is no usable chart component, so charts cannot be built from this library without a new component.",
+    "✅ List *new and ✅ Chat contain no component sets in the library export; List exists only as a loose component inside Sticky Button *new.",
+    "✅ Dropdown is labelled 'Not Implemented?' and ✅ Stepper 'Not Implemented' in the source file. Treat both as unverified.",
+    "✅Mega Menu is labelled 'Testing'."
+  ],
+  "notes": [
+    "Radius step names do not match their pixel values in the source file (Radius - 3 is 4px). Keep the documented name and the pixel value together.",
+    "Spacing is a strict 4px increment system above step 0.",
+    "Base/* styles are the semantic layer components actually use for surfaces, borders, dividers and text."
+  ]
+}

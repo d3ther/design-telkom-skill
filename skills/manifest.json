@@ -1,0 +1,323 @@
+{
+  "schemaVersion": 1,
+  "repository": "https://github.com/jakubkrehel/skills",
+  "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+  "commitDate": "2026-11-19T04:11:30Z",
+  "license": "MIT",
+  "skills": [
+    {
+      "name": "better-interface",
+      "description": "Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color, UI polish and motion, and returns one ranked report.",
+      "bytes": 11102,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 8778
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 103
+        },
+        {
+          "path": "review-format.md",
+          "bytes": 2221
+        }
+      ]
+    },
+    {
+      "name": "better-accessibility",
+      "description": "Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2.",
+      "bytes": 36027,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 10478
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 121
+        },
+        {
+          "path": "focus-and-keyboard.md",
+          "bytes": 6356
+        },
+        {
+          "path": "forms.md",
+          "bytes": 3628
+        },
+        {
+          "path": "hit-areas.md",
+          "bytes": 3385
+        },
+        {
+          "path": "motion-and-zoom.md",
+          "bytes": 2055
+        },
+        {
+          "path": "reporting.md",
+          "bytes": 1174
+        },
+        {
+          "path": "screen-readers.md",
+          "bytes": 4450
+        },
+        {
+          "path": "semantics-and-aria.md",
+          "bytes": 4380
+        }
+      ]
+    },
+    {
+      "name": "better-layout",
+      "description": "Sets grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when it is resized, translated or mirrored.",
+      "bytes": 18541,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 7670
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 117
+        },
+        {
+          "path": "grouping-and-alignment.md",
+          "bytes": 3936
+        },
+        {
+          "path": "reporting.md",
+          "bytes": 1051
+        },
+        {
+          "path": "spacing-and-adaptivity.md",
+          "bytes": 5767
+        }
+      ]
+    },
+    {
+      "name": "better-writing",
+      "description": "Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the product's voice and tells people what to do next.",
+      "bytes": 12709,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 8723
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 108
+        },
+        {
+          "path": "patterns.md",
+          "bytes": 2857
+        },
+        {
+          "path": "reporting.md",
+          "bytes": 1021
+        }
+      ]
+    },
+    {
+      "name": "better-typography",
+      "description": "Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation.",
+      "bytes": 24874,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 11508
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 111
+        },
+        {
+          "path": "choosing-fonts.md",
+          "bytes": 1105
+        },
+        {
+          "path": "css-cheat-sheet.md",
+          "bytes": 1391
+        },
+        {
+          "path": "details-and-accessibility.md",
+          "bytes": 3339
+        },
+        {
+          "path": "reporting.md",
+          "bytes": 1086
+        },
+        {
+          "path": "spacing-and-sizing.md",
+          "bytes": 2161
+        },
+        {
+          "path": "variable-fonts-and-opentype.md",
+          "bytes": 2497
+        },
+        {
+          "path": "wrapping-and-punctuation.md",
+          "bytes": 1676
+        }
+      ]
+    },
+    {
+      "name": "better-colors",
+      "description": "Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast.",
+      "bytes": 37855,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 6808
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 110
+        },
+        {
+          "path": "color-formats.md",
+          "bytes": 4276
+        },
+        {
+          "path": "color-usage.md",
+          "bytes": 5192
+        },
+        {
+          "path": "contrast.md",
+          "bytes": 3879
+        },
+        {
+          "path": "palette-generation.md",
+          "bytes": 6113
+        },
+        {
+          "path": "palette-structure.md",
+          "bytes": 5037
+        },
+        {
+          "path": "reporting.md",
+          "bytes": 1114
+        },
+        {
+          "path": "token-naming.md",
+          "bytes": 5326
+        }
+      ]
+    },
+    {
+      "name": "better-ui",
+      "description": "Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states.",
+      "bytes": 13821,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 5250
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 113
+        },
+        {
+          "path": "icons.md",
+          "bytes": 3940
+        },
+        {
+          "path": "reporting.md",
+          "bytes": 921
+        },
+        {
+          "path": "surfaces.md",
+          "bytes": 3597
+        }
+      ]
+    },
+    {
+      "name": "better-motion",
+      "description": "Decides what should animate and builds it, with exact values for duration, easing, scale and distance and recipes for enters, exits, icon swaps, shared layout animation and drag.",
+      "bytes": 44105,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 14621
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 151
+        },
+        {
+          "path": "drag.md",
+          "bytes": 3817
+        },
+        {
+          "path": "enter-exit.md",
+          "bytes": 4921
+        },
+        {
+          "path": "icon-transitions.md",
+          "bytes": 3120
+        },
+        {
+          "path": "layout-animation.md",
+          "bytes": 5295
+        },
+        {
+          "path": "performance.md",
+          "bytes": 3231
+        },
+        {
+          "path": "reporting.md",
+          "bytes": 1322
+        },
+        {
+          "path": "slow-motion.md",
+          "bytes": 2181
+        },
+        {
+          "path": "transitions.md",
+          "bytes": 5446
+        }
+      ]
+    },
+    {
+      "name": "build-design",
+      "description": "Builds UI from a Figma file or a design image so it matches the design, using the project's existing tokens and components.",
+      "bytes": 8754,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 6104
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 107
+        },
+        {
+          "path": "figma.md",
+          "bytes": 2543
+        }
+      ]
+    },
+    {
+      "name": "interface-review",
+      "description": "Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, color, UI and motion.",
+      "bytes": 21771,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 10312
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 157
+        },
+        {
+          "path": "removed-signals.md",
+          "bytes": 3291
+        },
+        {
+          "path": "scope-resolution.md",
+          "bytes": 8011
+        }
+      ]
+    }
+  ]
+}

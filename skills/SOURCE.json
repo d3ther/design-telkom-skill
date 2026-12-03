@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "repository": "https://github.com/jakubkrehel/skills",
+  "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+  "commitDate": "2026-11-19T04:11:30Z",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 Jakub Krehel",
+  "syncedBy": "sync-skills.mjs"
+}

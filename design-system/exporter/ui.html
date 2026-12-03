@@ -1,0 +1,112 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      :root { color-scheme: light dark; }
+      body {
+        margin: 0;
+        padding: 16px;
+        font: 12px/1.5 Inter, "Segoe UI", system-ui, sans-serif;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        height: 100vh;
+        box-sizing: border-box;
+      }
+      h1 { font-size: 13px; margin: 0; }
+      p { margin: 0; opacity: 0.75; }
+      textarea {
+        flex: 1;
+        width: 100%;
+        box-sizing: border-box;
+        font: 11px/1.45 ui-monospace, Consolas, monospace;
+        padding: 8px;
+        resize: none;
+      }
+      .row { display: flex; gap: 8px; }
+      button {
+        flex: 1;
+        padding: 8px 12px;
+        border-radius: 6px;
+        border: 1px solid rgba(128, 128, 128, 0.4);
+        background: transparent;
+        font: inherit;
+        cursor: pointer;
+      }
+      button.primary { background: #2b50c8; border-color: #2b50c8; color: white; }
+      button:disabled { opacity: 0.5; cursor: default; }
+      .status { min-height: 18px; }
+      .error { color: #d92d20; }
+    </style>
+  </head>
+  <body>
+    <h1>INAPROC design system exporter</h1>
+    <p id="hint">Reading the file…</p>
+    <textarea id="output" readonly spellcheck="false"></textarea>
+    <div class="status" id="status"></div>
+    <div class="row">
+      <button id="copy" disabled>Copy JSON</button>
+      <button id="save" class="primary" disabled>Download JSON</button>
+    </div>
+
+    <script>
+      const output = document.getElementById("output");
+      const status = document.getElementById("status");
+      const hint = document.getElementById("hint");
+      const copy = document.getElementById("copy");
+      const save = document.getElementById("save");
+      let filename = "export.json";
+
+      function setBusy(ready) {
+        copy.disabled = !ready;
+        save.disabled = !ready;
+      }
+
+      window.onmessage = (event) => {
+        const message = event.data.pluginMessage;
+        if (!message) return;
+
+        if (message.type === "error") {
+          status.textContent = message.message;
+          status.className = "status error";
+          setBusy(false);
+          return;
+        }
+
+        if (message.type !== "payload") return;
+        const payload = message.payload;
+        filename = payload.paint ? "foundation.json" : "components.json";
+        const text = JSON.stringify(payload, null, 2);
+        output.value = text;
+        hint.textContent = payload.paint
+          ? `Foundation: ${payload.paint.length} paint, ${payload.text.length} text, ${payload.effect.length} effect, ${payload.grid.length} grid styles. Save as design-system/raw/${filename}.`
+          : `Component: ${payload.pages.length} pages. Save as design-system/raw/${filename}.`;
+        status.textContent = `${Math.round(text.length / 1024)} KB ready.`;
+        status.className = "status";
+        setBusy(true);
+      };
+
+      copy.onclick = async () => {
+        try {
+          await navigator.clipboard.writeText(output.value);
+          status.textContent = "Copied to clipboard.";
+        } catch {
+          output.select();
+          document.execCommand("copy");
+          status.textContent = "Copied to clipboard.";
+        }
+      };
+
+      save.onclick = () => {
+        const blob = new Blob([output.value], { type: "application/json" });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement("a");
+        link.href = url;
+        link.download = filename;
+        link.click();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      };
+    </script>
+  </body>
+</html>

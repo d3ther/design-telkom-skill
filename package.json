@@ -1,0 +1,14 @@
+{
+  "name": "lkpp-design-harness",
+  "version": "0.1.0",
+  "private": true,
+  "description": "INAPROC design system and companion UI/UX skills for agent-driven interface work.",
+  "scripts": {
+    "ds:build": "node design-system/build-manifest.mjs && node design-system/render-adapters.mjs",
+    "ds:check": "node design-system/build-manifest.mjs --check && node design-system/render-adapters.mjs --check",
+    "skills:sync": "node sync-skills.mjs",
+    "skills:check": "node sync-skills.mjs --check",
+    "check": "npm run ds:check && npm run skills:check",
+    "install:adapters": "node design-system/install.mjs"
+  }
+}

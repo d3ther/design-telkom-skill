@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-02",
+  "libraries": {
+    "components": {
+      "name": "INAPROC - Master - Component",
+      "fileKey": "6n8NW5YqAgaE4rKDQrq4Kx",
+      "libraryKey": "lk-a4867f7738e7e893a882abcc9dd3df1635200f7d10dbefe7a3df0fb9533c831b941bce37081d1b15a5a510ed4087aa3145c7bb2f42cc780ca43079488e095e2f",
+      "url": "https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx/INAPROC---Master---Component"
+    },
+    "foundation": {
+      "name": "INAPROC - Master - Foundation",
+      "fileKey": "kkQ5CjAPFeE3u2SSEc6m4g",
+      "libraryKey": "lk-e8f0325993c8f000be89486c0982c28219eaae8f95455e9b9c3f53e784e3a7ae1ac5b56698443914ebb6e27e77ae20a3de9518159faa5bd82b40483bb8c6c856",
+      "url": "https://www.figma.com/design/kkQ5CjAPFeE3u2SSEc6m4g/INAPROC---Master---Foundation"
+    }
+  },
+  "counts": {
+    "colors": 95,
+    "textStyles": 68,
+    "elevations": 6,
+    "grids": 20,
+    "components": 110,
+    "excluded": 64
+  }
+}
