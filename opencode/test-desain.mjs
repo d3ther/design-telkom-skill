@@ -19,6 +19,7 @@ test("OpenCode installer and master updates", async (t) => {
   const projectA = join(temp, "Project A");
   const projectB = join(temp, "Project B");
   const commandFile = join(config, "commands", "desain.md");
+  const copywritingFile = join(config, "commands", "copywriting.md");
   const gitEnv = { ...process.env, GIT_CONFIG_NOSYSTEM: "1", GIT_CONFIG_GLOBAL: join(temp, "no-global-config") };
   const run = (cmd, args, cwd = temp, env = gitEnv) =>
     spawnSync(cmd, args, { cwd, env, encoding: "utf8", timeout: 35000, windowsHide: true });
@@ -34,6 +35,7 @@ test("OpenCode installer and master updates", async (t) => {
   }
   async function publish(version) {
     await file(publisher, "prompts/ui-build-from-prd.md", `Playbook ${version}`);
+    await file(publisher, "skills/copywriting.md", `Copywriting ${version}`);
     await file(publisher, "design-system/generated/manifest.json", JSON.stringify({ version }));
     git(publisher, "add", ".");
     git(publisher, "commit", "-m", version);
@@ -63,7 +65,7 @@ test("OpenCode installer and master updates", async (t) => {
   git(publisher, "config", "user.email", "test@example.invalid");
   git(publisher, "config", "user.name", "Design Harness Tests");
   git(publisher, "remote", "add", "origin", originUrl);
-  for (const name of ["install-desain.mjs", "update-desain.mjs", "desain.md"]) {
+  for (const name of ["install-desain.mjs", "update-desain.mjs", "desain.md", "copywriting.md"]) {
     await mkdir(join(publisher, "opencode"), { recursive: true });
     await copyFile(new URL(`./${name}`, import.meta.url), join(publisher, "opencode", name));
   }
@@ -78,18 +80,32 @@ test("OpenCode installer and master updates", async (t) => {
 
   await t.test("global install is repeatable and preserves configuration and existing commands", async () => {
     success(install());
+    const firstCopywriting = await readFile(copywritingFile, "utf8");
+    await rm(copywritingFile); // Simulate a configuration with only /desain installed.
     const contents = await readFile(commandFile, "utf8");
     bootstrap = contents.match(/^node -e "([^"]+)"$/m)?.[1];
     assert.ok(bootstrap);
     assert.ok(!contents.includes("$ARGUMENTS"));
     assert.ok(!contents.includes("!`"));
     success(install());
+    const copywriting = await readFile(copywritingFile, "utf8");
+    assert.equal(copywriting, firstCopywriting);
+    assert.equal(copywriting.match(/^node -e "([^"]+)"$/m)?.[1], bootstrap);
+    assert.match(copywriting, /skills\/copywriting\.md/);
+    assert.doesNotMatch(copywriting, /\$ARGUMENTS|!`/);
+    success(install());
     assert.equal(await readFile(commandFile, "utf8"), contents);
+    assert.equal(await readFile(copywritingFile, "utf8"), copywriting);
     assert.equal(await readFile(join(config, "opencode.json"), "utf8"), '{"model":"midas/example"}');
     const conflict = join(temp, "existing-config");
     await file(conflict, "commands/desain.md", "My old command");
     assert.equal(install(conflict).status, 1);
     assert.equal(await readFile(join(conflict, "commands/desain.md"), "utf8"), "My old command");
+    const legacyConflict = join(temp, "legacy-config");
+    await file(legacyConflict, "command/copywriting.md", "My copywriting command");
+    assert.equal(install(legacyConflict).status, 1);
+    assert.equal(await readFile(join(legacyConflict, "command/copywriting.md"), "utf8"), "My copywriting command");
+    await assert.rejects(readFile(join(legacyConflict, "commands/desain.md")), { code: "ENOENT" });
   });
 
   let originalSource;
@@ -106,6 +122,8 @@ test("OpenCode installer and master updates", async (t) => {
     assert.equal(await readFile(join(v2.HARNESS_SOURCE, "prompts/ui-build-from-prd.md"), "utf8"), "Playbook v2");
     assert.equal(JSON.parse(await readFile(join(v2.HARNESS_SOURCE, "design-system/generated/manifest.json"), "utf8")).version, "v2");
     assert.equal(await readFile(join(originalSource, "prompts/ui-build-from-prd.md"), "utf8"), "Playbook v1");
+    assert.equal(await readFile(join(originalSource, "skills/copywriting.md"), "utf8"), "Copywriting v1");
+    assert.equal(await readFile(join(v2.HARNESS_SOURCE, "skills/copywriting.md"), "utf8"), "Copywriting v2");
     assert.equal(await readFile(join(projectA, "untouched.txt"), "utf8"), "Project A");
     assert.equal(await readFile(join(projectB, "untouched.txt"), "utf8"), "Project B");
   });

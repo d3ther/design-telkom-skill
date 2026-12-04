@@ -24,6 +24,9 @@ cd design-telkom-skill
 node opencode/install-desain.mjs
 ```
 
+Installer ini memasang `/desain` dan `/copywriting`. Jika `/desain` sudah terpasang,
+jalankan installer lagi dari clone yang sudah memuat `/copywriting`.
+
 Buka **folder proyekmu** di OpenCode. Jalankan `/desain` **tanpa argumen**. Setelah
 agent melaporkan versi harness dan meminta brief, kirim pesan chat biasa:
 
@@ -50,9 +53,23 @@ lokasi khusus, cek `opencode debug paths config`, lalu gunakan
 `node opencode/install-desain.mjs --config-dir "<path absolut>"`. Jika proyek sudah
 punya `/desain` sendiri, command proyek bisa mengalahkan command global.
 
+### Menulis atau review microcopy dengan `/copywriting`
+
+Jalankan `/copywriting` **tanpa argumen**. Setelah agent meminta brief, kirim konteks
+dan kebutuhan sebagai pesan biasa, misalnya:
+
+```text
+Layar: Unggah Dokumen Penawaran. Situasi: PDF melebihi batas 10 MB.
+Buat pesan error yang meminta pengguna memperkecil PDF lalu mengunggahnya lagi.
+```
+
+Tambahkan `Mode review` untuk audit copy yang sudah ada. Hasil default diberikan di chat.
+Command memakai `skills/copywriting.md` dari commit harness yang sama dengan aturan
+INAPROC. Figma tidak diperlukan untuk brief berbasis teks.
+
 ZIP masih bisa dipakai untuk [instalasi manual](design-system/INSTALL.md); ZIP tidak
-mendukung pembaruan Git. Untuk alur `/desain`, tidak perlu menyalin `prompts/` atau skill
-ke setiap proyek.
+mendukung pembaruan Git. Untuk command OpenCode, tidak perlu menyalin `prompts/` atau
+skill ke setiap proyek.
 
 ## Struktur
 
@@ -77,7 +94,7 @@ skills\                     10 skill UI/UX (vendored, MIT)
   copywriting.md            semua skill copywriting dalam satu file
 prompts\
   ui-build-from-prd.md      playbook PRD/AC -> layar Figma di playground
-opencode\                   installer global, template /desain, dan updater
+opencode\                   installer global, template /desain dan /copywriting, serta updater
 sync-skills.mjs             unduh ulang skill dari commit yang di-pin
 ```
 
