@@ -27,7 +27,8 @@ lines.push("}", "");
 const output = lines.join("\n");
 const destination = new URL("./assets/tokens.css", import.meta.url);
 if (process.argv.includes("--check")) {
-  if (await readFile(destination, "utf8") !== output) throw new Error("CSS tokens are stale. Run npm run docs:tokens.");
+  const existing = await readFile(destination, "utf8");
+  if (existing.replaceAll("\r\n", "\n") !== output) throw new Error("CSS tokens are stale. Run npm run docs:tokens.");
   console.log("Documentation tokens match the Foundation manifest.");
 } else {
   await writeFile(destination, output);
