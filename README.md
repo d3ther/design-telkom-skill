@@ -5,6 +5,55 @@ pemakaian, plus 10 skill UI/UX yang dipakai app saat membuat atau mereview inter
 
 Tidak ada dependency npm; cukup Node 20+.
 
+## Panduan interaktif (HTML)
+
+Buka `docs/index.html` langsung di browser, atau jalankan `npm run docs:dev` dan buka
+`http://127.0.0.1:4173`. Panduan mencakup instalasi per tool, Figma MCP, pembuat prompt,
+aturan desain, daftar skill, dan FAQ. Detail ada di `docs/README.md`.
+
+Prototype ini tidak mengeksekusi perintah atau menghubungkan akun secara otomatis.
+
+## OpenCode: pasang `/desain` sekali
+
+Butuh Git, Node.js 20+, dan [OpenCode V2](https://opencode.ai/docs/). Clone harness di
+folder khusus, terpisah dari proyek tempat kamu bekerja:
+
+```sh
+git clone --branch master https://github.com/d3ther/design-telkom-skill.git
+cd design-telkom-skill
+node opencode/install-desain.mjs
+```
+
+Buka **folder proyekmu** di OpenCode. Jalankan `/desain` **tanpa argumen**. Setelah
+agent melaporkan versi harness dan meminta brief, kirim pesan chat biasa:
+
+```text
+Playground: <tautan frame kerja Figma>. PRD/AC: <tautan atau isi kebutuhan>.
+```
+
+Kirim brief terpisah agar OpenCode tidak memproses isinya sebagai sintaks shell pada
+slash command. Tambahkan `Mode review. Jangan edit apa pun.` untuk review. Hubungkan Figma MCP dan login
+ke Figma terlebih dahulu untuk pekerjaan Figma. Setujui permintaan izin terminal jika
+OpenCode menanyakannya. `/desain` tidak perlu dipasang ulang per proyek.
+
+Command mengecek `master` setiap kali dipanggil dan memperbarui **clone harness** secara
+fast-forward (`fetch` lalu `merge --ff-only`). Setiap tugas memakai aturan, skill, dan
+token dari satu commit yang ditampilkan oleh agent. Apabila jaringan gagal, command
+melaporkan bahwa versi lokal dipakai. Jika clone punya perubahan lokal, bukan di `master`,
+atau riwayatnya tidak bisa di-fast-forward, command berhenti. Simpan pekerjaan di folder
+proyek agar clone sumber tetap bersih.
+
+Installer hanya menambah command Markdown dan updater lokal di konfigurasi user
+OpenCode (default `~/.config/opencode/`, atau `$XDG_CONFIG_HOME/opencode/`). Ia tidak
+menimpa command Markdown yang berbeda atau mengubah konfigurasi Midas. Jika memakai
+lokasi khusus, cek `opencode debug paths config`, lalu gunakan
+`node opencode/install-desain.mjs --config-dir "<path absolut>"`. Jika proyek sudah
+punya `/desain` sendiri, command proyek bisa mengalahkan command global.
+
+ZIP masih bisa dipakai untuk [instalasi manual](design-system/INSTALL.md); ZIP tidak
+mendukung pembaruan Git. Untuk alur `/desain`, tidak perlu menyalin `prompts/` atau skill
+ke setiap proyek.
+
 ## Struktur
 
 ```
@@ -28,6 +77,7 @@ skills\                     10 skill UI/UX (vendored, MIT)
   copywriting.md            semua skill copywriting dalam satu file
 prompts\
   ui-build-from-prd.md      playbook PRD/AC -> layar Figma di playground
+opencode\                   installer global, template /desain, dan updater
 sync-skills.mjs             unduh ulang skill dari commit yang di-pin
 ```
 
@@ -38,7 +88,7 @@ Dari folder ini:
 ```powershell
 npm run ds:build      # raw -> generated -> adapters
 npm run skills:sync   # unduh skill + buat bundle
-npm run check         # pastikan design system dan skills masih sinkron
+npm run check         # cek design system, skill, dan alur update /desain
 ```
 
 Pasang ke repo kerja tim:
@@ -106,4 +156,3 @@ Sambungkan Figma MCP (`https://mcp.figma.com/mcp`) dan scope setiap pencarian de
   masih mengimpor `design-system/` lewat `lib/skills.ts`. Setelah pemindahan ini, import
   tersebut putus dan perlu diarahkan ulang kalau app mau dipakai lagi.
 - `variants.json` (key per varian komponen) belum ada; key instance harus dibaca dari Figma.
-- Repo ini belum di-`git init`.

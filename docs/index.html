@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color">
+  <meta name="description" content="Panduan interaktif Design Harness INAPROC: instalasi skill, Figma MCP, prompt PRD, dan aturan design system.">
+  <title>Panduan cepat · Design Harness</title>
+  <link rel="preload" href="assets/open-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/tokens.css">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="guide-core.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati navigasi</a>
+  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7v14M3 3h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5v16h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 3h6v6m0-6L10 14m8-2v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h7"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 6-10 6L2 8zm10 10-10 6-10-6m20 6-10 6L2 18"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="m6 8 4 4-4 4m7 0h5"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4m-5 6-2 2a3.5 3.5 0 0 1-5-5l4-4a3.5 3.5 0 0 1 5 0m2 1 2-2a3.5 3.5 0 0 1 5 5l-4 4a3.5 3.5 0 0 1-5 0"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="m16 3 5 5-12 12-7 2 2-7zM13 6l5 5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 2 9 4v6c0 5-9 10-9 10S3 17 3 12V6z"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v1"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 0 1 6 0c0 2-3 2-3 4m0 3v1"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <a class="brand" href="#overview" aria-label="Design Harness, panduan cepat">
+      <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span>
+      <span>Design Harness <span class="brand-subtitle">INAPROC design system</span></span>
+    </a>
+    <div class="header-actions">
+      <span class="header-note">Panduan penggunaan</span>
+      <a class="button button-outline button-small" href="https://github.com/d3ther/design-telkom-skill" target="_blank" rel="noopener noreferrer" aria-label="Buka repo GitHub (tab baru)">
+        <span>Repo GitHub</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span class="sr-only"> (tab baru)</span>
+      </a>
+      <button class="button button-quiet menu-button" id="menu-toggle" aria-expanded="false" aria-controls="sidebar" aria-label="Buka menu panduan"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <nav aria-label="Navigasi panduan">
+        <p class="nav-label">Mulai di sini</p>
+        <a class="nav-link" href="#overview" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Panduan cepat</a>
+        <a class="nav-link" href="#setup"><svg class="icon" aria-hidden="true"><use href="#i-terminal"/></svg>Instalasi workspace</a>
+        <a class="nav-link" href="#figma"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg>Hubungkan Figma</a>
+        <a class="nav-link" href="#prompt"><svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg>Buat prompt</a>
+        <p class="nav-label nav-label-next">Referensi</p>
+        <a class="nav-link" href="#rules"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Aturan desain</a>
+        <a class="nav-link" href="#skills"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>Daftar skill<span class="nav-count">10</span></a>
+        <a class="nav-link" href="#faq"><svg class="icon" aria-hidden="true"><use href="#i-help"/></svg>Pertanyaan umum</a>
+      </nav>
+      <div class="sidebar-footer">
+        <span class="sidebar-chip">Playbook tersedia</span>
+        <p>Satu sumber aturan.<br>Untuk setiap tool di tim.</p>
+        <a href="https://github.com/d3ther/design-telkom-skill/blob/master/README.md" target="_blank" rel="noopener noreferrer">Baca README <span aria-hidden="true">↗</span><span class="sr-only"> (tab baru)</span></a>
+      </div>
+    </aside>
+
+    <main id="main" tabindex="-1">
+      <div class="breadcrumb"><span>Dokumentasi</span><span aria-hidden="true">/</span><span id="breadcrumb-current">Panduan cepat</span></div>
+
+      <section data-view="overview" aria-labelledby="title-overview">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span>Workflow desain berbantuan AI</p>
+            <h1 id="title-overview">Dari brief ke Figma,<br>dengan aturan yang sama.</h1>
+            <p class="lead">Bekali agent Anda dengan komponen INAPROC, token Foundation, dan cara kerja tim. Bukan mulai dari nol, bukan menebak-nebak.</p>
+            <div class="action-row">
+              <a class="button button-primary" href="#setup">Mulai setup<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a class="text-link" href="#prompt">Lihat template prompt<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></a>
+            </div>
+            <p class="hero-footnote">Untuk desainer & design engineer · Git + Node.js 20+</p>
+          </div>
+          <div class="repo-map" aria-label="Tiga bagian utama repo">
+            <div class="repo-map-heading"><svg class="icon" aria-hidden="true"><use href="#i-folder"/></svg><span>design-telkom-skill</span><span class="branch-tag">master</span></div>
+            <div class="repo-map-row"><span class="map-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span><div><code>design-system/</code><p>Token, komponen, dan aturan</p></div></div>
+            <div class="repo-map-row"><span class="map-icon"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span><div><code>skills/</code><p>Metode membangun & mereview</p></div></div>
+            <div class="repo-map-row"><span class="map-icon"><svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg></span><div><code>prompts/</code><p>Playbook dari PRD ke layar</p></div></div>
+            <div class="repo-map-caption"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Skill memandu metode. Design system menentukan nilai.</div>
+          </div>
+        </div>
+
+        <div class="overview-grid">
+          <div>
+            <div class="section-heading"><h2>Mulai dalam 4 langkah</h2><span class="subtle">Setup sekali, pakai berulang</span></div>
+            <ol class="journey-list">
+              <li><a href="#setup"><span class="step-number">01</span><span class="journey-copy"><strong>Pasang di workspace Anda</strong><span>Pilih tool, lalu pasang aturan dan skill.</span></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+              <li><a href="#figma"><span class="step-number">02</span><span class="journey-copy"><strong>Hubungkan akun Figma</strong><span>Sambungkan MCP dan aktifkan kedua library.</span></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+              <li><a href="#prompt"><span class="step-number">03</span><span class="journey-copy"><strong>Berikan brief yang jelas</strong><span>Siapkan playground, PRD/AC, dan referensi.</span></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+              <li><a href="#rules"><span class="step-number">04</span><span class="journey-copy"><strong>Periksa hasil, bukan hanya tampilannya</strong><span>Cek AC, binding token, dan auto layout.</span></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+            </ol>
+          </div>
+          <aside class="checklist-panel" aria-labelledby="checklist-title">
+            <div class="section-heading"><h2 id="checklist-title">Kesiapan workspace</h2><svg class="icon muted" aria-hidden="true"><use href="#i-shield"/></svg></div>
+            <p class="checklist-count"><strong id="progress-count">0 dari 4</strong><span>siap digunakan</span></p>
+            <progress id="setup-progress" value="0" max="4" aria-label="Kesiapan workspace">0 dari 4</progress>
+            <div class="checklist">
+              <label><input type="checkbox" data-check="workspace"><span>Aturan & skill sudah terpasang</span></label>
+              <label><input type="checkbox" data-check="mcp"><span>Figma MCP sudah terhubung</span></label>
+              <label><input type="checkbox" data-check="libraries"><span>Kedua library bisa diakses</span></label>
+              <label><input type="checkbox" data-check="brief"><span>Playground & PRD/AC siap</span></label>
+            </div>
+            <p class="caption">Checklist manual, bukan pemeriksaan otomatis. Progres disimpan di browser ini.</p>
+            <button class="text-button" id="reset-progress">Atur ulang checklist</button>
+          </aside>
+        </div>
+        <div class="principle-banner"><span class="principle-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><div><h2>Bukan sekadar warna yang sama.</h2><p>Di Figma, gunakan style yang benar-benar terhubung: <code>Secondary/500</code> untuk warna dan <code>Caption/Large/Semibold</code> untuk teks. Nilai HEX atau ukuran yang sama belum cukup.</p></div><a class="text-link" href="#rules">Baca aturan<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+      </section>
+
+      <section data-view="setup" aria-labelledby="title-setup" hidden>
+        <div class="page-intro"><p class="eyebrow">01 · Instalasi workspace</p><h1 id="title-setup">Pasang sekali. Pakai di tool Anda.</h1><p class="lead">Clone repo ini, lalu pasang adapter, data design system, dan skill pendamping. Semua perintah dijalankan sendiri di terminal Anda.</p></div>
+        <div class="notice opencode-setup"><svg class="icon" aria-hidden="true"><use href="#i-terminal"/></svg><p><strong>Pakai OpenCode?</strong> Clone sekali, lalu jalankan <code>node opencode/install-desain.mjs</code> dari folder harness. Setelah itu jalankan <code>/desain</code> tanpa argumen dari chat proyek mana pun, lalu kirim brief PRD/AC sebagai pesan berikutnya. <a href="https://github.com/d3ther/design-telkom-skill#opencode-pasang-desain-sekali">Baca panduan /desain di repo</a>.</p></div>
+        <div class="content-grid">
+          <div class="stack">
+            <div class="panel">
+              <div class="panel-heading"><h2>Sesuaikan instalasi</h2><span class="subtle">Tanpa dependency npm</span></div>
+              <div class="form-grid">
+                <label class="field">Tool yang digunakan<select id="tool-select" data-tool-select><option value="claude">Claude Code</option><option value="codex">Codex CLI</option><option value="cursor">Cursor</option><option value="copilot">GitHub Copilot</option><option value="gemini">Gemini CLI</option><option value="windsurf">Windsurf</option><option value="cline">Cline</option><option value="other">Tool lainnya</option></select></label>
+                <label class="field">Terminal<select id="shell-select"><option value="powershell">Windows · PowerShell</option><option value="posix">macOS / Linux · shell</option></select></label>
+              </div>
+              <fieldset class="choice-group"><legend>Di mana Anda akan bekerja?</legend><label class="choice"><input type="radio" name="target" value="harness" checked><span><strong>Di folder harness ini</strong><small>Langsung buka hasil clone sebagai workspace agent.</small></span></label><label class="choice"><input type="radio" name="target" value="team"><span><strong>Di repo proyek yang sudah ada</strong><small>Pasang ke folder <code>repo-tujuan</code> di sebelah folder harness.</small></span></label></fieldset>
+            </div>
+            <div class="code-panel"><div class="code-toolbar"><span><svg class="icon" aria-hidden="true"><use href="#i-terminal"/></svg>Jalankan dari folder induk</span><button class="copy-button" data-copy="install-command" aria-label="Salin perintah instalasi"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Salin</span></button></div><pre id="install-command"><code>git clone https://github.com/d3ther/design-telkom-skill.git
+cd design-telkom-skill
+node design-system/install.mjs .</code></pre></div>
+            <p class="helper" id="install-help">Setelah selesai, buka folder <code>design-telkom-skill</code> di tool pilihan Anda.</p>
+            <div class="notice"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p>File yang sudah ada dan berbeda <strong>tidak ditimpa</strong> secara default. Jika adapter dilewati, gabungkan aturan dari <code>INAPROC-design-system.md</code> ke instruksi proyek Anda. Jangan langsung menambahkan <code>--force</code>.</p></div>
+            <div class="action-row"><a class="button button-primary" href="#figma">Lanjut: hubungkan Figma<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+          </div>
+          <aside class="stack">
+            <div class="panel"><p class="eyebrow">Adapter untuk tool Anda</p><h2 id="adapter-name">Claude Code</h2><p class="subtle">Installer menyalin semua adapter. Ini yang relevan untuk pilihan Anda:</p><ul class="file-list" id="adapter-files"><li><code>CLAUDE.md</code></li><li><code>.claude/skills/inaproc-design-system/SKILL.md</code></li></ul></div>
+            <div class="panel"><h2>Yang ikut terpasang</h2><dl class="definition-list"><div><dt>Aturan agent</dt><dd>Komponen, token, dan batas kerja.</dd></div><div><dt><code>design-system/</code></dt><dd>Manifest, token sheet, dan file sumber.</dd></div><div><dt><code>skills/</code></dt><dd>10 skill UI/UX pendamping.</dd></div></dl><p class="caption">Playbook <code>prompts/</code> tetap ada di repo harness. Jika bekerja di repo lain, salin juga file playbook yang diperlukan.</p></div>
+          </aside>
+        </div>
+      </section>
+
+      <section data-view="figma" aria-labelledby="title-figma" hidden>
+        <div class="page-intro"><p class="eyebrow">02 · Figma MCP</p><h1 id="title-figma">Beri agent akses ke sumber desain.</h1><p class="lead">Adapter memberi aturan. Figma MCP memberi akses untuk membaca library dan bekerja di playground yang Anda tentukan.</p></div>
+        <div class="content-grid">
+          <div class="stack">
+            <div class="panel"><div class="panel-heading"><h2>1. Tambahkan server Figma</h2><span class="small-tag">MCP resmi</span></div><label class="field">Tool Anda<select id="mcp-tool-select" data-tool-select><option value="claude">Claude Code</option><option value="codex">Codex CLI</option><option value="cursor">Cursor</option><option value="copilot">GitHub Copilot</option><option value="gemini">Gemini CLI</option><option value="windsurf">Windsurf</option><option value="cline">Cline</option><option value="other">Tool lainnya</option></select></label><p class="helper" id="mcp-location"></p><div class="code-panel"><div class="code-toolbar"><span id="mcp-format">Konfigurasi JSON</span><button class="copy-button" data-copy="mcp-config" aria-label="Salin konfigurasi Figma MCP"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Salin</span></button></div><pre id="mcp-config"></pre></div><p class="caption">Gabungkan bagian Figma dengan konfigurasi yang sudah ada, bukan mengganti seluruh file. Lokasi pengaturan dapat berbeda antarversi tool.</p></div>
+            <div class="panel"><h2>2. Masuk dan izinkan akses</h2><p>Buka pengaturan MCP di tool, hubungkan server Figma, lalu selesaikan autentikasi akun Anda. Halaman ini tidak melakukan login atau menguji koneksi.</p><p class="endpoint"><span>Endpoint</span><code>https://mcp.figma.com/mcp</code><button class="copy-button" data-copy-text="https://mcp.figma.com/mcp" aria-label="Salin endpoint Figma MCP"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg></button></p></div>
+            <div class="panel"><h2>3. Periksa akses library & playground</h2><p>Pastikan akun Anda bisa membuka kedua library di samping. Aktifkan library di playground dan beri akses edit hanya pada file kerja yang diperlukan.</p><div class="notice compact"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><p>Master Component dan Foundation adalah sumber referensi. Agent bekerja di <strong>playground</strong>, bukan mengedit atau mem-publish master library.</p></div></div>
+            <a class="button button-primary align-start" href="#prompt">Lanjut: siapkan prompt<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+          <aside class="stack"><div class="panel"><p class="eyebrow">Sumber kebenaran</p><h2>Dua library, satu sistem</h2><a class="resource-link" href="https://www.figma.com/design/6n8NW5YqAgaE4rKDQrq4Kx" target="_blank" rel="noopener noreferrer"><span><strong>INAPROC · Component</strong><small>Instance dan varian komponen</small></span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span class="sr-only">(tab baru)</span></a><a class="resource-link" href="https://www.figma.com/design/kkQ5CjAPFeE3u2SSEc6m4g" target="_blank" rel="noopener noreferrer"><span><strong>INAPROC · Foundation</strong><small>Warna, text style, dan fondasi visual</small></span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span class="sr-only">(tab baru)</span></a></div><div class="panel"><h2>Tidak bisa melihat library?</h2><p>Minta tim desain mengaktifkan kedua published library di file tujuan. Jangan mengganti komponen yang belum tersedia dengan tiruan.</p><a class="text-link" href="#faq">Buka pertanyaan umum<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></aside>
+        </div>
+      </section>
+
+      <section data-view="prompt" aria-labelledby="title-prompt" hidden>
+        <div class="page-intro"><p class="eyebrow">03 · Pembuat prompt</p><h1 id="title-prompt">Brief Anda. Instruksi yang siap dipakai.</h1><p class="lead">Isi konteks kerja, lalu salin prompt ke agent di workspace Anda. Playbook akan mengarahkan pembacaan aturan, perencanaan, pembuatan, dan audit.</p></div>
+        <div class="prompt-grid">
+          <form class="panel stack" id="prompt-form" novalidate>
+            <label class="field">Apa yang ingin dikerjakan?<select name="mode" id="prompt-mode"><option value="build">Buat layar dari PRD / AC</option><option value="review">Review tanpa mengedit desain</option><option value="iterate">Ubah frame yang sudah ada</option></select></label>
+            <label class="field">Playground Figma<input type="url" name="playground" id="playground" placeholder="https://www.figma.com/design/…?node-id=…" aria-describedby="playground-help playground-error"><span class="helper" id="playground-help">Tautan HTTPS ke frame kerja. Gunakan menu Copy link to selection di Figma.</span><span class="field-error" id="playground-error" hidden>Gunakan tautan figma.com/design dengan parameter node-id frame.</span></label>
+            <label class="field" id="frame-field" hidden>Nama frame<input type="text" name="frame" placeholder="Contoh: Detail penawaran"></label>
+            <label class="field">PRD / acceptance criteria<textarea name="prd" id="prd" rows="6" placeholder="Tempel tautan PRD atau tulis kebutuhan dan perilaku yang wajib ada."></textarea><span class="helper">Contoh: tampilkan nilai SKP dan waktu submit; penunjukan tetap aktif untuk SKP ≤ 0.</span></label>
+            <label class="field"><span>Referensi pola visual <span class="optional">(opsional)</span></span><input type="url" name="reference" id="reference" placeholder="Tautan ke frame referensi" aria-describedby="reference-error"><span class="field-error" id="reference-error" hidden>Gunakan tautan Figma ke frame referensi, lengkap dengan node-id.</span></label>
+            <label class="inline-check" id="preserve-field"><input type="checkbox" name="preserve" checked><span>Pertahankan frame dan konten di luar scope.</span></label>
+            <p class="caption">Input tidak dikirim ke server atau disimpan. Kolom kosong akan menjadi placeholder pada prompt.</p>
+          </form>
+          <div class="prompt-preview stack">
+            <div class="preview-header"><div><p class="eyebrow">Hasil prompt</p><h2>Siap untuk agent Anda</h2></div><span class="small-tag" id="prompt-status">Template</span></div>
+            <div class="code-panel"><div class="code-toolbar"><span>prompt.txt</span><button class="copy-button" data-copy="prompt-output" data-validate-prompt aria-label="Salin isi prompt"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Salin</span></button></div><pre class="prompt-output" id="prompt-output"></pre></div>
+            <button class="button button-primary align-start" data-copy="prompt-output" data-validate-prompt><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Salin prompt</span></button>
+            <div class="notice"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p>Ini pembuat teks prompt, bukan eksekusi agent. Pastikan <code>prompts/ui-build-from-prd.md</code> tersedia di workspace sebelum mengirim.</p></div>
+            <a class="text-link" href="https://github.com/d3ther/design-telkom-skill/blob/master/prompts/ui-build-from-prd.md" target="_blank" rel="noopener noreferrer">Baca playbook lengkap<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span class="sr-only">(tab baru)</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section data-view="rules" aria-labelledby="title-rules" hidden>
+        <div class="page-intro"><p class="eyebrow">04 · Standar hasil</p><h1 id="title-rules">Kelihatan benar belum tentu sesuai aturan.</h1><p class="lead">Periksa hubungan ke design system, struktur frame, dan pemenuhan AC. Screenshot saja tidak membuktikan semuanya.</p></div>
+        <div class="rules-list">
+          <article><span class="step-number">01</span><div><h2>Gunakan komponen, bukan tiruannya</h2><p>Button, input, tooltip, dan elemen interaktif memakai instance library dengan varian yang tersedia. Jangan detach atau menggambar ulang dengan frame + teks.</p></div><span class="rule-key">Instance</span></article>
+          <article><span class="step-number">02</span><div><h2>Warna harus terhubung ke Foundation</h2><p>Di Figma, gunakan <code>fillStyleId</code> / <code>strokeStyleId</code>, misalnya <code>Secondary/500</code>. HEX yang sama tanpa style binding belum patuh.</p><span class="token-example"><span class="swatch swatch-secondary"></span>Secondary/500</span><span class="token-example"><span class="swatch swatch-primary"></span>Base/Primary</span></div><span class="rule-key">Paint style</span></article>
+          <article><span class="step-number">03</span><div><h2>Teks memakai text style yang diterbitkan</h2><p>Gunakan <code>textStyleId</code>, misalnya <code>Caption/Large/Semibold</code>. Jangan menimpa font, ukuran, weight, atau line-height secara manual.</p></div><span class="rule-key">Text style</span></article>
+          <article><span class="step-number">04</span><div><h2>Auto layout sampai container terluar</h2><p>Gunakan padding, gap, dan sizing FILL/HUG. Konten yang mengalir tidak diposisikan dengan x/y manual. Frame layar tetap boleh memiliki ukuran viewport yang fixed.</p></div><span class="rule-key">Auto layout</span></article>
+          <article><span class="step-number">05</span><div><h2>Kalau tidak tersedia, laporkan gap</h2><p>Jangan membuat warna, komponen, atau varian baru secara diam-diam. Nyatakan kebutuhan yang belum terjawab dan tunggu keputusan.</p></div><span class="rule-key">Scope</span></article>
+          <article><span class="step-number">06</span><div><h2>Tutup pekerjaan dengan bukti</h2><p>Bandingkan setiap AC, audit token dan layout, lalu sertakan screenshot, frame/node ID, serta gap yang belum selesai.</p></div><span class="rule-key">Verifikasi</span></article>
+        </div>
+        <div class="content-grid below-section"><div class="panel"><h2>Ubah sumbernya, bukan hasil generate</h2><p>Perbarui <code>design-system/content.md</code> untuk aturan atau export <code>raw/</code> untuk data library. Setelah itu:</p><div class="code-panel"><div class="code-toolbar"><span>Dari root harness</span><button class="copy-button" data-copy="check-command" aria-label="Salin perintah build dan check"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Salin</span></button></div><pre id="check-command">npm run ds:build
+npm run check</pre></div></div><div class="panel"><h2>Untuk prototype HTML ini</h2><p>Warna dan tipografi memakai CSS variables yang dihasilkan dari manifest Foundation. CSS variables bukan Figma style binding dan tidak diklaim sebagai instance Figma.</p><p class="caption">Sumber token: <code>design-system/generated/manifest.json</code><br>Generator: <code>docs/build-tokens.mjs</code></p><a class="text-link" href="#prompt">Kembali ke pembuat prompt<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+      </section>
+
+      <section data-view="skills" aria-labelledby="title-skills" hidden>
+        <div class="page-intro"><p class="eyebrow">Referensi · Skill pendamping</p><h1 id="title-skills">Pilih metode sesuai pekerjaan.</h1><p class="lead">Skill membantu agent membangun dan mereview interface. Semua tetap tunduk pada komponen dan token INAPROC.</p></div>
+        <div class="skill-toolbar"><label class="search-field"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="sr-only">Cari skill</span><input id="skill-search" type="search" placeholder="Cari skill, misalnya layout atau copy…" autocomplete="off" aria-controls="skill-list"></label><span class="subtle" id="skill-count" role="status" aria-live="polite">10 skill</span></div>
+        <div id="skill-list" class="skill-list"></div>
+        <div class="empty-state" id="skill-empty" hidden><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><h2>Skill tidak ditemukan</h2><p>Coba kata lain, atau tampilkan kembali seluruh skill.</p><button class="button button-outline" id="clear-search">Hapus pencarian</button></div>
+        <div class="notice below-section"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><p>Butuh satu file lengkap? Gunakan <a href="https://github.com/d3ther/design-telkom-skill/blob/master/skills/ui-design.md" target="_blank" rel="noopener noreferrer"><code>skills/ui-design.md</code><span class="sr-only"> (tab baru)</span></a> untuk UI design, atau <a href="https://github.com/d3ther/design-telkom-skill/blob/master/skills/copywriting.md" target="_blank" rel="noopener noreferrer"><code>skills/copywriting.md</code><span class="sr-only"> (tab baru)</span></a> untuk penulisan copy.</p></div>
+      </section>
+
+      <section data-view="faq" aria-labelledby="title-faq" hidden>
+        <div class="page-intro"><p class="eyebrow">Referensi · Pertanyaan umum</p><h1 id="title-faq">Sebelum Anda mulai.</h1><p class="lead">Beberapa batas dan kebiasaan kerja yang perlu diketahui tim.</p></div>
+        <div class="faq-list">
+          <details open><summary>Apakah halaman ini membuat desain secara otomatis?</summary><div><p>Tidak. Ini panduan interaktif untuk memasang harness dan menyiapkan prompt. Pembuatan desain berlangsung di agent Anda setelah instruksi dikirim dan akses Figma tersedia.</p></div></details>
+          <details><summary>Apakah saya tetap bisa bekerja tanpa Figma MCP?</summary><div><p>Agent masih bisa membaca aturan, token, dan inventory lokal untuk pekerjaan kode atau review. Namun, agent tidak dapat membaca atau mengedit Figma tanpa koneksi. Jangan mengklaim frame telah diubah, dan jangan menebak key komponen.</p></div></details>
+          <details><summary>Mengapa file instruksi lama tidak tertimpa?</summary><div><p>Installer melindungi instruksi proyek yang sudah ada. Gabungkan aturan dari file bantuan <code>INAPROC-design-system.md</code> ke <code>AGENTS.md</code> atau file tool yang sesuai, lalu hapus file bantuan setelah penggabungan selesai.</p><p><code>--force</code> menimpa file yang berbeda. Gunakan hanya setelah memeriksa perubahan dan menyimpan pekerjaan yang perlu dipertahankan.</p></div></details>
+          <details><summary>Apakah playbook ikut disalin ke repo tujuan?</summary><div><p>Tidak. Installer menyalin adapter, paket design system, dan skill pendamping. Jika bekerja di repo lain, salin <code>prompts/ui-build-from-prd.md</code> dari harness ke folder <code>prompts/</code> di repo tersebut, atau gunakan path yang bisa dibaca agent.</p></div></details>
+          <details><summary>Apakah referensi frame boleh disalin begitu saja?</summary><div><p>Referensi memberi pola visual, bukan izin menyalin copy, data, atau memperluas scope. Isi dan perilaku berasal dari PRD/AC; komponen dan nilai berasal dari design system.</p></div></details>
+          <details><summary>Bagaimana jika komponen atau token belum tersedia?</summary><div><p>Agent harus melaporkan gap dan menunggu keputusan, bukan membuat pengganti yang terlihat mirip. Pastikan dulu kedua published library bisa diakses dari playground.</p></div></details>
+          <details><summary>Apakah input prompt dan checklist dikirim ke server?</summary><div><p>Tidak. Pembuat prompt bekerja di browser tanpa API AI atau Figma. Input formulir tidak disimpan. Hanya progres checklist dan pilihan tool yang disimpan lokal bila penyimpanan browser tersedia.</p></div></details>
+        </div>
+        <a class="text-link below-section" href="https://github.com/d3ther/design-telkom-skill/blob/master/design-system/INSTALL.md" target="_blank" rel="noopener noreferrer">Baca dokumentasi instalasi lengkap<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span class="sr-only">(tab baru)</span></a>
+      </section>
+
+      <footer class="page-footer"><span>Design Harness · INAPROC</span><span>Panduan interaktif, bukan eksekusi agent.</span><a href="https://github.com/d3ther/design-telkom-skill" target="_blank" rel="noopener noreferrer">Lihat sumber di GitHub<span class="sr-only"> (tab baru)</span></a></footer>
+    </main>
+  </div>
+  <div class="toast" id="feedback" role="status" aria-live="polite" hidden></div>
+  <dialog id="copy-dialog"><div class="dialog-header"><h2>Salin secara manual</h2><button class="button button-quiet" id="close-copy">Tutup</button></div><p>Browser tidak mengizinkan akses clipboard. Pilih teks di bawah lalu tekan Ctrl+C atau ⌘C.</p><textarea id="manual-copy" readonly aria-label="Teks untuk disalin manual" rows="8"></textarea></dialog>
+  <noscript><p class="noscript-notice">Aktifkan JavaScript untuk navigasi interaktif, atau <a href="https://github.com/d3ther/design-telkom-skill/blob/master/README.md">baca README repo</a>.</p></noscript>
+</body>
+</html>

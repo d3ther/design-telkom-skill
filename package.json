@@ -8,7 +8,11 @@
     "ds:check": "node design-system/build-manifest.mjs --check && node design-system/render-adapters.mjs --check",
     "skills:sync": "node sync-skills.mjs",
     "skills:check": "node sync-skills.mjs --check",
-    "check": "npm run ds:check && npm run skills:check",
-    "install:adapters": "node design-system/install.mjs"
+    "check": "npm run ds:check && npm run skills:check && npm run opencode:check",
+    "install:adapters": "node design-system/install.mjs",
+    "opencode:check": "node --test opencode/test-desain.mjs",
+    "docs:tokens": "node docs/build-tokens.mjs",
+    "docs:dev": "node docs/serve.mjs",
+    "docs:check": "node docs/build-tokens.mjs --check && node --check docs/guide-core.js && node --check docs/app.js && node docs/test.mjs"
   }
 }
