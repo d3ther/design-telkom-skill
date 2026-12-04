@@ -1,6 +1,6 @@
 # Memasang skill INAPROC
 
-Semua file di `adapters/` berasal dari satu sumber: `generated/skill.md` (11873 karakter).
+Semua file di `adapters/` berasal dari satu sumber: `generated/skill.md` (11649 karakter).
 Pakai **satu** file yang cocok dengan tool tim, atau salin semuanya kalau tidak yakin.
 
 | Tool | Ambil file |

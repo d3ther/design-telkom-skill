@@ -20,10 +20,10 @@ Using a token means the node is **linked to the published Foundation style**, no
 
 A value counts as design-system compliant only when the node references the published style. Matching the same HEX or px by hand is not compliance.
 
-- **Color**: assign the Foundation paint style through `fillStyleId` / `strokeStyleId` — for example `Secondary/500`, `Base/Primary`, `Base/Grey`, `Base/Border`, `Base/White`. Never type a HEX/RGB value, and never create a local style that duplicates a Foundation name.
-- **Text**: assign the Foundation text style through `textStyleId` — for example `Caption/Large/Semibold`, `Caption/Large/Regular`, `Caption/Small/Regular`, `Body/Large/Bold`. Never override `fontName`, `fontSize`, `lineHeight`, `letterSpacing` or weight manually, even when the numbers match the style.
-- **Figma API**: import the published style by key (`figma.importStyleByKeyAsync(key)`) and assign the returned `id` to the node property. Keys live in `design-system/generated/manifest.json` (`paintStyles[].key`, `textStyles[].key`); read them there, never guess. Do not `createPaintStyle()` / `createTextStyle()` copies of Foundation tokens.
-- **Audit before reporting**: every text node must have `textStyleId`; every visible fill and stroke must have `fillStyleId` / `strokeStyleId`. Any node that fails is a defect to fix before delivery, and the audit result belongs in the final report.
+- **Color**: bind published paint styles via `fillStyleId` / `strokeStyleId`. Follow the text color bindings above. Never use raw HEX/RGB or duplicate styles locally.
+- **Typography**: bind via `textStyleId`, e.g. `Caption/Large/Semibold`. Never override family, size, line height, tracking or weight manually.
+- **Figma API**: use `figma.importStyleByKeyAsync(key)` and bind the returned `id`. Read keys from `design-system/generated/manifest.json` (`tokens.color`, `tokens.text`).
+- **Audit**: verify `textStyleId` on all text and style bindings on visible fills/strokes. Check the exact paint style on new or recolored primary/secondary text. Report any contrast failure on its actual background.
 
 ## Auto layout
 

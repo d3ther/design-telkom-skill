@@ -32,6 +32,13 @@ Primary #344054 | Grey #667085 | Black #000000 | White #FFFFFF | Popup BG rgb(68
 **Section**
 Lv 1 #444444 | Lv 2 #2D2D2D | Lv 3 #1A1919 | In Progress #1A3078 | In Review #4A0C8C | Ready to Dev #045131 | Edge Case rgb(247 144 9 / 20%) | Error Case rgb(240 68 56 / 20%)
 
+## Text color bindings
+- Primary text (`Base/Primary`) → `Tertiary/500` (#344054).
+- Secondary text (`Base/Secondary`) → `Tertiary/300` (#818996).
+
+For new or recolored text, bind the exact paint style via `fillStyleId`. Keep `textStyleId` and link/status colors separate.
+
+
 ## Text styles
 
 Desktop:

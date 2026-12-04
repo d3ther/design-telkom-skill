@@ -111,8 +111,10 @@ isi skill. Konflik antara skill dan design system: design system menang.
   memandu metode dan kualitas; skill tidak boleh menambah nilai atau komponen baru.
 - Pakai instance komponen dari library. Jangan menggambar ulang tombol/input/tabel/badge
   dengan frame + teks.
-- Warna wajib ter-bind ke paint style Foundation (`fillStyleId`/`strokeStyleId`, mis.
-  `Secondary/500`, `Base/Primary`), bukan HEX/RGB yang kebetulan sama. Teks wajib ter-bind
+- Warna wajib ter-bind ke paint style Foundation (`fillStyleId`/`strokeStyleId`), bukan HEX/RGB
+  yang kebetulan sama. Untuk teks utama (`Base/Primary`), bind ke `Tertiary/500`; untuk teks
+  sekunder (`Base/Secondary`), bind ke `Tertiary/300`. Pertahankan token semantik untuk
+  link dan status. Tipografi tetap ter-bind
   ke text style Foundation (`textStyleId`, mis. `Caption/Large/Semibold`), bukan
   `fontSize`/`lineHeight` manual. Spacing & radius = skala; shadow = elevation. Tidak ada
   nilai bebas dan tidak ada style lokal duplikat dari Foundation.
@@ -166,7 +168,8 @@ Lalu:
 
 1. Bandingkan hasil dengan tiap AC.
 2. Audit token: pastikan setiap text node punya `textStyleId` dan setiap fill/stroke yang
-   tampak punya `fillStyleId`/`strokeStyleId`. Perbaiki yang gagal sebelum laporan.
+   tampak punya `fillStyleId`/`strokeStyleId`. Cek nama paint style teks utama dan sekunder
+   yang dibuat atau diubah warnanya. Perbaiki binding yang gagal dan laporkan gap kontras.
 3. Audit layout: pastikan setiap frame yang dibuat punya `layoutMode` (VERTICAL/HORIZONTAL),
    termasuk container paling luar. Frame `NONE` hanya boleh untuk layar/device tetap.
 4. Ambil screenshot frame kalau tool tersedia.

@@ -3,8 +3,7 @@
 Use these exact style names. Never invent a value or a variant.
 Font family is Open Sans for every style. Treat Semibold and Bold as bold: true in the design tree.
 
-## Surfaces and text (semantic)
-- Base/Primary = #344054
+## Other semantic colors
 - Base/Grey = #667085
 - Base/Black = #000000
 - Base/White = #FFFFFF
@@ -14,6 +13,13 @@ Font family is Open Sans for every style. Treat Semibold and Bold as bold: true 
 - Base/Divider = #EEF0F7
 - Base/BG Disabled = #F1F3F7
 - Base/Card = #F6F9FC
+
+## Text color bindings
+- Primary text (`Base/Primary`) → `Tertiary/500` (#344054).
+- Secondary text (`Base/Secondary`) → `Tertiary/300` (#818996).
+
+For new or recolored text, bind the exact paint style via `fillStyleId`. Keep `textStyleId` and link/status colors separate.
+
 
 ## Brand and status ramps
 - Primary: 50 #FBEAEE, 500 #D22B50, 900 #2A0910

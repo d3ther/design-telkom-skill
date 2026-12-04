@@ -26,8 +26,7 @@ Both are published team libraries. If your Figma account cannot see them, ask th
 
 ## Tokens
 
-### Surfaces and text (semantic)
-- Base/Primary = #344054
+### Other semantic colors
 - Base/Grey = #667085
 - Base/Black = #000000
 - Base/White = #FFFFFF
@@ -37,6 +36,13 @@ Both are published team libraries. If your Figma account cannot see them, ask th
 - Base/Divider = #EEF0F7
 - Base/BG Disabled = #F1F3F7
 - Base/Card = #F6F9FC
+
+### Text color bindings
+- Primary text (`Base/Primary`) → `Tertiary/500` (#344054).
+- Secondary text (`Base/Secondary`) → `Tertiary/300` (#818996).
+
+For new or recolored text, bind the exact paint style via `fillStyleId`. Keep `textStyleId` and link/status colors separate.
+
 
 ### Brand and status ramps
 - Primary: 50 #FBEAEE, 500 #D22B50, 900 #2A0910
@@ -109,10 +115,10 @@ Desktop: 1024/1440, iPad: 1024/768, Mobile: 360/320, Tablet Android: 600/960
 
 A value counts as design-system compliant only when the node references the published style. Matching the same HEX or px by hand is not compliance.
 
-- **Color**: assign the Foundation paint style through `fillStyleId` / `strokeStyleId` — for example `Secondary/500`, `Base/Primary`, `Base/Grey`, `Base/Border`, `Base/White`. Never type a HEX/RGB value, and never create a local style that duplicates a Foundation name.
-- **Text**: assign the Foundation text style through `textStyleId` — for example `Caption/Large/Semibold`, `Caption/Large/Regular`, `Caption/Small/Regular`, `Body/Large/Bold`. Never override `fontName`, `fontSize`, `lineHeight`, `letterSpacing` or weight manually, even when the numbers match the style.
-- **Figma API**: import the published style by key (`figma.importStyleByKeyAsync(key)`) and assign the returned `id` to the node property. Keys live in `design-system/generated/manifest.json` (`paintStyles[].key`, `textStyles[].key`); read them there, never guess. Do not `createPaintStyle()` / `createTextStyle()` copies of Foundation tokens.
-- **Audit before reporting**: every text node must have `textStyleId`; every visible fill and stroke must have `fillStyleId` / `strokeStyleId`. Any node that fails is a defect to fix before delivery, and the audit result belongs in the final report.
+- **Color**: bind published paint styles via `fillStyleId` / `strokeStyleId`. Follow the text color bindings above. Never use raw HEX/RGB or duplicate styles locally.
+- **Typography**: bind via `textStyleId`, e.g. `Caption/Large/Semibold`. Never override family, size, line height, tracking or weight manually.
+- **Figma API**: use `figma.importStyleByKeyAsync(key)` and bind the returned `id`. Read keys from `design-system/generated/manifest.json` (`tokens.color`, `tokens.text`).
+- **Audit**: verify `textStyleId` on all text and style bindings on visible fills/strokes. Check the exact paint style on new or recolored primary/secondary text. Report any contrast failure on its actual background.
 
 ## Auto layout
 

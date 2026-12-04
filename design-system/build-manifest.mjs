@@ -371,14 +371,36 @@ function buildManifest(foundation, componentsRaw) {
   };
 }
 
+function renderTextColors(manifest, heading) {
+  const textColors = [
+    ["Primary text", "Base/Primary", "Tertiary/500"],
+    ["Secondary text", "Base/Secondary", "Tertiary/300"],
+  ];
+  return [
+    `${heading} Text color bindings`,
+    ...textColors.map(([role, previous, name]) => {
+      const style = manifest.tokens.color.find((entry) => entry.name === name);
+      if (!style) throw new Error(`Missing Foundation text color: ${name}`);
+      return `- ${role} (\`${previous}\`) → \`${name}\` (${style.css}).`;
+    }),
+    "",
+    "For new or recolored text, bind the exact paint style via `fillStyleId`. Keep `textStyleId` and link/status colors separate.",
+    "",
+  ].join("\n");
+}
+
 function renderTokenSections(manifest, level) {
   const { color, text, elevation, grid, spacing, radius } = manifest.tokens;
   const h = "#".repeat(level);
   const lines = [];
 
-  lines.push(`${h} Surfaces and text (semantic)`);
-  for (const item of color.filter((entry) => entry.semantic)) lines.push(`- ${item.name} = ${item.css}`);
+  lines.push(`${h} Other semantic colors`);
+  for (const item of color.filter((entry) => entry.semantic && entry.name !== "Base/Primary")) {
+    lines.push(`- ${item.name} = ${item.css}`);
+  }
   lines.push("");
+
+  lines.push(renderTextColors(manifest, h), "");
 
   lines.push(`${h} Brand and status ramps`);
   const families = new Map();
@@ -537,6 +559,8 @@ function renderSheet(manifest) {
     lines.push(items.map((item) => `${item.name.split("/").slice(1).join("/")} ${item.css}`).join(" | "));
     lines.push("");
   }
+
+  lines.push(renderTextColors(manifest, "##"), "");
 
   lines.push("## Text styles", "");
   const desktop = text.filter((item) => item.scope === "desktop");

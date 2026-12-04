@@ -9,7 +9,7 @@
 /* Theme aliases reference the published Foundation, never copied HEX values. */
 :root {
   color-scheme: light;
-  --color-text: var(--foundation-base-primary);
+  --color-text: var(--foundation-tertiary-500);
   --color-muted: var(--foundation-base-grey);
   --color-surface: var(--foundation-base-white);
   --color-page: var(--foundation-base-card);
@@ -192,8 +192,8 @@ pre code { font: inherit; }
 .rule-key { margin-inline-start: auto; font: var(--type-caption-small-regular); color: var(--color-muted); min-width: 88px; text-align: end; }
 .token-example { display: inline-flex; align-items: center; gap: var(--space-2); margin-top: var(--space-3); margin-inline-end: var(--space-4); font: var(--type-caption-small-semibold); }
 .swatch { width: var(--space-4); height: var(--space-4); border-radius: var(--radius-r3); }
-.swatch-secondary { background: var(--foundation-secondary-500); }
-.swatch-primary { background: var(--foundation-base-primary); }
+.swatch-secondary { background: var(--foundation-tertiary-300); }
+.swatch-primary { background: var(--foundation-tertiary-500); }
 .below-section { margin-top: var(--space-8); }
 .skill-toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: var(--space-4); margin-bottom: var(--space-6); }
 .search-field { display: flex; align-items: center; gap: var(--space-2); padding-inline-start: var(--space-3); border: 1px solid var(--foundation-tertiary-300); border-radius: var(--radius-r5); width: min(100%, 480px); color: var(--color-muted); }
