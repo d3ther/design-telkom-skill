@@ -74,6 +74,7 @@ test("OpenCode installer and master updates", async (t) => {
   const first = await publish("v1");
   git(temp, "clone", "--branch", "master", originUrl, clone);
   git(clone, "config", `url.${originUrl}.insteadOf`, upstream);
+  git(clone, "remote", "set-url", "origin", upstream);
 
   await t.test("global install is repeatable and preserves configuration and existing commands", async () => {
     success(install());
@@ -101,6 +102,7 @@ test("OpenCode installer and master updates", async (t) => {
     const v2 = resultInfo(invoke(projectB));
     assert.equal(v2.HARNESS_COMMIT, second);
     assert.equal(git(clone, "rev-parse", "HEAD"), second);
+    assert.equal(git(clone, "rev-parse", "@{upstream}"), second);
     assert.equal(await readFile(join(v2.HARNESS_SOURCE, "prompts/ui-build-from-prd.md"), "utf8"), "Playbook v2");
     assert.equal(JSON.parse(await readFile(join(v2.HARNESS_SOURCE, "design-system/generated/manifest.json"), "utf8")).version, "v2");
     assert.equal(await readFile(join(originalSource, "prompts/ui-build-from-prd.md"), "utf8"), "Playbook v1");

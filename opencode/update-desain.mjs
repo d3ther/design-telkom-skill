@@ -79,6 +79,13 @@ function checkCheckout(root) {
   }
 }
 
+function trackingRef(root) {
+  const remote = git(root, ["config", "--get", `branch.${branch}.remote`]).stdout?.trim();
+  const url = remote && git(root, ["config", "--get", `remote.${remote}.url`]).stdout?.trim();
+  if (url === upstream) return `refs/remotes/${remote}/${branch}`;
+  return `refs/remotes/design-harness-upstream/${branch}`;
+}
+
 async function main() {
   const { harnessDir } = JSON.parse(await readFile(join(installDir, "config.json"), "utf8"));
   const root = await realpath(harnessDir);
@@ -86,8 +93,9 @@ async function main() {
   if (await realpath(top) !== root) throw new Error("Lokasi yang terpasang bukan root clone harness.");
   checkCheckout(root);
   const local = run(root, ["rev-parse", "HEAD"], "Commit lokal tidak dapat dibaca.");
-  // A private fetch ref avoids sharing FETCH_HEAD with another Git operation.
-  const remoteRef = "refs/remotes/design-harness-upstream/master";
+  // Use the clone's matching upstream ref so Git status also reflects the update.
+  // Other remotes keep their own refs; FETCH_HEAD is never used.
+  const remoteRef = trackingRef(root);
   const fetched = git(root, ["fetch", "--no-write-fetch-head", "--no-tags", "--no-recurse-submodules", upstream, `refs/heads/${branch}:${remoteRef}`], {}, 20000);
   let status;
   let commit = local;
