@@ -22,6 +22,7 @@ test("OpenCode installer and master updates", async (t) => {
   const copywritingFile = join(config, "commands", "copywriting.md");
   const specCommandFile = join(config, "commands", "buat-spec.md");
   const specWorkflow = "prompts/UI-DESIGN-SPEC-WORKFLOW.md";
+  const specSkills = ["skills/design-brief/SKILL.md", "skills/wireframe-spec/SKILL.md"];
   const gitEnv = { ...process.env, GIT_CONFIG_NOSYSTEM: "1", GIT_CONFIG_GLOBAL: join(temp, "no-global-config") };
   const run = (cmd, args, cwd = temp, env = gitEnv) =>
     spawnSync(cmd, args, { cwd, env, encoding: "utf8", timeout: 35000, windowsHide: true });
@@ -73,7 +74,7 @@ test("OpenCode installer and master updates", async (t) => {
     await copyFile(new URL(`./${name}`, import.meta.url), join(publisher, "opencode", name));
   }
   for (const path of ["AGENTS.md", "design-system/generated/skill.md", "design-system/generated/meta.json",
-    "design-system/generated/foundation-sheet.md", "skills/ui-design.md", "skills/copywriting.md"]) {
+    "design-system/generated/foundation-sheet.md", "skills/ui-design.md", "skills/copywriting.md", ...specSkills]) {
     await file(publisher, path, `Fixture for ${path}`);
   }
   const first = await publish("v1");
@@ -106,6 +107,7 @@ test("OpenCode installer and master updates", async (t) => {
     assert.equal(specCommand, firstSpecCommand);
     assert.equal(specCommand.match(/^node -e "([^"]+)"$/m)?.[1], bootstrap);
     assert.ok(specCommand.includes(specWorkflow));
+    for (const path of specSkills) assert.ok(specCommand.includes(path));
     assert.doesNotMatch(specCommand, /\$ARGUMENTS|!`/);
     assert.equal(await readFile(commandFile, "utf8"), contents);
     assert.equal(await readFile(copywritingFile, "utf8"), copywriting);
@@ -119,6 +121,10 @@ test("OpenCode installer and master updates", async (t) => {
     assert.equal(install(legacyConflict).status, 1);
     assert.equal(await readFile(join(legacyConflict, "command/copywriting.md"), "utf8"), "My copywriting command");
     await assert.rejects(readFile(join(legacyConflict, "commands/desain.md")), { code: "ENOENT" });
+    const customSpec = join(temp, "custom-spec");
+    await file(customSpec, "commands/buat-spec.md", "My spec command");
+    assert.equal(install(customSpec).status, 1);
+    assert.equal(await readFile(join(customSpec, "commands/buat-spec.md"), "utf8"), "My spec command");
   });
 
   let originalSource;
@@ -139,6 +145,9 @@ test("OpenCode installer and master updates", async (t) => {
     assert.equal(await readFile(join(v2.HARNESS_SOURCE, "skills/copywriting.md"), "utf8"), "Copywriting v2");
     assert.equal(await readFile(join(originalSource, specWorkflow), "utf8"), "Spec workflow v1");
     assert.equal(await readFile(join(v2.HARNESS_SOURCE, specWorkflow), "utf8"), "Spec workflow v2");
+    for (const path of specSkills) {
+      assert.equal(await readFile(join(v2.HARNESS_SOURCE, path), "utf8"), `Fixture for ${path}`);
+    }
     assert.equal(await readFile(join(projectA, "untouched.txt"), "utf8"), "Project A");
     assert.equal(await readFile(join(projectB, "untouched.txt"), "utf8"), "Project B");
   });

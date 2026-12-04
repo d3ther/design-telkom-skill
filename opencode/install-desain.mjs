@@ -1,8 +1,8 @@
 import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { mkdir, readFile, realpath, writeFile } from "node:fs/promises";
+import { mkdir, mkdtemp, readFile, realpath, rename, rm, writeFile } from "node:fs/promises";
 import { homedir } from "node:os";
-import { isAbsolute, join, resolve } from "node:path";
+import { dirname, isAbsolute, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 async function existingText(file) {
@@ -16,6 +16,27 @@ async function existingText(file) {
 
 function conflict(file) {
   return new Error(`File sudah ada dan isinya berbeda: ${file}\nSimpan atau pindahkan file tersebut terlebih dahulu, lalu jalankan installer lagi.`);
+}
+
+function isPreviousSpecCommand(previous, command) {
+  // Match only the original /buat-spec template installed for this clone.
+  const template = previous.replaceAll("\r\n", "\n").replace(command, "{{UPDATE_COMMAND}}");
+  return createHash("sha256").update(template).digest("hex") ===
+    "dfb0c4381461d547a10a7a865b4120ee260afa4eb5661f13726ce1b189567072";
+}
+
+async function upgradeSpecCommand(file, previous, content) {
+  const temporary = await mkdtemp(join(dirname(file), ".harness-upgrade-"));
+  try {
+    const replacement = join(temporary, "replacement");
+    await writeFile(replacement, content, { flag: "wx" });
+    const current = await existingText(file);
+    if (current === content) return;
+    if (current !== previous) throw conflict(file);
+    await rename(replacement, file);
+  } finally {
+    await rm(temporary, { recursive: true, force: true });
+  }
 }
 
 async function installOnce(file, text) {
@@ -58,17 +79,19 @@ async function main() {
     const template = await readFile(new URL(`./${name}.md`, import.meta.url), "utf8");
     const content = template.replace("{{UPDATE_COMMAND}}", command);
     const previous = await existingText(commandPath);
-    if (previous !== null && previous.replaceAll("\r\n", "\n") !== content.replaceAll("\r\n", "\n")) {
+    const upgrade = name === "buat-spec" && previous !== null && isPreviousSpecCommand(previous, command);
+    if (!upgrade && previous !== null && previous.replaceAll("\r\n", "\n") !== content.replaceAll("\r\n", "\n")) {
       throw conflict(commandPath);
     }
-    commands.push({ name, commandPath, content });
+    commands.push({ name, commandPath, content, previous, upgrade });
   }
   await mkdir(runtime, { recursive: true });
   await installOnce(join(runtime, "config.json"), config);
   await installOnce(join(runtime, "update-desain.mjs"), updater);
   await mkdir(commandDir, { recursive: true });
-  for (const { name, commandPath, content } of commands) {
-    await installOnce(commandPath, content);
+  for (const { name, commandPath, content, previous, upgrade } of commands) {
+    if (upgrade) await upgradeSpecCommand(commandPath, previous, content);
+    else await installOnce(commandPath, content);
     console.log(`/${name} siap. Command: ${commandPath}`);
   }
   console.log(`Sumber harness: ${root}\nBuka folder proyek di OpenCode dan pilih command yang dibutuhkan.`);

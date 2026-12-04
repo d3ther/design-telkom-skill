@@ -48,8 +48,8 @@ atau riwayatnya tidak bisa di-fast-forward, command berhenti. Simpan pekerjaan d
 proyek agar clone sumber tetap bersih.
 
 Installer hanya menambah command Markdown dan updater lokal di konfigurasi user
-OpenCode (default `~/.config/opencode/`, atau `$XDG_CONFIG_HOME/opencode/`). Ia tidak
-menimpa command Markdown yang berbeda atau mengubah konfigurasi Midas. Jika memakai
+OpenCode (default `~/.config/opencode/`, atau `$XDG_CONFIG_HOME/opencode/`). Ia menjaga
+command yang sudah dikustomisasi dan konfigurasi Midas. Jika memakai
 lokasi khusus, cek `opencode debug paths config`, lalu gunakan
 `node opencode/install-desain.mjs --config-dir "<path absolut>"`. Jika proyek sudah
 punya `/desain` sendiri, command proyek bisa mengalahkan command global.
@@ -79,10 +79,14 @@ Tampilkan brief dulu untuk saya konfirmasi.
 ```
 
 Command membaca [`prompts/UI-DESIGN-SPEC-WORKFLOW.md`](prompts/UI-DESIGN-SPEC-WORKFLOW.md)
-dari versi harness yang aktif. Workflow memakai skill `design-brief` dan `wireframe-spec`;
-jika belum tersedia, agent akan meminta izin sebelum memasangnya. Minta **draft lengkap
-tanpa checkpoint** jika ingin kedua tahap dikerjakan sekaligus. Hasilnya satu file
-`<nama-proyek>-ui-design-spec.md` di folder proyek; tidak perlu akses Figma.
+beserta skill `design-brief` dan `wireframe-spec` dari versi harness yang sama.
+Kedua skill sudah disertakan; tidak perlu menjalankan `npx` atau memasang skill terpisah.
+Jika sudah memakai `/buat-spec` versi lama, jalankan kembali
+`node opencode/install-desain.mjs` sekali dari clone terbaru.
+
+Minta **draft lengkap tanpa checkpoint** jika ingin kedua tahap dikerjakan sekaligus.
+Hasilnya satu file `<nama-proyek>-ui-design-spec.md` di folder proyek; tidak perlu
+akses Figma.
 
 ZIP masih bisa dipakai untuk [instalasi manual](design-system/INSTALL.md); ZIP tidak
 mendukung pembaruan Git. Untuk command OpenCode, tidak perlu menyalin `prompts/` atau
@@ -96,7 +100,7 @@ design-system\              paket design system + adapter agent
   generated\                manifest.json, meta.json, skill.md, token sheet
   adapters\                 file siap pasang (AGENTS.md, CLAUDE.md, Cursor, dll.)
   exporter\                 plugin Figma untuk re-sync
-skills\                     10 skill UI/UX (vendored, MIT)
+skills\                     skill UI/UX (vendored, MIT)
   build-design\             Figma/gambar -> UI
   better-interface\         review lintas disiplin
   better-accessibility\     aksesibilitas
@@ -107,6 +111,8 @@ skills\                     10 skill UI/UX (vendored, MIT)
   better-ui\                polish visual
   better-motion\            motion
   interface-review\         review branch/perubahan
+  design-brief\             menyusun brief untuk /buat-spec
+  wireframe-spec\           merinci struktur dan perilaku layar untuk /buat-spec
   ui-design.md              semua skill UI Design dalam satu file
   copywriting.md            semua skill copywriting dalam satu file
 prompts\

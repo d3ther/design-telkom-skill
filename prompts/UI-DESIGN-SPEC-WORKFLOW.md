@@ -10,7 +10,7 @@ Panduan reusable untuk AI yang mengubah hasil riset, ide, catatan stakeholder, a
 
 Berikan dokumen ini kepada AI bersama bahan proyek, kemudian gunakan prompt:
 
-> Ikuti UI-DESIGN-SPEC-WORKFLOW.md. Aktifkan skill design-brief untuk menyusun brief berdasarkan input, kemudian wireframe-spec untuk merinci flow, layar, konten, interaksi, states, dan responsive behavior. Simpan hasil sebagai satu Markdown. Pisahkan fakta, asumsi, rekomendasi, dan keputusan yang sudah disetujui. Jangan membuat desain Figma dahulu.
+> Ikuti UI-DESIGN-SPEC-WORKFLOW.md. Baca skill design-brief yang disertakan di harness untuk menyusun brief, kemudian wireframe-spec untuk merinci flow, layar, konten, interaksi, states, dan responsive behavior. Simpan hasil sebagai satu Markdown. Pisahkan fakta, asumsi, rekomendasi, dan keputusan yang sudah disetujui. Jangan membuat desain Figma dahulu.
 
 Input yang dapat dilampirkan:
 
@@ -24,20 +24,15 @@ Tidak semua input wajib tersedia. Ide tanpa riset tetap dapat dijadikan draft, t
 
 ## 2. Instruksi untuk AI
 
-### 2.1 Aktifkan skill, jangan hanya menyebut namanya
+### 2.1 Baca skill yang disertakan di harness
 
-1. Muat dan baca skill `design-brief` melalui mekanisme skill pada agent.
+1. Baca [`skills/design-brief/SKILL.md`](../skills/design-brief/SKILL.md) dari root harness. Jika dipanggil lewat `/buat-spec`, gunakan `HARNESS_SOURCE` untuk kedua skill.
 2. Terapkan skill tersebut pada tahap brief.
-3. Setelah brief disetujui, muat dan baca skill `wireframe-spec`.
+3. Setelah brief disetujui, baca [`skills/wireframe-spec/SKILL.md`](../skills/wireframe-spec/SKILL.md) dari sumber yang sama.
 4. Terapkan skill tersebut untuk spesifikasi struktur dan perilaku layar.
 5. Jika pengguna secara eksplisit meminta draft end-to-end tanpa checkpoint, lanjutkan keduanya dan tandai keputusan yang belum dikonfirmasi.
 
-Jika skill tidak tersedia, jelaskan keterbatasannya. Jangan mengklaim sudah menggunakan skill. Minta izin sebelum menginstal; perintah referensi:
-
-```bash
-npx skills add owl-listener/designer-skills --skill design-brief
-npx skills add owl-listener/designer-skills --skill wireframe-spec
-```
+Kedua skill sudah disertakan di harness dan dibaca sebagai file. Jika file tidak dapat dibaca, laporkan path dan versi harness yang dipakai. Jangan mengklaim sudah menggunakan skill atau meminta pengguna menginstalnya secara terpisah.
 
 ### 2.2 Jaga integritas input
 
@@ -284,4 +279,4 @@ Simpan satu Markdown pada lokasi yang disepakati. Jangan menimpa file yang sudah
 
 Di pesan penutup, berikan lokasi file, status readiness, dan blocker terpenting. Jangan otomatis membuat canvas Figma.
 
-**Catatan:** Markdown ini adalah instruksi workflow, bukan instalasi skill atau akses Figma. Eksekusi desain memerlukan agent dengan integrasi Figma yang mendukung penulisan.
+**Catatan:** Workflow ini menyusun spesifikasi. Eksekusi desain memerlukan agent dengan integrasi Figma yang mendukung penulisan.
