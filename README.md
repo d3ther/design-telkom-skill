@@ -24,8 +24,9 @@ cd design-telkom-skill
 node opencode/install-desain.mjs
 ```
 
-Installer ini memasang `/desain` dan `/copywriting`. Jika `/desain` sudah terpasang,
-jalankan installer lagi dari clone yang sudah memuat `/copywriting`.
+Installer ini memasang `/desain`, `/copywriting`, dan `/buat-spec`. Jika sudah pernah
+memasang command harness, jalankan installer lagi dari clone terbaru untuk menambahkan
+command baru.
 
 Buka **folder proyekmu** di OpenCode. Jalankan `/desain` **tanpa argumen**. Setelah
 agent melaporkan versi harness dan meminta brief, kirim pesan chat biasa:
@@ -67,6 +68,22 @@ Tambahkan `Mode review` untuk audit copy yang sudah ada. Hasil default diberikan
 Command memakai `skills/copywriting.md` dari commit harness yang sama dengan aturan
 INAPROC. Figma tidak diperlukan untuk brief berbasis teks.
 
+### Menyusun spesifikasi UI dengan `/buat-spec`
+
+Jalankan `/buat-spec` **tanpa argumen** dari folder proyek. Kirim ide, riset, atau PRD
+di pesan berikutnya. Contoh:
+
+```text
+Proyek: Evaluasi SKP Buyer. Pakai PRD terlampir untuk menyusun spesifikasi UI.
+Tampilkan brief dulu untuk saya konfirmasi.
+```
+
+Command membaca [`prompts/UI-DESIGN-SPEC-WORKFLOW.md`](prompts/UI-DESIGN-SPEC-WORKFLOW.md)
+dari versi harness yang aktif. Workflow memakai skill `design-brief` dan `wireframe-spec`;
+jika belum tersedia, agent akan meminta izin sebelum memasangnya. Minta **draft lengkap
+tanpa checkpoint** jika ingin kedua tahap dikerjakan sekaligus. Hasilnya satu file
+`<nama-proyek>-ui-design-spec.md` di folder proyek; tidak perlu akses Figma.
+
 ZIP masih bisa dipakai untuk [instalasi manual](design-system/INSTALL.md); ZIP tidak
 mendukung pembaruan Git. Untuk command OpenCode, tidak perlu menyalin `prompts/` atau
 skill ke setiap proyek.
@@ -94,7 +111,8 @@ skills\                     10 skill UI/UX (vendored, MIT)
   copywriting.md            semua skill copywriting dalam satu file
 prompts\
   ui-build-from-prd.md      playbook PRD/AC -> layar Figma di playground
-opencode\                   installer global, template /desain dan /copywriting, serta updater
+  UI-DESIGN-SPEC-WORKFLOW.md riset/ide/PRD -> spesifikasi UI
+opencode\                   installer global, template command, serta updater
 sync-skills.mjs             unduh ulang skill dari commit yang di-pin
 ```
 

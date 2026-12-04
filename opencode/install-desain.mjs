@@ -33,7 +33,7 @@ async function main() {
   const root = await realpath(fileURLToPath(new URL("../", import.meta.url)));
   const result = spawnSync("git", ["-C", root, "rev-parse", "--show-toplevel"], { encoding: "utf8", timeout: 5000, windowsHide: true });
   if (result.status !== 0 || await realpath(result.stdout.trim()) !== root) {
-    throw new Error("Pasang /desain dan /copywriting dari clone Git, bukan hasil ekstrak ZIP. Clone repo terlebih dahulu, dan pastikan Git tersedia.");
+    throw new Error("Pasang command Design Harness dari clone Git, bukan hasil ekstrak ZIP. Clone repo terlebih dahulu, dan pastikan Git tersedia.");
   }
   const [option, explicitDirectory, ...rest] = process.argv.slice(2);
   if (option !== undefined && (option !== "--config-dir" || !explicitDirectory || !isAbsolute(explicitDirectory) || rest.length)) {
@@ -49,7 +49,7 @@ async function main() {
   const url = Buffer.from(pathToFileURL(join(runtime, "update-desain.mjs")).href).toString("base64");
   const command = `node -e "import(Buffer.from('${url}','base64').toString())"`;
   const commands = [];
-  for (const name of ["desain", "copywriting"]) {
+  for (const name of ["desain", "copywriting", "buat-spec"]) {
     const commandPath = join(commandDir, `${name}.md`);
     const legacyPath = join(configDir, "command", `${name}.md`);
     if (await existingText(legacyPath) !== null) {
@@ -71,7 +71,7 @@ async function main() {
     await installOnce(commandPath, content);
     console.log(`/${name} siap. Command: ${commandPath}`);
   }
-  console.log(`Sumber harness: ${root}\nBuka folder proyek di OpenCode dan ketik /desain atau /copywriting.`);
+  console.log(`Sumber harness: ${root}\nBuka folder proyek di OpenCode dan pilih command yang dibutuhkan.`);
 }
 
 main().catch((error) => {

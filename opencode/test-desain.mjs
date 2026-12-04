@@ -20,6 +20,8 @@ test("OpenCode installer and master updates", async (t) => {
   const projectB = join(temp, "Project B");
   const commandFile = join(config, "commands", "desain.md");
   const copywritingFile = join(config, "commands", "copywriting.md");
+  const specCommandFile = join(config, "commands", "buat-spec.md");
+  const specWorkflow = "prompts/UI-DESIGN-SPEC-WORKFLOW.md";
   const gitEnv = { ...process.env, GIT_CONFIG_NOSYSTEM: "1", GIT_CONFIG_GLOBAL: join(temp, "no-global-config") };
   const run = (cmd, args, cwd = temp, env = gitEnv) =>
     spawnSync(cmd, args, { cwd, env, encoding: "utf8", timeout: 35000, windowsHide: true });
@@ -35,6 +37,7 @@ test("OpenCode installer and master updates", async (t) => {
   }
   async function publish(version) {
     await file(publisher, "prompts/ui-build-from-prd.md", `Playbook ${version}`);
+    await file(publisher, specWorkflow, `Spec workflow ${version}`);
     await file(publisher, "skills/copywriting.md", `Copywriting ${version}`);
     await file(publisher, "design-system/generated/manifest.json", JSON.stringify({ version }));
     git(publisher, "add", ".");
@@ -65,7 +68,7 @@ test("OpenCode installer and master updates", async (t) => {
   git(publisher, "config", "user.email", "test@example.invalid");
   git(publisher, "config", "user.name", "Design Harness Tests");
   git(publisher, "remote", "add", "origin", originUrl);
-  for (const name of ["install-desain.mjs", "update-desain.mjs", "desain.md", "copywriting.md"]) {
+  for (const name of ["install-desain.mjs", "update-desain.mjs", "desain.md", "copywriting.md", "buat-spec.md"]) {
     await mkdir(join(publisher, "opencode"), { recursive: true });
     await copyFile(new URL(`./${name}`, import.meta.url), join(publisher, "opencode", name));
   }
@@ -96,6 +99,16 @@ test("OpenCode installer and master updates", async (t) => {
     success(install());
     assert.equal(await readFile(commandFile, "utf8"), contents);
     assert.equal(await readFile(copywritingFile, "utf8"), copywriting);
+    const firstSpecCommand = await readFile(specCommandFile, "utf8");
+    await rm(specCommandFile); // Simulate a configuration installed before /buat-spec.
+    success(install());
+    const specCommand = await readFile(specCommandFile, "utf8");
+    assert.equal(specCommand, firstSpecCommand);
+    assert.equal(specCommand.match(/^node -e "([^"]+)"$/m)?.[1], bootstrap);
+    assert.ok(specCommand.includes(specWorkflow));
+    assert.doesNotMatch(specCommand, /\$ARGUMENTS|!`/);
+    assert.equal(await readFile(commandFile, "utf8"), contents);
+    assert.equal(await readFile(copywritingFile, "utf8"), copywriting);
     assert.equal(await readFile(join(config, "opencode.json"), "utf8"), '{"model":"midas/example"}');
     const conflict = join(temp, "existing-config");
     await file(conflict, "commands/desain.md", "My old command");
@@ -124,6 +137,8 @@ test("OpenCode installer and master updates", async (t) => {
     assert.equal(await readFile(join(originalSource, "prompts/ui-build-from-prd.md"), "utf8"), "Playbook v1");
     assert.equal(await readFile(join(originalSource, "skills/copywriting.md"), "utf8"), "Copywriting v1");
     assert.equal(await readFile(join(v2.HARNESS_SOURCE, "skills/copywriting.md"), "utf8"), "Copywriting v2");
+    assert.equal(await readFile(join(originalSource, specWorkflow), "utf8"), "Spec workflow v1");
+    assert.equal(await readFile(join(v2.HARNESS_SOURCE, specWorkflow), "utf8"), "Spec workflow v2");
     assert.equal(await readFile(join(projectA, "untouched.txt"), "utf8"), "Project A");
     assert.equal(await readFile(join(projectB, "untouched.txt"), "utf8"), "Project B");
   });
