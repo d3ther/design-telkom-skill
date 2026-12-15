@@ -12,7 +12,7 @@ in that script to upgrade. `node sync-skills.mjs --check` verifies the local cop
 - UI baru dari Figma/gambar: baca `build-design/SKILL.md`.
 - Review menyeluruh: `better-interface/SKILL.md`, lalu skill domain yang relevan.
 - Review perubahan/branch: `interface-review/SKILL.md`.
-- Copy: `better-writing/SKILL.md`.
+- Copy INAPROC: `copywriting.md` memuat panduan SPSE dari `../spse-tone-of-voice.md` dan metode `better-writing`.
 - Semua teks UI Design dalam satu file: `ui-design.md` (besar; baca hanya kalau perlu).
 - Semua teks Copywriting dalam satu file: `copywriting.md`.
 

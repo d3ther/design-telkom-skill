@@ -68,6 +68,13 @@ Tambahkan `Mode review` untuk audit copy yang sudah ada. Hasil default diberikan
 Command memakai `skills/copywriting.md` dari commit harness yang sama dengan aturan
 INAPROC. Figma tidak diperlukan untuk brief berbasis teks.
 
+Untuk SPSE, command memakai panduan nada, istilah dan contoh per situasi yang
+tertanam di bundle. Sumber editorialnya `spse-tone-of-voice.md`, ringkasan
+spreadsheet SPSE dengan ID rujukan ke tab **Copy asli**. Tidak perlu akses Drive
+saat menjalankan command. Perubahan spreadsheet tidak tersinkron otomatis:
+perbarui sumber editorial beserta tanggal dan status tinjauan, jalankan
+`npm run skills:sync`, lalu `npm run check`. Jangan edit bundle hasil generator.
+
 ### Menyusun spesifikasi UI dengan `/buat-spec`
 
 Jalankan `/buat-spec` **tanpa argumen** dari folder proyek. Kirim ide, riset, atau PRD
